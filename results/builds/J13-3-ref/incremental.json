@@ -1,0 +1,13 @@
+{
+  "exit": 0,
+  "wall_sec": 20.660242642,
+  "user_sec": 21.171314000000002,
+  "sys_sec": 1.173171,
+  "process_rss_highwater_kib": 1453172,
+  "new_or_updated_objects": [
+    "build/s10_sdk_deploy/CMakeFiles/rl_deploy.dir/main.cpp.o"
+  ],
+  "total_objects": 219,
+  "deployed_binary": "15afa27ae81e24b212e87226e1c215e3e6170a5a54f5a1d839ef2a9e13194c91",
+  "deployed_libraries": {}
+}

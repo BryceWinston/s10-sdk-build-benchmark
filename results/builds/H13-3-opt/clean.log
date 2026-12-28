@@ -1,0 +1,1698 @@
+Starting >>> drdds
+Starting >>> s10_compile_core
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.11 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for C++ include pthread.h
+-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Looking for C++ include pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Configuring done
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Generating done
+-- Build files have been written to: /work/H13-3-opt/case/build/s10_compile_core
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found PythonExtra: .so  
+[ 10%] Building CXX object CMakeFiles/s10_control.dir/Unity/unity_0_cxx.cxx.o
+[ 20%] Generating private drdds C++ headers for S10
+[ 30%] Building CXX object input/CMakeFiles/interface.dir/Unity/unity_0_cxx.cxx.o
+[ 40%] Building CXX object CMakeFiles/s10_support.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/policy_factory.cpp.o
+[ 50%] Building CXX object CMakeFiles/s10_support.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/decode_command.cpp.o
+[ 70%] Building CXX object CMakeFiles/s10_support.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/ros_link.cpp.o
+[ 70%] Building CXX object CMakeFiles/s10_support.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/gamepad_factory.cpp.o
+-- Configuring done
+-- Generating done
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_PLATFORM
+
+
+-- Build files have been written to: /work/H13-3-opt/case/build/drdds
+[  3%] Generating C code for ROS interfaces
+[  6%] Generating Rust code for ROS interfaces
+[  9%] Generating C++ code for ROS interfaces
+[  9%] Built target ament_cmake_python_copy_drdds
+running egg_info
+creating drdds.egg-info
+writing drdds.egg-info/PKG-INFO
+writing dependency_links to drdds.egg-info/dependency_links.txt
+writing top-level names to drdds.egg-info/top_level.txt
+writing manifest file 'drdds.egg-info/SOURCES.txt'
+reading manifest file 'drdds.egg-info/SOURCES.txt'
+writing manifest file 'drdds.egg-info/SOURCES.txt'
+[  9%] Built target ament_cmake_python_build_drdds_egg
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/BatteryData.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/BatteryData.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/BatteryDataValue.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/BatteryDataValue.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/ImuData.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/ImuData.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/ImuDataValue.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/ImuDataValue.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/JointsData.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/JointsData.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/JointsDataCmd.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/JointsDataCmd.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/JointsDataCmdValue.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/JointsDataCmdValue.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/JointDataCmd.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/JointDataCmd.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/JointsDataValue.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/JointsDataValue.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/JointData.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/JointData.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/MetaType.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/MetaType.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/Steer.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/Steer.idl
+Reading input file: /work/H13-3-opt/case/src/drdds/msg/SteerValue.msg
+Writing output file: /work/H13-3-opt/case/build/s10_compile_core/private_idl/drdds/msg/SteerValue.idl
+[ 70%] Built target s10_local_headers
+[ 80%] Building CXX object CMakeFiles/s10_wiring.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/device_factory.cpp.o
+[  9%] Built target drdds__rs
+[ 90%] Linking CXX static library libs10_gamepad_io.a
+[ 90%] Built target interface
+[  9%] Built target drdds__cpp
+[ 12%] Generating C++ type support for eProsima Fast-RTPS
+[ 15%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/Unity/unity_0_c.c.o
+[ 18%] Generating C++ introspection for ROS interfaces
+[ 21%] Generating C++ type support dispatch for ROS interfaces
+[ 25%] Generating Python code for ROS interfaces
+[ 28%] Linking C shared library libdrdds__rosidl_generator_c.so
+[ 28%] Built target drdds__rosidl_generator_c
+[ 31%] Generating C type support for eProsima Fast-RTPS
+[ 34%] Generating C type support dispatch for ROS interfaces
+[ 37%] Generating C introspection for ROS interfaces
+[ 40%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/Unity/unity_0_cxx.cxx.o
+[ 43%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/Unity/unity_0_cxx.cxx.o
+[ 46%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx.o
+[ 50%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/Unity/unity_0_cxx.cxx.o
+[ 53%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/Unity/unity_0_cxx.cxx.o
+[ 56%] Linking CXX shared library libdrdds__rosidl_typesupport_c.so
+[ 56%] Built target drdds__py
+[ 59%] Linking CXX shared library libdrdds__rosidl_typesupport_cpp.so
+[ 59%] Built target drdds__rosidl_typesupport_c
+[ 62%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/Unity/unity_0_c.c.o
+[ 65%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/Unity/unity_0_c.c.o
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:5:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const BatteryDataValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const BatteryDataValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:5:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::BatteryDataValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::BatteryDataValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:5:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const BatteryDataValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const BatteryDataValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:5:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_BatteryDataValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_BatteryDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_BatteryDataValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_BatteryDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 65%] Built target drdds__rosidl_typesupport_cpp
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:11:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const ImuDataValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const ImuDataValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:11:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::ImuDataValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::ImuDataValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:11:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const ImuDataValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const ImuDataValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:11:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_ImuDataValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_ImuDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_ImuDataValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_ImuDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 68%] Linking C shared library libdrdds__rosidl_typesupport_introspection_c.so
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointsDataCmdValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointsDataCmdValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointsDataCmdValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointsDataCmdValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointsDataCmdValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointsDataCmdValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointsDataCmdValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_JointsDataCmdValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointsDataCmdValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_JointsDataCmdValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointDataCmd&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:17:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data_cmd__type_support.cpp:31:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointDataCmd&, eprosima::fastcdr::Cdr&)’
+   31 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointDataCmd&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:17:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data_cmd__type_support.cpp:58:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointDataCmd&)’
+   58 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointDataCmd&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:17:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data_cmd__type_support.cpp:93:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointDataCmd&, size_t)’
+   93 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointDataCmd(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_JointDataCmd(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:17:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data_cmd__type_support.cpp:159:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointDataCmd(bool&, bool&, size_t)’
+  159 | max_serialized_size_JointDataCmd(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointsDataValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointsDataValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointsDataValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointsDataValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointsDataValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointsDataValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointsDataValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_JointsDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointsDataValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_JointsDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointData&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:15:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data__type_support.cpp:31:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointData&, eprosima::fastcdr::Cdr&)’
+   31 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointData&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:15:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data__type_support.cpp:58:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointData&)’
+   58 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointData&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:15:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data__type_support.cpp:93:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointData&, size_t)’
+   93 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointData(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_JointData(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:15:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data__type_support.cpp:159:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointData(bool&, bool&, size_t)’
+  159 | max_serialized_size_JointData(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 68%] Built target drdds__rosidl_typesupport_introspection_c
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:55:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   55 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:70:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   70 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:86:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   86 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:114:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+  114 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:41:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const SteerValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const SteerValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:41:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::SteerValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::SteerValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:41:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const SteerValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const SteerValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:41:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_SteerValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_SteerValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_SteerValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_SteerValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 71%] Linking C shared library rosidl_generator_py/drdds/libdrdds__rosidl_generator_py.so
+[ 71%] Built target drdds__rosidl_generator_py
+[ 75%] Building C object CMakeFiles/drdds__rosidl_typesupport_c__pyext.dir/Unity/unity_0_c.c.o
+[ 78%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c__pyext.dir/Unity/unity_0_c.c.o
+[ 81%] Linking CXX shared library libdrdds__rosidl_typesupport_fastrtps_c.so
+[ 84%] Linking CXX shared library libdrdds__rosidl_typesupport_fastrtps_cpp.so
+[ 87%] Linking CXX shared library libdrdds__rosidl_typesupport_introspection_cpp.so
+[ 87%] Built target drdds__rosidl_typesupport_fastrtps_cpp
+[ 90%] Linking C shared library rosidl_generator_py/drdds/drdds_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[ 90%] Built target drdds__rosidl_typesupport_fastrtps_c
+[ 90%] Built target drdds__rosidl_typesupport_introspection_cpp
+[ 90%] Built target drdds__rosidl_typesupport_c__pyext
+[ 90%] Built target drdds
+[ 93%] Building C object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c__pyext.dir/Unity/unity_0_c.c.o
+[ 96%] Linking C shared library rosidl_generator_py/drdds/drdds_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[ 96%] Built target drdds__rosidl_typesupport_introspection_c__pyext
+[100%] Linking C shared library rosidl_generator_py/drdds/drdds_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[100%] Built target drdds__rosidl_typesupport_fastrtps_c__pyext
+-- Install configuration: ""
+-- Installing: /work/H13-3-opt/case/install/drdds/share/ament_index/resource_index/rosidl_interfaces/drdds
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/std_srv_int32.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/meta_type.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/std_status.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/battery_data.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/robot_status.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/steer.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/imu_data.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joints_data_cmd.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joints_data_cmd_value.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joints_data.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joint_cmd_value.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/battery_data_value.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/std_msg_int32.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/steer_value.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/gamepad_data.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/imu_data_value.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joints_data_value.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joint_data.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__struct.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__functions.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__functions.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joint_value.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/std_msg_float32.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joint_data_cmd.h
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/environment/library_path.sh
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/environment/library_path.dsv
+-- Installing: /work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_generator_c.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_generator_c.so" to ""
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.c
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_c.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/std_srv_int32.hpp
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__traits.hpp
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joints_data_value.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joint_data.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joint_cmd_value.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/steer_value.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/std_msg_float32.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/steer.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joints_data.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/robot_status.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/gamepad_data.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/battery_data_value.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joints_data_cmd.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/meta_type.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/std_status.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/std_msg_int32.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/battery_data.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joint_data_cmd.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joint_value.hpp
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__builder.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__struct.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__traits.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/imu_data.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/joints_data_cmd_value.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/imu_data_value.hpp
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/dds_fastrtps
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/dds_fastrtps
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.cpp
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg
+-- Up-to-date: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /work/H13-3-opt/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.cpp
+-- Installing: /work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_cpp.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_typesupport_cpp.so" to ""
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/environment/pythonpath.sh
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/environment/pythonpath.dsv
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info/top_level.txt
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info/PKG-INFO
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/_drdds_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/srv
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/_std_srv_int32_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/_std_srv_int32.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/__init__.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/_drdds_s.ep.rosidl_typesupport_c.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/_drdds_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_int32_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_meta_type.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_robot_status_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data_value.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_float32.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_gamepad_data.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_value.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd_value_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer_value.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_cmd_value.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_status_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_gamepad_data_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_value_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data_cmd.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_meta_type_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data_value_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd_value.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_robot_status.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data_value.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer_value_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_float32_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data_value_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data_cmd_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/__init__.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_status.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_int32.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_cmd_value_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_value.py
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_value_s.c
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/libdrdds__rosidl_generator_py.so
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/__init__.py
+Listing '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/__init__.py'...
+Listing '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/__init__.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data_value.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_gamepad_data.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data_value.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_cmd_value.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data_cmd.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_value.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd_value.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_value.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_meta_type.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_robot_status.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_float32.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_int32.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_status.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer_value.py'...
+Listing '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/srv'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/__init__.py'...
+Compiling '/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/_std_srv_int32.py'...
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_generator_py.so
+-- Set runtime path of "/work/H13-3-opt/case/install/drdds/lib/libdrdds__rosidl_generator_py.so" to ""
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/build.rs
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/Cargo.toml
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/src
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/src/srv.rs
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/src/srv
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/src/srv/rmw.rs
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/src/lib.rs
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/src/msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/src/msg/rmw.rs
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/rust/src/msg.rs
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/BatteryData.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/BatteryDataValue.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/GamepadData.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/ImuData.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/ImuDataValue.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointCmdValue.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointData.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointDataCmd.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointValue.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointsData.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointsDataCmd.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointsDataCmdValue.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointsDataValue.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/MetaType.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/RobotStatus.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/StdMsgFloat32.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/StdMsgInt32.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/StdStatus.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/Steer.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/SteerValue.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/srv/StdSrvInt32.idl
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/BatteryData.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/BatteryDataValue.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/GamepadData.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/ImuData.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/ImuDataValue.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointCmdValue.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointData.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointDataCmd.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointValue.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointsData.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointsDataCmd.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointsDataCmdValue.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/JointsDataValue.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/MetaType.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/RobotStatus.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/StdMsgFloat32.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/StdMsgInt32.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/StdStatus.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/Steer.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/msg/SteerValue.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/srv/StdSrvInt32.srv
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/srv/StdSrvInt32_Request.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/srv/StdSrvInt32_Response.msg
+-- Installing: /work/H13-3-opt/case/install/drdds/share/ament_index/resource_index/package_run_dependencies/drdds
+-- Installing: /work/H13-3-opt/case/install/drdds/share/ament_index/resource_index/parent_prefix_path/drdds
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/environment/ament_prefix_path.sh
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/environment/ament_prefix_path.dsv
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/environment/path.sh
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/environment/path.dsv
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/local_setup.bash
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/local_setup.sh
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/local_setup.zsh
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/local_setup.dsv
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/package.dsv
+-- Installing: /work/H13-3-opt/case/install/drdds/share/ament_index/resource_index/packages/drdds
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cExport.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cExport.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cppExport.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cppExport.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_pyExport.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/rosidl_cmake-extras.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drddsConfig.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/cmake/drddsConfig-version.cmake
+-- Installing: /work/H13-3-opt/case/install/drdds/share/drdds/package.xml
+--- stderr: drdds
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_PLATFORM
+
+
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:5:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const BatteryDataValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const BatteryDataValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:5:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::BatteryDataValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::BatteryDataValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:5:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const BatteryDataValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const BatteryDataValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:5:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_BatteryDataValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_BatteryDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_BatteryDataValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_BatteryDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:3:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:7:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:11:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const ImuDataValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const ImuDataValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:11:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::ImuDataValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::ImuDataValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:11:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const ImuDataValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const ImuDataValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:11:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_ImuDataValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_ImuDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_ImuDataValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_ImuDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:9:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointsDataCmdValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointsDataCmdValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointsDataCmdValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointsDataCmdValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointsDataCmdValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointsDataCmdValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointsDataCmdValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_JointsDataCmdValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointsDataCmdValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_JointsDataCmdValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointDataCmd&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:17:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data_cmd__type_support.cpp:31:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointDataCmd&, eprosima::fastcdr::Cdr&)’
+   31 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointDataCmd&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:17:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data_cmd__type_support.cpp:58:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointDataCmd&)’
+   58 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointDataCmd&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:17:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data_cmd__type_support.cpp:93:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointDataCmd&, size_t)’
+   93 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:25:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointDataCmd(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_JointDataCmd(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:17:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data_cmd__type_support.cpp:159:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointDataCmd(bool&, bool&, size_t)’
+  159 | max_serialized_size_JointDataCmd(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointsDataValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointsDataValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointsDataValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointsDataValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointsDataValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointsDataValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointsDataValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_JointsDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:21:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointsDataValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_JointsDataValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointData&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:15:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data__type_support.cpp:31:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const JointData&, eprosima::fastcdr::Cdr&)’
+   31 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointData&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:15:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data__type_support.cpp:58:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::JointData&)’
+   58 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointData&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:15:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data__type_support.cpp:93:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const JointData&, size_t)’
+   93 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:27:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointData(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_JointData(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:15:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data__type_support.cpp:159:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_JointData(bool&, bool&, size_t)’
+  159 | max_serialized_size_JointData(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:25:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:28:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:31:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:23:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp:35:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:25:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   25 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:55:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const MetaType&, eprosima::fastcdr::Cdr&)’
+   55 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:28:6: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’ in same scope [-Wredundant-decls]
+   28 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:70:1: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::MetaType&)’
+   70 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:31:8: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’ in same scope [-Wredundant-decls]
+   31 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:86:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const MetaType&, size_t)’
+   86 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:35:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   35 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:29:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp:114:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_MetaType(bool&, bool&, size_t)’
+  114 | max_serialized_size_MetaType(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:41:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp:38:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const SteerValue&, eprosima::fastcdr::Cdr&)’ in same scope [-Wredundant-decls]
+   38 | cdr_serialize(
+      | ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:49:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_serialize(const SteerValue&, eprosima::fastcdr::Cdr&)’
+   49 | bool cdr_serialize(
+      |      ^~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:41:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp:44:1: warning: redundant redeclaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::SteerValue&)’ in same scope [-Wredundant-decls]
+   44 | cdr_deserialize(
+      | ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:52:6: note: previous declaration of ‘bool drdds::msg::typesupport_fastrtps_cpp::cdr_deserialize(eprosima::fastcdr::Cdr&, drdds::msg::SteerValue&)’
+   52 | bool cdr_deserialize(
+      |      ^~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:41:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp:50:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const SteerValue&, size_t)’ in same scope [-Wredundant-decls]
+   50 | get_serialized_size(
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:55:8: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::get_serialized_size(const SteerValue&, size_t)’
+   55 | size_t get_serialized_size(
+      |        ^~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer_value__type_support.cpp:4,
+                 from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:41:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp:56:1: warning: redundant redeclaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_SteerValue(bool&, bool&, size_t)’ in same scope [-Wredundant-decls]
+   56 | max_serialized_size_SteerValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/H13-3-opt/case/build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx:39:
+/work/H13-3-opt/case/build/drdds/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp:59:1: note: previous declaration of ‘size_t drdds::msg::typesupport_fastrtps_cpp::max_serialized_size_SteerValue(bool&, bool&, size_t)’
+   59 | max_serialized_size_SteerValue(
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
+Finished <<< drdds [3.35s]
+[ 90%] Built target s10_wiring
+[ 90%] Built target s10_support
+[ 90%] Built target s10_control
+[100%] Linking CXX static library libs10_build.a
+[100%] Built target s10_build
+-- Install configuration: "Release"
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/lib/libs10_build.a
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/lib/libs10_gamepad_io.a
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/environment/library_path.sh
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/environment/library_path.dsv
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/ament_index/resource_index/package_run_dependencies/s10_compile_core
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/ament_index/resource_index/parent_prefix_path/s10_compile_core
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/environment/ament_prefix_path.sh
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/environment/ament_prefix_path.dsv
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/environment/path.sh
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/environment/path.dsv
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/local_setup.bash
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/local_setup.sh
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/local_setup.zsh
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/local_setup.dsv
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/package.dsv
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/ament_index/resource_index/packages/s10_compile_core
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/cmake/s10_compile_coreConfig.cmake
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/cmake/s10_compile_coreConfig-version.cmake
+-- Installing: /work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/package.xml
+Finished <<< s10_compile_core [4.53s]
+Starting >>> s10_sdk_deploy
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found s10_compile_core: 1.4.1 (/work/H13-3-opt/case/install/s10_compile_core/share/s10_compile_core/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /work/H13-3-opt/case/build/s10_sdk_deploy
+[ 50%] Building CXX object CMakeFiles/rl_deploy.dir/run_policy/policy_gains.cpp.o
+[100%] Linking CXX executable rl_deploy
+[100%] Built target rl_deploy
+-- Install configuration: "Release"
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/lib/s10_sdk_deploy/rl_deploy
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/ament_index/resource_index/package_run_dependencies/s10_sdk_deploy
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/ament_index/resource_index/parent_prefix_path/s10_sdk_deploy
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/ament_prefix_path.sh
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/ament_prefix_path.dsv
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/path.sh
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/path.dsv
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.bash
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.sh
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.zsh
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.dsv
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/package.dsv
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/ament_index/resource_index/packages/s10_sdk_deploy
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/cmake/s10_sdk_deployConfig.cmake
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/cmake/s10_sdk_deployConfig-version.cmake
+-- Installing: /work/H13-3-opt/case/install/s10_sdk_deploy/share/s10_sdk_deploy/package.xml
+Finished <<< s10_sdk_deploy [0.34s]
+
+Summary: 3 packages finished [4.95s]
+  1 package had stderr output: drdds

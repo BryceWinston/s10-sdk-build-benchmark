@@ -1,0 +1,16 @@
+{
+  "binutils-aarch64-linux-gnu": "2.42-4ubuntu2",
+  "g++-13-aarch64-linux-gnu": "13.2.0-23ubuntu4cross1",
+  "gcc-13-aarch64-linux-gnu": "13.2.0-23ubuntu4cross1",
+  "cpp-13-aarch64-linux-gnu": "13.2.0-23ubuntu4cross1",
+  "libstdc++-13-dev-arm64-cross": "13.2.0-23ubuntu4cross1",
+  "libgcc-13-dev-arm64-cross": "13.2.0-23ubuntu4cross1",
+  "libc6-dev-arm64-cross": "2.39-0ubuntu8cross1",
+  "libc6-arm64-cross": "2.39-0ubuntu8cross1",
+  "linux-libc-dev-arm64-cross": "6.8.0-25.25cross1",
+  "libgcc-s1-arm64-cross": "14-20240412-0ubuntu1cross1",
+  "libstdc++6-arm64-cross": "14-20240412-0ubuntu1cross1",
+  "libatomic1-arm64-cross": "14-20240412-0ubuntu1cross1",
+  "libgomp1-arm64-cross": "14-20240412-0ubuntu1cross1",
+  "qemu-user-static": "1:8.2.2+ds-0ubuntu1.16"
+}

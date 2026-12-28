@@ -1,0 +1,7 @@
+PASS typed input /sdk_build_check/fake_joints depth=10 count=1
+PASS typed input /sdk_build_check/fake_imu depth=5 count=1
+PASS typed input /sdk_build_check/fake_battery depth=10 count=1
+PASS typed input /sdk_build_check/fake_steer depth=10 count=1
+PASS typed input /sdk_build_check/fake_text depth=10 count=1
+PASS typed output count=1 timestamp=43.5
+PASS ROS 2 round trip in an isolated namespace

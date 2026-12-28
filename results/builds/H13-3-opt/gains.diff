@@ -1,0 +1,13 @@
+--- src/S10_sdk_deploy/run_policy/policy_gains.cpp
++++ src/S10_sdk_deploy/run_policy/policy_gains.cpp
+@@ -3,8 +3,8 @@
+ namespace s10_policy_config {
+ namespace {
+ constexpr Gains defaults = {
+-    {80.0f, 80.0f, 80.0f, 0.0f},
+-    {2.0f, 2.0f, 2.0f, 0.8f}
++    {80.125f, 80.0f, 80.0f, 0.0f},
++    {2.0625f, 2.0f, 2.0f, 0.8f}
+ };
+ }
+ const Gains& current() noexcept { return defaults; }

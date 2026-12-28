@@ -1,0 +1,1691 @@
+diff --git a/src/S10_sdk_deploy/CMakeLists.txt b/src/S10_sdk_deploy/CMakeLists.txt
+index 0a60724..e3f474b 100644
+--- a/src/S10_sdk_deploy/CMakeLists.txt
++++ b/src/S10_sdk_deploy/CMakeLists.txt
+@@ -1,6 +1,6 @@
+ cmake_minimum_required(VERSION 3.10)
+ 
+-project(s10_sdk_deploy)
++project(s10_sdk_deploy LANGUAGES CXX)
+ 
+ # 设置C++标准
+ set(CMAKE_CXX_STANDARD 17)
+@@ -23,28 +23,28 @@ if(BUILD_PLATFORM STREQUAL "arm")
+ endif()
+ 
+ # 查找依赖包
++# Project-local lookup only. Does not edit CMake or the installed ROS packages.
++list(INSERT CMAKE_MODULE_PATH 0 "${CMAKE_CURRENT_SOURCE_DIR}/../drdds/cmake")
+ find_package(ament_cmake REQUIRED)
+-find_package(rclcpp REQUIRED)
+-find_package(std_msgs REQUIRED)
+-find_package(drdds REQUIRED)
+ 
+-set(THIRD_PARTY ${CMAKE_CURRENT_SOURCE_DIR}/third_party)
+-
+-include_directories(
+-  include/types
+-  include/utils
+-  interface/robot
+-  interface/user_command
+-  interface/network
+-  state_machine
+-  run_policy
+-  ${THIRD_PARTY}/eigen/
+-  ${THIRD_PARTY}/gamepad/include
+-  ${THIRD_PARTY}/onnxruntime/${BUILD_PLATFORM}/include
+-)
++# policy_gains.cpp has no ROS headers. The ROS compilation requirements
++# belong to s10_compile_core. Resolve only this executable's link interface
++# in the overlay search path on Linux. Use package exports when the target
++# libraries are not independently discoverable.
++set(s10_link_libs)
++if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND NOT CMAKE_CROSSCOMPILING)
++  foreach(dep IN ITEMS rclcpp drdds__rosidl_typesupport_cpp rcl
++      std_msgs__rosidl_typesupport_cpp rcutils)
++    find_library(s10_${dep} NAMES "${dep}")
++    if(NOT s10_${dep})
++      set(s10_link_libs)
++      break()
++    endif()
++    list(APPEND s10_link_libs "${s10_${dep}}")
++  endforeach()
++endif()
+ 
+-# 子目录
+-add_subdirectory(interface)
++set(THIRD_PARTY ${CMAKE_CURRENT_SOURCE_DIR}/third_party)
+ 
+ # 运行时路径设置
+ set(CMAKE_EXE_LINKER_FLAGS "-Wl,--disable-new-dtags")
+@@ -57,43 +57,40 @@ set(CMAKE_INSTALL_RPATH
+   ../lib/onnxruntime/
+ )
+ 
+-file(GLOB_RECURSE STATE_MACHINE_SRC "state_machine/*.c*")
+-
+-add_executable(rl_deploy main.cpp ${STATE_MACHINE_SRC})
+-
++find_package(s10_compile_core REQUIRED)
++add_executable(rl_deploy run_policy/policy_gains.cpp)
++ament_target_dependencies(rl_deploy s10_compile_core)
+ add_library(onnxruntime SHARED IMPORTED)
+ set_target_properties(onnxruntime PROPERTIES IMPORTED_LOCATION "${THIRD_PARTY}/onnxruntime//${BUILD_PLATFORM}/lib/libonnxruntime.so")
+ 
+-ament_target_dependencies(rl_deploy
+-  rclcpp
+-  std_msgs
+-  drdds
+-)
+-if(BUILD_PLATFORM STREQUAL "arm")
+-  target_link_libraries(rl_deploy
+-    interface
+-    onnxruntime
+-    -lpthread
+-    -lm
+-    -lrt
+-    -ldl
+-    -lstdc++
+-  )
++if(s10_link_libs)
++  target_link_libraries(rl_deploy ${s10_link_libs})
+ else()
+-  target_link_libraries(rl_deploy
+-    interface
+-    onnxruntime
+-    -lpthread
+-    -lm
+-    -lrt
+-    -ldl
+-    -lstdc++
+-  )
++  find_package(rclcpp REQUIRED)
++  find_package(rcl REQUIRED)
++  find_package(std_msgs REQUIRED)
++  find_package(drdds REQUIRED)
++  ament_target_dependencies(rl_deploy rclcpp rcl std_msgs drdds)
+ endif()
+-
+-
+-install(TARGETS rl_deploy
+-  DESTINATION lib/${PROJECT_NAME}
+-)
+-
+-ament_package()
+\ No newline at end of file
++target_link_libraries(rl_deploy onnxruntime -lpthread -lm -lrt -ldl -lstdc++)
++
++# Builds which only change the gains can finish within the same whole second
++# as the preceding install. The CMake file timestamp test may then skip a
++# freshly relinked executable. Force installation for this target alone.
++install(CODE [[
++  if(DEFINED ENV{CMAKE_INSTALL_ALWAYS})
++    set(_s10_previous_install "$ENV{CMAKE_INSTALL_ALWAYS}")
++  endif()
++  set(ENV{CMAKE_INSTALL_ALWAYS} 1)
++]])
++install(TARGETS rl_deploy DESTINATION lib/${PROJECT_NAME})
++install(CODE [[
++  if(DEFINED _s10_previous_install)
++    set(ENV{CMAKE_INSTALL_ALWAYS} "${_s10_previous_install}")
++    unset(_s10_previous_install)
++  else()
++    unset(ENV{CMAKE_INSTALL_ALWAYS})
++  endif()
++]])
++
++ament_package()
+diff --git a/src/S10_sdk_deploy/include/types/command_records.h b/src/S10_sdk_deploy/include/types/command_records.h
+new file mode 100644
+index 0000000..02759cd
+--- /dev/null
++++ b/src/S10_sdk_deploy/include/types/command_records.h
+@@ -0,0 +1,122 @@
++#pragma once
++// Command types shared by the input backends. Keep this layer independent
++// of linear algebra and ROS. This code comes from the original common_types.h.
++#include <cstdint>
++#include <climits>
++#include <string>
++#include <vector>
++#include <unistd.h>
++namespace types {
++struct UserCommand {
++    double time_stamp;
++        uint8_t safe_control_mode; //0 normal, 1 stand, 2 sit, 3 joint damping
++    uint8_t target_mode;
++    float forward_vel_scale = 0;
++    float side_vel_scale = 0;
++    float turnning_vel_scale = 0;
++    float reserved_scale;
++};
++
++enum FromType {
++    inside = 0,   // 内部：手柄/巡检平台下发的指令
++    user,         // 用户：用户下发的指令
++};
++
++enum class HandleType : uint8_t { xml = 0x00, json = 0x01 };
++
++// 协议头常量定义（与实际手柄设备协议对齐）
++constexpr int kHeaderSize = 16;
++constexpr int kMaxPacketCount = 255;
++constexpr uint8_t kMagicByte0 = 0xeb;
++constexpr uint8_t kMagicByte2 = 0xeb;
++constexpr uint8_t kMagicByte3 = 0x90;
++constexpr uint8_t kFromTypeInside = 0x90;
++constexpr uint8_t kFromTypeUser = 0x91;
++constexpr uint8_t kProtocolVersion = 0x01;
++
++// 协议头字节索引（与实际手柄设备对齐）
++// 格式: [0xeb][FromType][0xeb][0x90][bodyLen_lo][bodyLen_hi][dataId_lo][dataId_hi][dataFlag][reserved x7]
++enum HeaderIndex {
++    IDX_MAGIC0 = 0,         // 0xeb
++    IDX_FROM_TYPE_BYTE = 1, // 0x90(inside) / 0x91(user)
++    IDX_MAGIC1 = 2,         // 0xeb
++    IDX_MAGIC2 = 3,         // 0x90
++    IDX_BODYLEN_LO = 4,
++    IDX_BODYLEN_HI = 5,
++    IDX_DATAID_LO = 6,
++    IDX_DATAID_HI = 7,
++    IDX_DATATYPE = 8,
++    IDX_FRAME_PACKETID = 9,
++    IDX_PROTOCOL_VERSION = 10,
++    IDX_RESERVED_START = 11,
++};
++
++// Type 高位定义（参考 basic_server）
++enum TypeHigh : uint32_t {
++    BaseTypeHigh = 0x0000,
++    CA9TypeHigh  = 0x0010,
++    CC3TypeHigh  = 0x0020,
++    CR1TypeHigh  = 0x0030,
++};
++
++// Type 低位定义
++enum TypeLow : uint32_t {
++    BasicTypeLow      = 0x0064,  // 100 - 基础模块
++    MotionTypeLow     = 0x0001,  // 运动模块
++    DeviceTypeLow     = 0x0002,  // 设备模块
++    NavigationTypeLow = 0x0003,  // 导航模块
++    AutoChargeTypeLow = 0x0004,  // 自主充电
++    SDKTypeLow        = 0x0005,  // SDK/二开协议
++};
++
++// Command 高位定义
++enum CommandHigh : uint32_t {
++    PeriodCommandHigh = 0x00f0,  // 周期上报
++};
++
++// Command 低位定义
++enum CommandLow : uint32_t {
++    ReportCommandLow         = 0x0000,  // 主动上报
++    GetCommandLow            = 0x0001,  // 查询
++    SetCommandLow            = 0x0002,  // 修改
++    AddCommandLow            = 0x0003,  // 增加
++    DeleteCommandLow         = 0x0004,  // 删除
++    PeriodDistributeCommandLow = 0x0005,  // 周期下发
++};
++
++// 常用组合 Type 值
++constexpr uint32_t kBasicType   = (BaseTypeHigh << 16) | BasicTypeLow;      // 100
++constexpr uint32_t kMotionType  = (BaseTypeHigh << 16) | MotionTypeLow;     // 1
++constexpr uint32_t kDeviceType  = (BaseTypeHigh << 16) | DeviceTypeLow;     // 2
++constexpr uint32_t kNavType     = (BaseTypeHigh << 16) | NavigationTypeLow; // 3
++constexpr uint32_t kSDKType     = (BaseTypeHigh << 16) | SDKTypeLow;        // 5
++
++// 常用组合 Command 值
++constexpr uint32_t kCmdHeartbeat = (0x0000 << 16) | PeriodDistributeCommandLow;  // 5
++constexpr uint32_t kCmdSteer     = (0x0010 << 16) | SetCommandLow;              // 1048578
++constexpr uint32_t kCmdGet       = (0x0000 << 16) | GetCommandLow;              // 1
++constexpr uint32_t kCmdSet       = (0x0000 << 16) | SetCommandLow;              // 2
++
++// 帧信息（用于多包合并）
++struct frameInfo_t {
++    int frameLen{-1};       // 帧体长度
++    int packetLen{-1};      // 当前包总长度
++    uint16_t frameId{0};    // 帧ID
++    uint8_t packetId{0};    // 分包序号
++};
++
++struct NetInfo {
++    std::string ip;
++    int port;
++    FromType fromType;
++};
++
++struct DataInfo : public NetInfo {
++    const char* buffer;
++    ssize_t len;
++};
++struct CmdInfo : public NetInfo {
++    int type;
++    int command;
++};
++};  // namespace types
+diff --git a/src/S10_sdk_deploy/include/types/common_types.h b/src/S10_sdk_deploy/include/types/common_types.h
+index 4334e7a..874ec63 100644
+--- a/src/S10_sdk_deploy/include/types/common_types.h
++++ b/src/S10_sdk_deploy/include/types/common_types.h
+@@ -1,7 +1,10 @@
+ 
+ #pragma once
+ 
+-#include <Eigen/Dense>
++#include <Eigen/Core>
++#include <array>
++#include <functional>
++#include <cstring>
+ #include <iostream>
+ #include <iomanip>
+ #include <vector>
+@@ -86,116 +89,5 @@ struct RobotAction {
+ };
+ 
+ 
+-struct UserCommand {
+-    double time_stamp;
+-        uint8_t safe_control_mode; //0 normal, 1 stand, 2 sit, 3 joint damping
+-    uint8_t target_mode;
+-    float forward_vel_scale = 0;
+-    float side_vel_scale = 0;
+-    float turnning_vel_scale = 0;
+-    float reserved_scale;
+-};
+-
+-enum FromType {
+-    inside = 0,   // 内部：手柄/巡检平台下发的指令
+-    user,         // 用户：用户下发的指令
+-};
+-
+-enum class HandleType : uint8_t { xml = 0x00, json = 0x01 };
+-
+-// 协议头常量定义（与实际手柄设备协议对齐）
+-constexpr int kHeaderSize = 16;
+-constexpr int kMaxPacketCount = 255;
+-constexpr uint8_t kMagicByte0 = 0xeb;
+-constexpr uint8_t kMagicByte2 = 0xeb;
+-constexpr uint8_t kMagicByte3 = 0x90;
+-constexpr uint8_t kFromTypeInside = 0x90;
+-constexpr uint8_t kFromTypeUser = 0x91;
+-constexpr uint8_t kProtocolVersion = 0x01;
+-
+-// 协议头字节索引（与实际手柄设备对齐）
+-// 格式: [0xeb][FromType][0xeb][0x90][bodyLen_lo][bodyLen_hi][dataId_lo][dataId_hi][dataFlag][reserved x7]
+-enum HeaderIndex {
+-    IDX_MAGIC0 = 0,         // 0xeb
+-    IDX_FROM_TYPE_BYTE = 1, // 0x90(inside) / 0x91(user)
+-    IDX_MAGIC1 = 2,         // 0xeb
+-    IDX_MAGIC2 = 3,         // 0x90
+-    IDX_BODYLEN_LO = 4,
+-    IDX_BODYLEN_HI = 5,
+-    IDX_DATAID_LO = 6,
+-    IDX_DATAID_HI = 7,
+-    IDX_DATATYPE = 8,
+-    IDX_FRAME_PACKETID = 9,
+-    IDX_PROTOCOL_VERSION = 10,
+-    IDX_RESERVED_START = 11,
+-};
+-
+-// Type 高位定义（参考 basic_server）
+-enum TypeHigh : uint32_t {
+-    BaseTypeHigh = 0x0000,
+-    CA9TypeHigh  = 0x0010,
+-    CC3TypeHigh  = 0x0020,
+-    CR1TypeHigh  = 0x0030,
+-};
+-
+-// Type 低位定义
+-enum TypeLow : uint32_t {
+-    BasicTypeLow      = 0x0064,  // 100 - 基础模块
+-    MotionTypeLow     = 0x0001,  // 运动模块
+-    DeviceTypeLow     = 0x0002,  // 设备模块
+-    NavigationTypeLow = 0x0003,  // 导航模块
+-    AutoChargeTypeLow = 0x0004,  // 自主充电
+-    SDKTypeLow        = 0x0005,  // SDK/二开协议
+-};
+-
+-// Command 高位定义
+-enum CommandHigh : uint32_t {
+-    PeriodCommandHigh = 0x00f0,  // 周期上报
+-};
+-
+-// Command 低位定义
+-enum CommandLow : uint32_t {
+-    ReportCommandLow         = 0x0000,  // 主动上报
+-    GetCommandLow            = 0x0001,  // 查询
+-    SetCommandLow            = 0x0002,  // 修改
+-    AddCommandLow            = 0x0003,  // 增加
+-    DeleteCommandLow         = 0x0004,  // 删除
+-    PeriodDistributeCommandLow = 0x0005,  // 周期下发
+-};
+-
+-// 常用组合 Type 值
+-constexpr uint32_t kBasicType   = (BaseTypeHigh << 16) | BasicTypeLow;      // 100
+-constexpr uint32_t kMotionType  = (BaseTypeHigh << 16) | MotionTypeLow;     // 1
+-constexpr uint32_t kDeviceType  = (BaseTypeHigh << 16) | DeviceTypeLow;     // 2
+-constexpr uint32_t kNavType     = (BaseTypeHigh << 16) | NavigationTypeLow; // 3
+-constexpr uint32_t kSDKType     = (BaseTypeHigh << 16) | SDKTypeLow;        // 5
+-
+-// 常用组合 Command 值
+-constexpr uint32_t kCmdHeartbeat = (0x0000 << 16) | PeriodDistributeCommandLow;  // 5
+-constexpr uint32_t kCmdSteer     = (0x0010 << 16) | SetCommandLow;              // 1048578
+-constexpr uint32_t kCmdGet       = (0x0000 << 16) | GetCommandLow;              // 1
+-constexpr uint32_t kCmdSet       = (0x0000 << 16) | SetCommandLow;              // 2
+-
+-// 帧信息（用于多包合并）
+-struct frameInfo_t {
+-    int frameLen{-1};       // 帧体长度
+-    int packetLen{-1};      // 当前包总长度
+-    uint16_t frameId{0};    // 帧ID
+-    uint8_t packetId{0};    // 分包序号
+-};
+-
+-struct NetInfo {
+-    std::string ip;
+-    int port;
+-    FromType fromType;
+-};
+-
+-struct DataInfo : public NetInfo {
+-    const char* buffer;
+-    ssize_t len;
+-};
+-struct CmdInfo : public NetInfo {
+-    int type;
+-    int command;
+-};
+-};  // namespace types
++} // namespace types
++#include "command_records.h"
+diff --git a/src/S10_sdk_deploy/include/types/custom_types.h b/src/S10_sdk_deploy/include/types/custom_types.h
+index 8450bc3..4ba2bd8 100644
+--- a/src/S10_sdk_deploy/include/types/custom_types.h
++++ b/src/S10_sdk_deploy/include/types/custom_types.h
+@@ -1,6 +1,6 @@
+ #pragma once
+ 
+-#include "common_types.h"
++#include "command_records.h"
+ 
+ namespace types{
+     enum RobotName{
+diff --git a/src/S10_sdk_deploy/include/utils/basic_function.hpp b/src/S10_sdk_deploy/include/utils/basic_function.hpp
+index 0bf99ab..690b9a3 100644
+--- a/src/S10_sdk_deploy/include/utils/basic_function.hpp
++++ b/src/S10_sdk_deploy/include/utils/basic_function.hpp
+@@ -10,6 +10,7 @@
+  */
+ #pragma once
+ #include "common_types.h"
++#include <Eigen/Geometry>
+ #include "custom_types.h"
+ 
+ using namespace types;
+diff --git a/src/S10_sdk_deploy/interface/network/multi_pkt_frame.hpp b/src/S10_sdk_deploy/interface/network/multi_pkt_frame.hpp
+index ac299ee..f6f8ae7 100644
+--- a/src/S10_sdk_deploy/interface/network/multi_pkt_frame.hpp
++++ b/src/S10_sdk_deploy/interface/network/multi_pkt_frame.hpp
+@@ -18,7 +18,7 @@
+ #include <unordered_map>
+ #include <vector>
+ 
+-#include "common_types.h"
++#include "command_records.h"
+ 
+ class MultiPktFrame {
+ public:
+diff --git a/src/S10_sdk_deploy/interface/network/udp_server.hpp b/src/S10_sdk_deploy/interface/network/udp_server.hpp
+index 9004a5f..a0ec062 100644
+--- a/src/S10_sdk_deploy/interface/network/udp_server.hpp
++++ b/src/S10_sdk_deploy/interface/network/udp_server.hpp
+@@ -25,7 +25,7 @@
+ #include <thread>
+ #include <vector>
+ 
+-#include "common_types.h"
++#include "command_records.h"
+ #include "gamepad_interface.hpp"
+ #include "multi_pkt_frame.hpp"
+ #include "thread_pool.hpp"
+@@ -39,7 +39,9 @@ class GamepadInterface;
+ 
+ class UdpServer {
+ public:
+-    UdpServer(GamepadInterface* gp) : mGamepadInterface_(gp) {
++    // Preserve the original ownership-transferring constructor for SDK clients.
++    explicit UdpServer(GamepadInterface* gp) : UdpServer(std::shared_ptr<GamepadInterface>(gp)) {}
++    explicit UdpServer(std::shared_ptr<GamepadInterface> gp) : mGamepadInterface_(std::move(gp)) {
+         mThreadPool_ = std::make_unique<ThreadPool>(10);
+         mPktFrame_ = std::make_unique<MultiPktFrame>();
+ 
+@@ -223,5 +225,5 @@ private:
+ 
+     std::unique_ptr<ThreadPool> mThreadPool_;
+     std::unique_ptr<MultiPktFrame> mPktFrame_;
+-    std::unique_ptr<GamepadInterface> mGamepadInterface_;
++    std::shared_ptr<GamepadInterface> mGamepadInterface_;
+ };
+\ No newline at end of file
+diff --git a/src/S10_sdk_deploy/interface/robot/hardware/dds_interface.hpp b/src/S10_sdk_deploy/interface/robot/hardware/dds_interface.hpp
+index df168c4..08a5fb9 100644
+--- a/src/S10_sdk_deploy/interface/robot/hardware/dds_interface.hpp
++++ b/src/S10_sdk_deploy/interface/robot/hardware/dds_interface.hpp
+@@ -49,10 +49,10 @@ protected:
+     double time_stamp_;
+     float remain_bat;
+ 
+-    rclcpp::Publisher<drdds::msg::JointsDataCmd>::SharedPtr joint_cmd_pub_;
+-    rclcpp::Subscription<drdds::msg::JointsData>::SharedPtr joint_data_sub_;
+-    rclcpp::Subscription<drdds::msg::ImuData>::SharedPtr imu_data_sub_;
+-    rclcpp::Subscription<drdds::msg::BatteryData>::SharedPtr health_data_sub_;
++    std::shared_ptr<s10_ros::Topic<drdds::msg::JointsDataCmd>> joint_cmd_pub_;
++    s10_ros::Subscriber joint_data_sub_;
++    s10_ros::Subscriber imu_data_sub_;
++    s10_ros::Subscriber health_data_sub_;
+ 
+ 
+     bool IsDataUpdatedFinished() {
+@@ -73,7 +73,7 @@ protected:
+         while (!IsDataUpdatedFinished()) {
+             ++cnt;
+             this->RefreshRobotData();
+-            rclcpp::spin_some(this->get_node());
++            s10_ros::run_some(this->get_node());
+             current_joint_pos = this->GetJointPosition();
+ 
+             for (int i = 0; i < dof_num_; ++i) {
+@@ -124,12 +124,12 @@ public:
+         joint_data_id_.resize(dof_num_);
+         battery_data_.resize(BATTERY_DATA_SIZE);
+ 
+-        joint_cmd_pub_ = node_->create_publisher<drdds::msg::JointsDataCmd>("/JOINTS_CMD", 10);
+-        joint_data_sub_ = node_->create_subscription<drdds::msg::JointsData>("/JOINTS_DATA", rclcpp::QoS(10).best_effort(),
++        joint_cmd_pub_ = std::make_shared<s10_ros::Topic<drdds::msg::JointsDataCmd>>(node_, "/JOINTS_CMD");
++        joint_data_sub_ = s10_ros::bind<drdds::msg::JointsData>(node_, "/JOINTS_DATA", s10_ros::Profile::best_effort,
+                                     std::bind(&DdsInterface::Handler, this,std::placeholders::_1));
+-        imu_data_sub_ = node_->create_subscription<drdds::msg::ImuData>("/IMU_DATA", rclcpp::SensorDataQoS(),
++        imu_data_sub_ = s10_ros::bind<drdds::msg::ImuData>(node_, "/IMU_DATA", s10_ros::Profile::sensor,
+                                     std::bind(&DdsInterface::HandlerIMU, this, std::placeholders::_1));
+-        health_data_sub_ = node_->create_subscription<drdds::msg::BatteryData>("/BATTERY_DATA", 10,
++        health_data_sub_ = s10_ros::bind<drdds::msg::BatteryData>(node_, "/BATTERY_DATA", s10_ros::Profile::reliable,
+                                     std::bind(&DdsInterface::HandlerHealth, this, std::placeholders::_1));
+         
+         sleep(1);
+@@ -259,14 +259,14 @@ public:
+             driver_status_[i] = msg->data.joints_data[i].status_word;
+             joint_data_id_[i] = uint16_t(run_cnt_);
+         }
+-        ri_ts_ = rclcpp::Time(msg->header.stamp).seconds();
++        ri_ts_ = s10_ros::seconds(msg->header.stamp.sec, msg->header.stamp.nanosec);
+     }
+ 
+     void HandlerIMU(const drdds::msg::ImuData::SharedPtr msg) {
+         rpy_ << msg->data.roll, msg->data.pitch, msg->data.yaw;
+         acc_ << msg->data.acc_x, msg->data.acc_y, msg->data.acc_z;
+         omega_body_ << msg->data.omega_x, msg->data.omega_y, msg->data.omega_z;
+-        imu_ts_ = rclcpp::Time(msg->header.stamp).seconds();
++        imu_ts_ = s10_ros::seconds(msg->header.stamp.sec, msg->header.stamp.nanosec);
+     }
+ 
+     void HandlerHealth(const drdds::msg::BatteryData::SharedPtr msg) {
+diff --git a/src/S10_sdk_deploy/interface/robot/hardware/s10_interface.hpp b/src/S10_sdk_deploy/interface/robot/hardware/s10_interface.hpp
+index 6a0e47f..c44e5ec 100644
+--- a/src/S10_sdk_deploy/interface/robot/hardware/s10_interface.hpp
++++ b/src/S10_sdk_deploy/interface/robot/hardware/s10_interface.hpp
+@@ -16,7 +16,7 @@ protected:
+             ++cnt;
+             usleep(1000);
+ 
+-            rclcpp::spin_some(this->get_node());
++            s10_ros::run_some(this->get_node());
+             current_joint_pos = this->GetJointPosition();
+             for (int i = 0; i < dof_num_; ++i) {
+                 if (!data_updated_[i] && current_joint_pos(i) != last_joint_pos(i) &&
+diff --git a/src/S10_sdk_deploy/interface/robot/robot_interface.h b/src/S10_sdk_deploy/interface/robot/robot_interface.h
+index 7f2fc5e..eac500c 100644
+--- a/src/S10_sdk_deploy/interface/robot/robot_interface.h
++++ b/src/S10_sdk_deploy/interface/robot/robot_interface.h
+@@ -12,7 +12,7 @@
+ 
+ #include "common_types.h"
+ #include <atomic>
+-#include "rclcpp/rclcpp.hpp"
++#include "ros_link.hpp"
+ using namespace types;
+ 
+ namespace interface{
+@@ -30,7 +30,7 @@ public:
+     RobotInterface(const std::string& robot_name, int dof_num):robot_name_(robot_name), dof_num_(dof_num){
+         start_flag_ = true;
+         joint_cmd_ = Eigen::Matrix<float, Eigen::Dynamic, 5>::Zero(dof_num_, 5);
+-        node_ = std::make_shared<rclcpp::Node>("rl_deploy");
++        node_ = s10_ros::make_node();
+ 
+     }
+     virtual ~RobotInterface(){};
+@@ -39,9 +39,9 @@ public:
+     const int dof_num_;
+     Eigen::Matrix<float, Eigen::Dynamic, 5> joint_cmd_;
+     std::atomic<bool> start_flag_;
+-    rclcpp::Node::SharedPtr node_;
++    s10_ros::Node node_;
+ 
+-    rclcpp::Node::SharedPtr get_node() {
++    s10_ros::Node get_node() {
+         return node_;
+     }
+     /**
+diff --git a/src/S10_sdk_deploy/interface/user_command/dds_command_interface.hpp b/src/S10_sdk_deploy/interface/user_command/dds_command_interface.hpp
+index 589e886..67606dd 100644
+--- a/src/S10_sdk_deploy/interface/user_command/dds_command_interface.hpp
++++ b/src/S10_sdk_deploy/interface/user_command/dds_command_interface.hpp
+@@ -12,9 +12,10 @@
+ #pragma once
+ 
+ #include "user_command_interface.h"
++#include "motion_state_feedback.hpp"
+ #include "drdds/msg/steer.hpp"
+ #include "std_msgs/msg/string.hpp"
+-#include "rclcpp/rclcpp.hpp"
++#include "ros_link.hpp"
+ 
+ #include <chrono>
+ #include <cstring>
+@@ -28,9 +29,9 @@ using namespace types;
+ 
+ class DdsCommandInterface : public UserCommandInterface {
+ private:
+-    rclcpp::Node::SharedPtr node_;
+-    rclcpp::Subscription<drdds::msg::Steer>::SharedPtr steer_sub_;
+-    rclcpp::Subscription<std_msgs::msg::String>::SharedPtr key_sub_;
++    s10_ros::Node node_;
++    s10_ros::Subscriber steer_sub_;
++    s10_ros::Subscriber key_sub_;
+ 
+     std::mutex cmd_mutex_;
+ 
+@@ -107,7 +108,7 @@ public:
+      * @brief 设置 ROS 2 节点（需在 Start 前调用）
+      * @param node  共享的 rclcpp 节点指针
+      */
+-    void SetNode(rclcpp::Node::SharedPtr node) {
++    void SetNode(s10_ros::Node node) {
+         node_ = node;
+     }
+ 
+@@ -118,13 +119,11 @@ public:
+         }
+ 
+         // 订阅 /STEER 话题（轴指令），参考 basic_server 发出端
+-        steer_sub_ = node_->create_subscription<drdds::msg::Steer>(
+-            "/STEER", 10,
++        steer_sub_ = s10_ros::bind<drdds::msg::Steer>(node_, "/STEER", s10_ros::Profile::reliable,
+             std::bind(&DdsCommandInterface::SteerCallback, this, std::placeholders::_1));
+ 
+         // 订阅 /GAMEPAD_KEY 话题（按键），参考 basic_server 发出端
+-        key_sub_ = node_->create_subscription<std_msgs::msg::String>(
+-            "/GAMEPAD_KEY", 10,
++        key_sub_ = s10_ros::bind<std_msgs::msg::String>(node_, "/GAMEPAD_KEY", s10_ros::Profile::reliable,
+             std::bind(&DdsCommandInterface::KeyCallback, this, std::placeholders::_1));
+ 
+         std::cout << "\n╔════════════════════════════════════════════════╗\n"
+diff --git a/src/S10_sdk_deploy/interface/user_command/gamepad_interface.hpp b/src/S10_sdk_deploy/interface/user_command/gamepad_interface.hpp
+index d43c8f4..407d238 100644
+--- a/src/S10_sdk_deploy/interface/user_command/gamepad_interface.hpp
++++ b/src/S10_sdk_deploy/interface/user_command/gamepad_interface.hpp
+@@ -28,13 +28,15 @@
+ #include <unordered_map>
+ #include <vector>
+ 
+-#include "common_types.h"
++#include "command_records.h"
+ #include "custom_types.h"
+ #include "heartbeat.hpp"
+ #include "json.hpp"
+ #include "user_command_interface.h"
+ 
+ using json = nlohmann::json;
++std::string s10_encode_response(const json& document);
++bool s10_decode_command(const char* buf, int len, json& document, int& type, int& command, json& items);
+ 
+ class GamepadInterface : public UserCommandInterface {
+ public:
+@@ -274,37 +276,7 @@ private:
+     std::unordered_map<int, std::unordered_map<int, HANDLE_FUNC>> mHandleMap_;
+ 
+     bool ParseJson(const char* buf, int len, json& document, int& type, int& command, json& items) {
+-        if (!buf || len == 0) return false;
+-
+-        try {
+-            document = json::parse(buf, buf + len);
+-
+-            if (!document.is_object() || !document.contains("PatrolDevice"))
+-                throw std::runtime_error("No PatrolDevice");
+-
+-            json& root = document["PatrolDevice"];
+-            if (!root.is_object()) throw std::runtime_error("PatrolDevice not object");
+-
+-            if (!root.contains("Items")) throw std::runtime_error("No Items");
+-
+-            items = root["Items"];
+-
+-            if (!root.contains("Type") || !root.contains("Command")) throw std::runtime_error("No Type/Command");
+-
+-            if (!root["Type"].is_number_integer() || !root["Command"].is_number_integer())
+-                throw std::runtime_error("Type/Command not Int");
+-
+-            type = root["Type"].get<int>();
+-            command = root["Command"].get<int>();
+-
+-        } catch (const json::parse_error& e) {
+-            std::cerr << "JSON Parse Error: " << e.what() << std::endl;
+-            return false;
+-        } catch (const std::exception& e) {
+-            std::cerr << "JSON Logic Error: " << e.what() << std::endl;
+-            return false;
+-        }
+-        return true;
++        return s10_decode_command(buf, len, document, type, command, items);
+     }
+ 
+     void JSONRootToBroker(const int& type, const int& command, json& root, bool isNew = false) {
+@@ -331,7 +303,7 @@ private:
+             document["PatrolDevice"]["Items"]["ErrorMessage"] = errorMsg;
+         }
+ 
+-        res = document.dump();
++        res = s10_encode_response(document);
+         return res;
+     }
+ 
+@@ -415,21 +387,21 @@ private:
+                         KeyCode code = keyMap[keyStr];
+                         switch (code) {
+                             case KeyCode::L1:
+-                                if (msfb_->GetCurrentState() == RobotMotionState::WaitingForStand 
+-                                    || msfb_->GetCurrentState() == RobotMotionState::LieDown) {
++                                if (s10_command_state(msfb_) == RobotMotionState::WaitingForStand
++                                    || s10_command_state(msfb_) == RobotMotionState::LieDown) {
+                                     usr_cmd_->target_mode = uint8_t(RobotMotionState::StandingUp);
+                                     std::cout << "[MODE] Standing Up\n";
+                                 }
+                                 break;
+                             case KeyCode::L2:
+-                                if (msfb_->GetCurrentState() == RobotMotionState::StandingUp) {
++                                if (s10_command_state(msfb_) == RobotMotionState::StandingUp) {
+                                     usr_cmd_->target_mode = uint8_t(RobotMotionState::RLControlMode);
+                                     std::cout << "[MODE] RL Control\n";
+                                 }
+                                 break;
+                             case KeyCode::R1:
+-                                if (msfb_->GetCurrentState() == RobotMotionState::StandingUp
+-                                    || msfb_->GetCurrentState() == RobotMotionState::RLControlMode) {
++                                if (s10_command_state(msfb_) == RobotMotionState::StandingUp
++                                    || s10_command_state(msfb_) == RobotMotionState::RLControlMode) {
+                                     usr_cmd_->target_mode = uint8_t(RobotMotionState::LieDown);
+                                     std::cout << "[MODE] Lie Down\n";
+                                 }
+diff --git a/src/S10_sdk_deploy/interface/user_command/keyboard_interface.hpp b/src/S10_sdk_deploy/interface/user_command/keyboard_interface.hpp
+index 11c66b0..3f73c7d 100644
+--- a/src/S10_sdk_deploy/interface/user_command/keyboard_interface.hpp
++++ b/src/S10_sdk_deploy/interface/user_command/keyboard_interface.hpp
+@@ -2,6 +2,7 @@
+ #pragma once
+ 
+ #include "user_command_interface.h"
++#include "motion_state_feedback.hpp"
+ #include "custom_types.h"
+ #include <thread>
+ #include <atomic>
+diff --git a/src/S10_sdk_deploy/interface/user_command/keyboard_interface_sim.hpp b/src/S10_sdk_deploy/interface/user_command/keyboard_interface_sim.hpp
+index 9b953e1..4fefb60 100644
+--- a/src/S10_sdk_deploy/interface/user_command/keyboard_interface_sim.hpp
++++ b/src/S10_sdk_deploy/interface/user_command/keyboard_interface_sim.hpp
+@@ -6,6 +6,7 @@
+ #pragma once
+ 
+ #include "user_command_interface.h"
++#include "motion_state_feedback.hpp"
+ #include "custom_types.h"
+ #include <libevdev-1.0/libevdev/libevdev.h>
+ #include <fcntl.h>
+diff --git a/src/S10_sdk_deploy/interface/user_command/user_command_interface.h b/src/S10_sdk_deploy/interface/user_command/user_command_interface.h
+index 774cd3a..7b4645c 100644
+--- a/src/S10_sdk_deploy/interface/user_command/user_command_interface.h
++++ b/src/S10_sdk_deploy/interface/user_command/user_command_interface.h
+@@ -10,9 +10,11 @@
+  */
+ #pragma once
+ 
+-#include "common_types.h"
++#include "command_records.h"
++#include <cstring>
+ #include "custom_types.h"
+-#include "motion_state_feedback.hpp"
++class MotionStateFeedback;
++uint8_t s10_command_state(MotionStateFeedback*);
+ 
+ using namespace types;
+ 
+diff --git a/src/S10_sdk_deploy/launch/decode_command.cpp b/src/S10_sdk_deploy/launch/decode_command.cpp
+new file mode 100644
+index 0000000..ae3b570
+--- /dev/null
++++ b/src/S10_sdk_deploy/launch/decode_command.cpp
+@@ -0,0 +1,41 @@
++// The original decoder runs here, independently of the UDP and input code.
++#include <iostream>
++#include "json.hpp"
++using json = nlohmann::json;
++bool s10_decode_command(const char* buf, int len, json& document, int& type, int& command, json& items) {
++        if (!buf || len == 0) return false;
++
++        try {
++            document = json::parse(buf, buf + len);
++
++            if (!document.is_object() || !document.contains("PatrolDevice"))
++                throw std::runtime_error("No PatrolDevice");
++
++            json& root = document["PatrolDevice"];
++            if (!root.is_object()) throw std::runtime_error("PatrolDevice not object");
++
++            if (!root.contains("Items")) throw std::runtime_error("No Items");
++
++            items = root["Items"];
++
++            if (!root.contains("Type") || !root.contains("Command")) throw std::runtime_error("No Type/Command");
++
++            if (!root["Type"].is_number_integer() || !root["Command"].is_number_integer())
++                throw std::runtime_error("Type/Command not Int");
++
++            type = root["Type"].get<int>();
++            command = root["Command"].get<int>();
++
++        } catch (const json::parse_error& e) {
++            std::cerr << "JSON Parse Error: " << e.what() << std::endl;
++            return false;
++        } catch (const std::exception& e) {
++            std::cerr << "JSON Logic Error: " << e.what() << std::endl;
++            return false;
++        }
++        return true;
++    }
++
++std::string s10_encode_response(const json& document) {
++    return document.dump();
++}
+diff --git a/src/S10_sdk_deploy/launch/device_factory.cpp b/src/S10_sdk_deploy/launch/device_factory.cpp
+new file mode 100644
+index 0000000..aacbbe9
+--- /dev/null
++++ b/src/S10_sdk_deploy/launch/device_factory.cpp
+@@ -0,0 +1,19 @@
++#include "common_types.h"
++#include "custom_types.h"
++#include "basic_function.hpp"
++#include "robot_interface.h"
++#include "user_command_interface.h"
++using interface::RobotInterface;
++using interface::BATTERY_DATA_SIZE;
++#include "hardware/s10_interface.hpp"
++#include "dds_command_interface.hpp"
++
++std::shared_ptr<interface::RobotInterface> make_s10_hardware(){
++    return std::make_shared<S10Interface>("S10");
++}
++std::shared_ptr<interface::UserCommandInterface> make_s10_dds(types::RobotName name){
++    return std::make_shared<DdsCommandInterface>(name);
++}
++void set_s10_command_node(const std::shared_ptr<interface::UserCommandInterface>& user,const s10_ros::Node& node){
++    if(auto dds=std::dynamic_pointer_cast<DdsCommandInterface>(user))dds->SetNode(node);
++}
+diff --git a/src/S10_sdk_deploy/launch/gamepad_factory.cpp b/src/S10_sdk_deploy/launch/gamepad_factory.cpp
+new file mode 100644
+index 0000000..8d4b475
+--- /dev/null
++++ b/src/S10_sdk_deploy/launch/gamepad_factory.cpp
+@@ -0,0 +1,21 @@
++#include <cmath>
++#include <unistd.h>
++#include <algorithm>
++#include <cstdlib>
++#include <sstream>
++#include <utility>
++#include <cstring>
++#include <ctime>
++#include <cstdio>
++#include <iomanip>
++#include "command_records.h"
++using namespace types;
++#include "user_command_interface.h"
++using namespace interface;
++#include "udp_server.hpp"
++std::shared_ptr<interface::UserCommandInterface>
++make_s10_gamepad(types::RobotName name,std::shared_ptr<UdpServer>& server){
++    auto device=std::make_shared<GamepadInterface>(name);
++    server=std::make_shared<UdpServer>(device);
++    return device;
++}
+diff --git a/src/S10_sdk_deploy/launch/policy_factory.cpp b/src/S10_sdk_deploy/launch/policy_factory.cpp
+new file mode 100644
+index 0000000..0dfeea4
+--- /dev/null
++++ b/src/S10_sdk_deploy/launch/policy_factory.cpp
+@@ -0,0 +1,5 @@
++#include <unordered_map>
++#include "s10_policy_runner.hpp"
++std::shared_ptr<PolicyRunnerBase> make_s10_policy(const std::string& name,const std::string& path) {
++    return std::make_shared<S10PolicyRunner>(name,path);
++}
+diff --git a/src/S10_sdk_deploy/launch/ros_link.cpp b/src/S10_sdk_deploy/launch/ros_link.cpp
+new file mode 100644
+index 0000000..d31950b
+--- /dev/null
++++ b/src/S10_sdk_deploy/launch/ros_link.cpp
+@@ -0,0 +1,109 @@
++#include "ros_link.hpp"
++#include <rclcpp/node.hpp>
++#include <rclcpp/publisher_base.hpp>
++#include <rclcpp/subscription_base.hpp>
++#include <rclcpp/serialized_message.hpp>
++#include <rclcpp/executors.hpp>
++#include <rclcpp/exceptions.hpp>
++#include <rclcpp/utilities.hpp>
++#include <rclcpp/time.hpp>
++#include <rclcpp/version.h>
++#include <rcl/error_handling.h>
++#include <rmw/qos_profiles.h>
++
++// Keep a real rclcpp node and executor. Message construction and dispatch are
++// type checked in ros_link.hpp. This one non-templated receiver serves all
++// five subscriptions; the middleware still receives the generated type support.
++namespace s10_ros {
++namespace {
++rcl_subscription_options_t options(Profile profile) {
++    auto opts = rcl_subscription_get_default_options();
++    opts.qos = profile == Profile::sensor ? rmw_qos_profile_sensor_data : rmw_qos_profile_default;
++    if (profile != Profile::sensor) opts.qos.depth = 10;
++    if (profile == Profile::best_effort) opts.qos.reliability = RMW_QOS_POLICY_RELIABILITY_BEST_EFFORT;
++    return opts;
++}
++class Incoming final : public rclcpp::SubscriptionBase {
++    Factory factory_;
++    Copy copy_;
++    Callback callback_;
++public:
++    Incoming(const Node& node, const char* name, const rosidl_message_type_support_t& type,
++             Profile profile, Factory make, Copy copy, Callback cb)
++#if RCLCPP_VERSION_MAJOR >= 28
++        : rclcpp::SubscriptionBase(node->get_node_base_interface().get(), type, name, options(profile),
++              rclcpp::SubscriptionEventCallbacks{}, true, rclcpp::DeliveredMessageKind::ROS_MESSAGE),
++#else
++        : rclcpp::SubscriptionBase(node->get_node_base_interface().get(), type, name, options(profile), false),
++#endif
++          factory_(make), copy_(copy), callback_(std::move(cb)) {}
++    Payload create_message() override { return factory_(); }
++    void return_message(Payload& x) override { x.reset(); }
++    void handle_message(Payload& x, const rclcpp::MessageInfo&) override { callback_(x); }
++    void handle_loaned_message(void* x, const rclcpp::MessageInfo&) override {
++        // Never let the callback keep a loan after its owner returns it.
++        callback_(copy_(x));
++    }
++    std::shared_ptr<rclcpp::SerializedMessage> create_serialized_message() override {
++        return std::make_shared<rclcpp::SerializedMessage>();
++    }
++    void return_serialized_message(std::shared_ptr<rclcpp::SerializedMessage>& x) override { x.reset(); }
++    void handle_serialized_message(const std::shared_ptr<rclcpp::SerializedMessage>&,
++                                   const rclcpp::MessageInfo&) override {
++        throw std::logic_error("S10 registered a typed subscription");
++    }
++#if RCLCPP_VERSION_MAJOR >= 28
++    // Jazzy has additional virtual methods for dynamic subscriptions.
++    // A ROS_MESSAGE subscription, as in the standard rclcpp::Subscription<T>,
++    // never consumes a DynamicMessage.
++    using Dynamic = rclcpp::dynamic_typesupport::DynamicMessage::SharedPtr;
++    [[noreturn]] static void typed_only() {
++        throw std::logic_error("This subscriber uses generated ROS messages.");
++    }
++    rclcpp::dynamic_typesupport::DynamicMessageType::SharedPtr get_shared_dynamic_message_type() override { typed_only(); }
++    Dynamic get_shared_dynamic_message() override { typed_only(); }
++    rclcpp::dynamic_typesupport::DynamicSerializationSupport::SharedPtr get_shared_dynamic_serialization_support() override { typed_only(); }
++    Dynamic create_dynamic_message() override { typed_only(); }
++    void return_dynamic_message(Dynamic&) override { typed_only(); }
++    void handle_dynamic_message(const Dynamic&, const rclcpp::MessageInfo&) override { typed_only(); }
++#endif
++};
++}
++void initialize(){ rclcpp::init(0,nullptr); }
++void shutdown(){ rclcpp::shutdown(); }
++bool running(){ return rclcpp::ok(); }
++Node make_node(){ return std::make_shared<rclcpp::Node>("rl_deploy"); }
++void run(const Node& n){ rclcpp::spin(n); }
++void run_some(const Node& n){ rclcpp::spin_some(n); }
++double seconds(int32_t sec,uint32_t ns) {
++    builtin_interfaces::msg::Time stamp;
++    stamp.sec=sec;stamp.nanosec=ns;
++    return rclcpp::Time(stamp).seconds();
++}
++Subscriber listen(const Node& n, const char* name, const rosidl_message_type_support_t& t,
++                  Profile profile, Factory make, Copy copy, Callback callback) {
++    auto sub=std::make_shared<Incoming>(n,name,t,profile,make,copy,std::move(callback));
++    n->get_node_topics_interface()->add_subscription(sub,nullptr);
++    return sub;
++}
++Publisher advertise(const Node& n, const char* name, const rosidl_message_type_support_t& t) {
++    auto opts=rcl_publisher_get_default_options();
++    opts.qos=rmw_qos_profile_default;
++    opts.qos.depth=10;
++#if RCLCPP_VERSION_MAJOR >= 28
++    auto pub=std::make_shared<rclcpp::PublisherBase>(n->get_node_base_interface().get(),name,t,opts,
++                                                    rclcpp::PublisherEventCallbacks{}, true);
++#else
++    auto pub=std::make_shared<rclcpp::PublisherBase>(n->get_node_base_interface().get(),name,t,opts);
++#endif
++    n->get_node_topics_interface()->add_publisher(pub,nullptr);
++    return pub;
++}
++void write(const Publisher& p,const void* data){
++    auto handle=p->get_publisher_handle();
++    auto code=rcl_publish(handle.get(),data,nullptr);
++    if(code==RCL_RET_OK)return;
++    if(code==RCL_RET_PUBLISHER_INVALID && !rclcpp::ok()) {rcl_reset_error();return;}
++    rclcpp::exceptions::throw_from_rcl_error(code,"S10 command publisher");
++}
++} // namespace s10_ros
+diff --git a/src/S10_sdk_deploy/launch/ros_link.hpp b/src/S10_sdk_deploy/launch/ros_link.hpp
+new file mode 100644
+index 0000000..f6a2856
+--- /dev/null
++++ b/src/S10_sdk_deploy/launch/ros_link.hpp
+@@ -0,0 +1,50 @@
++#pragma once
++#include <functional>
++#include <memory>
++#include <string>
++#include <utility>
++#include <rosidl_runtime_c/message_type_support_struct.h>
++#include <rosidl_typesupport_cpp/message_type_support.hpp>
++
++namespace rclcpp {
++class Node;
++class SubscriptionBase;
++class PublisherBase;
++}
++
++namespace s10_ros {
++using Node = std::shared_ptr<rclcpp::Node>;
++using Subscriber = std::shared_ptr<rclcpp::SubscriptionBase>;
++using Publisher = std::shared_ptr<rclcpp::PublisherBase>;
++using Payload = std::shared_ptr<void>;
++using Callback = std::function<void(const Payload&)>;
++using Factory = Payload (*)();
++using Copy = Payload (*)(const void*);
++enum class Profile { reliable, best_effort, sensor };
++
++void initialize();
++void shutdown();
++bool running();
++Node make_node();
++void run(const Node&);
++void run_some(const Node&);
++double seconds(int32_t sec, uint32_t nanosec);
++Publisher advertise(const Node&, const char*, const rosidl_message_type_support_t&);
++void write(const Publisher&, const void*);
++Subscriber listen(const Node&, const char*, const rosidl_message_type_support_t&, Profile, Factory, Copy, Callback);
++
++template<class T> class Topic {
++    Publisher pub_;
++public:
++    Topic(const Node& node, const char* name)
++        : pub_(advertise(node, name, *rosidl_typesupport_cpp::get_message_type_support_handle<T>())) {}
++    void publish(const T& data) const { write(pub_, &data); }
++};
++template<class T, class Fn>
++Subscriber bind(const Node& node, const char* name, Profile qos, Fn handler) {
++    return listen(node, name, *rosidl_typesupport_cpp::get_message_type_support_handle<T>(), qos,
++        []() -> Payload { return std::make_shared<T>(); },
++        [](const void* src) -> Payload { return std::make_shared<T>(*static_cast<const T*>(src)); },
++        [fn=std::move(handler)](const Payload& data) { fn(std::static_pointer_cast<T>(data)); });
++}
++} // namespace s10_ros
+diff --git a/src/S10_sdk_deploy/main.cpp b/src/S10_sdk_deploy/main.cpp
+index ebc459a..3848fb1 100644
+--- a/src/S10_sdk_deploy/main.cpp
++++ b/src/S10_sdk_deploy/main.cpp
+@@ -11,9 +11,11 @@
+ using namespace types;
+ MotionStateFeedback StateBase::msfb_ = MotionStateFeedback();
+ 
++uint8_t s10_command_state(MotionStateFeedback* source){return source->GetCurrentState();}
++
+ int main(){
+     std::cout << "State Machine Start Running" << std::endl;
+-    rclcpp::init(0, 0);
++    s10_ros::initialize();
+     //KeyBoard control
+     std::shared_ptr<StateMachineBase> fsm = std::make_shared<qw::QwStateMachine>(RobotName::S10, RemoteCommandType::kKeyBoard);
+     //Gamepad control (UDP)
+@@ -25,6 +27,6 @@ int main(){
+     fsm->Run();
+     fsm->Stop();
+ 
+-    rclcpp::shutdown();
++    s10_ros::shutdown();
+     return 0;
+ }
+diff --git a/src/S10_sdk_deploy/package.xml b/src/S10_sdk_deploy/package.xml
+index 4633fa4..6bdc1e2 100644
+--- a/src/S10_sdk_deploy/package.xml
++++ b/src/S10_sdk_deploy/package.xml
+@@ -9,8 +9,11 @@
+   <buildtool_depend>ament_cmake</buildtool_depend>
+ 
+   <depend>rclcpp</depend>
++  <depend>rcl</depend>
++  <depend>rcutils</depend>
+   <depend>std_msgs</depend>
+   <depend>drdds</depend>
++  <build_depend>s10_compile_core</build_depend>
+ 
+   <test_depend>ament_lint_auto</test_depend>
+   <test_depend>ament_lint_common</test_depend>
+diff --git a/src/S10_sdk_deploy/run_policy/policy_gains.cpp b/src/S10_sdk_deploy/run_policy/policy_gains.cpp
+new file mode 100644
+index 0000000..cccfa75
+--- /dev/null
++++ b/src/S10_sdk_deploy/run_policy/policy_gains.cpp
+@@ -0,0 +1,11 @@
++#include "policy_gains.hpp"
++
++namespace s10_policy_config {
++namespace {
++constexpr Gains defaults = {
++    {80.0f, 80.0f, 80.0f, 0.0f},
++    {2.0f, 2.0f, 2.0f, 0.8f}
++};
++}
++const Gains& current() noexcept { return defaults; }
++}  // namespace s10_policy_config
+diff --git a/src/S10_sdk_deploy/run_policy/policy_gains.hpp b/src/S10_sdk_deploy/run_policy/policy_gains.hpp
+new file mode 100644
+index 0000000..6753deb
+--- /dev/null
++++ b/src/S10_sdk_deploy/run_policy/policy_gains.hpp
+@@ -0,0 +1,12 @@
++#pragma once
++
++// Four values for a leg module (three joints and one wheel). The runner
++// still performs the original fourfold expansion at construction time.
++// This small interface deliberately has no Eigen, ROS or ONNX dependency.
++namespace s10_policy_config {
++struct Gains {
++    float kp[4];
++    float kd[4];
++};
++const Gains& current() noexcept;
++}  // namespace s10_policy_config
+diff --git a/src/S10_sdk_deploy/run_policy/policy_runner_base.hpp b/src/S10_sdk_deploy/run_policy/policy_runner_base.hpp
+index e8c9da3..9843a02 100644
+--- a/src/S10_sdk_deploy/run_policy/policy_runner_base.hpp
++++ b/src/S10_sdk_deploy/run_policy/policy_runner_base.hpp
+@@ -13,7 +13,7 @@
+ 
+ #include "common_types.h"
+ #include "basic_function.hpp"
+-#include "onnxruntime_cxx_api.h"
++
+ 
+ using namespace types;
+ 
+diff --git a/src/S10_sdk_deploy/run_policy/s10_policy_runner.hpp b/src/S10_sdk_deploy/run_policy/s10_policy_runner.hpp
+index b32fe3d..ca14173 100644
+--- a/src/S10_sdk_deploy/run_policy/s10_policy_runner.hpp
++++ b/src/S10_sdk_deploy/run_policy/s10_policy_runner.hpp
+@@ -12,7 +12,9 @@
+ #pragma once
+ #define PI 3.14159265358979323846
+ 
++#include <Eigen/LU>
+ #include "policy_runner_base.hpp"
++#include "policy_gains.hpp"
+ #include <ctime>
+ #include <cmath>
+ #include <utility>
+@@ -112,8 +114,9 @@ public:
+ 
+         // 加载模型
+         session_ = Ort::Session(env_, policy_path_.c_str(), session_options_);
+-        kp_ = Vec4f(80, 80, 80, 0.).replicate(4, 1);
+-        kd_ = Vec4f(2, 2, 2, 0.8).replicate(4, 1);
++        const auto& gains = s10_policy_config::current();
++        kp_ = Eigen::Map<const Vec4f>(gains.kp).replicate(4, 1);
++        kd_ = Eigen::Map<const Vec4f>(gains.kd).replicate(4, 1);
+         
+         robot2policy_idx = generate_permutation(robot_order, policy_order);
+         policy2robot_idx = generate_permutation(policy_order, robot_order);
+diff --git a/src/S10_sdk_deploy/state_machine/quadruped_wheel/qw_state_machine.hpp b/src/S10_sdk_deploy/state_machine/quadruped_wheel/qw_state_machine.hpp
+index 2417904..a835718 100644
+--- a/src/S10_sdk_deploy/state_machine/quadruped_wheel/qw_state_machine.hpp
++++ b/src/S10_sdk_deploy/state_machine/quadruped_wheel/qw_state_machine.hpp
+@@ -18,9 +18,13 @@
+ #include "quadruped_wheel/rl_control_state.hpp"
+ #include "quadruped_wheel/liedown_state.hpp"
+ #include "keyboard_interface.hpp"
+-#include "hardware/s10_interface.hpp"
+-#include "udp_server.hpp"
+-#include "dds_command_interface.hpp"
++std::shared_ptr<interface::RobotInterface> make_s10_hardware();
++std::shared_ptr<interface::UserCommandInterface> make_s10_dds(types::RobotName);
++void set_s10_command_node(const std::shared_ptr<interface::UserCommandInterface>&, const s10_ros::Node&);
++class UdpServer;
++std::shared_ptr<interface::UserCommandInterface>
++make_s10_gamepad(types::RobotName, std::shared_ptr<UdpServer>&);
++
+ 
+ namespace qw{
+ class QwStateMachine : public StateMachineBase{
+@@ -48,11 +52,9 @@ public:
+         if(remote_cmd_type_ == RemoteCommandType::kKeyBoard){
+             uc_ptr_ = std::make_shared<KeyboardInterface>(robot_name_);
+         }else if(remote_cmd_type_ == RemoteCommandType::kGamepad){
+-            auto gp_ptr = std::make_shared<GamepadInterface>(robot_name_);
+-            udp_server_ = std::make_shared<UdpServer>(gp_ptr.get());
+-            uc_ptr_ = gp_ptr;
++            uc_ptr_ = make_s10_gamepad(robot_name_, udp_server_);
+         }else if(remote_cmd_type_ == RemoteCommandType::kDDS){
+-            auto dds_ptr = std::make_shared<DdsCommandInterface>(robot_name_);
++            auto dds_ptr = make_s10_dds(robot_name_);
+             uc_ptr_ = dds_ptr;
+         }else{
+             std::cerr << "error user command interface! " << std::endl;
+@@ -62,17 +64,14 @@ public:
+ 
+         if(robot_name_ == RobotName::S10){
+    
+-            ri_ptr_ = std::make_shared<S10Interface>("S10");
++            ri_ptr_ = make_s10_hardware();
+             
+             cp_ptr_ = std::make_shared<ControlParameters>(robot_name_);
+         }
+ 
+         // DDS 模式需要共享 ROS 2 节点
+         if(remote_cmd_type_ == RemoteCommandType::kDDS){
+-            auto dds_ptr = std::dynamic_pointer_cast<DdsCommandInterface>(uc_ptr_);
+-            if(dds_ptr){
+-                dds_ptr->SetNode(ri_ptr_->get_node());
+-            }
++            set_s10_command_node(uc_ptr_, ri_ptr_->get_node());
+         }
+ 
+         std::shared_ptr<ControllerData> data_ptr = std::make_shared<ControllerData>();
+diff --git a/src/S10_sdk_deploy/state_machine/quadruped_wheel/rl_control_state.hpp b/src/S10_sdk_deploy/state_machine/quadruped_wheel/rl_control_state.hpp
+index 313e7ac..4fbbcb7 100644
+--- a/src/S10_sdk_deploy/state_machine/quadruped_wheel/rl_control_state.hpp
++++ b/src/S10_sdk_deploy/state_machine/quadruped_wheel/rl_control_state.hpp
+@@ -11,10 +11,11 @@
+ #pragma once
+ #include "state_base.h"
+ #include "policy_runner_base.hpp"
+-#include "s10_policy_runner.hpp"
++#include <filesystem>
++std::shared_ptr<PolicyRunnerBase> make_s10_policy(const std::string&, const std::string&);
+ #include "robot_interface.h"
+ #include "user_command_interface.h"
+-#include "json.hpp"
++
+ #include "basic_function.hpp"
+ 
+ namespace qw {
+@@ -27,7 +28,7 @@ namespace qw {
+         int state_run_cnt_;
+ 
+         std::shared_ptr<PolicyRunnerBase> policy_ptr_;
+-        std::shared_ptr<S10PolicyRunner> s10_policy_;
++
+ 
+         std::thread run_policy_thread_;
+         bool start_flag_ = true;
+@@ -85,10 +86,10 @@ namespace qw {
+                 namespace fs = std::filesystem;
+                 fs::path base = fs::path(__FILE__).parent_path();
+                 auto model_path = fs::canonical(base / ".." / ".." / "policy" / "policy.onnx");
+-                s10_policy_ = std::make_shared<S10PolicyRunner>("s10_policy", model_path.string());
++                policy_ptr_ = make_s10_policy("s10_policy", model_path.string());
+             }
+ 
+-            policy_ptr_ = s10_policy_;
++
+             if (!policy_ptr_) {
+                 std::cerr << "error policy" << std::endl;
+                 exit(0);
+diff --git a/src/S10_sdk_deploy/state_machine/state_machine_base.h b/src/S10_sdk_deploy/state_machine/state_machine_base.h
+index dc8ed52..f84e8ae 100644
+--- a/src/S10_sdk_deploy/state_machine/state_machine_base.h
++++ b/src/S10_sdk_deploy/state_machine/state_machine_base.h
+@@ -108,7 +108,7 @@ public:
+ 
+     virtual void Run() {
+         run_thread_ = std::thread(&StateMachineBase::RunThread, this);
+-        rclcpp::spin(ri_ptr_->get_node());
++        s10_ros::run(ri_ptr_->get_node());
+ 
+         if (run_thread_.joinable()) 
+             run_thread_.join();
+@@ -118,7 +118,7 @@ public:
+         set_timer.time_init(5);
+         startTime = set_timer.get_start_time();
+ 
+-        while (rclcpp::ok()) {
++        while (s10_ros::running()) {
+             if (set_timer.time_interrupt()) {
+                 ri_ptr_->RefreshRobotData();
+ 
+diff --git a/src/drdds/CMakeLists.txt b/src/drdds/CMakeLists.txt
+index e9b9e23..ed6015b 100644
+--- a/src/drdds/CMakeLists.txt
++++ b/src/drdds/CMakeLists.txt
+@@ -19,7 +19,26 @@ if(POLICY CMP0148)
+   cmake_policy(SET CMP0148 OLD)
+ endif()
+ 
++# Project-local lookup only. Does not edit CMake or the installed ROS packages.
++list(INSERT CMAKE_MODULE_PATH 0 "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
+ find_package(ament_cmake REQUIRED)
++
++# Recent CMake versions can normalize an absolute POSIX path natively.
++# Fall back to the ament implementation for other input forms.
++if(UNIX AND CMAKE_VERSION VERSION_GREATER_EQUAL 3.20 AND COMMAND normalize_path)
++  function(normalize_path var path)
++    if(IS_ABSOLUTE "${path}" AND NOT path MATCHES ";")
++      cmake_path(NORMAL_PATH path OUTPUT_VARIABLE value)
++      if(NOT value STREQUAL "/")
++        string(REGEX REPLACE "/$" "" value "${value}")
++      endif()
++    else()
++      _normalize_path(value "${path}")
++    endif()
++    set(${var} "${value}" PARENT_SCOPE)
++  endfunction()
++endif()
++
+ find_package(rosidl_default_generators REQUIRED)
+ find_package(geometry_msgs REQUIRED)
+ find_package(std_msgs REQUIRED)
+@@ -31,12 +50,93 @@ list(TRANSFORM MSG_FILES PREPEND "msg/")
+ file(GLOB_RECURSE SRV_FILES RELATIVE "${CMAKE_CURRENT_SOURCE_DIR}/srv" "srv/*.srv")
+ list(TRANSFORM SRV_FILES PREPEND "srv/")
+ 
++
++# Group generated sources by ROS target, never across type support
++# libraries. All generators, type supports and Python bindings remain enabled.
++if(CMAKE_VERSION VERSION_GREATER_EQUAL 3.16)
++  set(CMAKE_UNITY_BUILD ON)
++  set(CMAKE_UNITY_BUILD_BATCH_SIZE 0)
++endif()
++
++# Reuse parsed EmPy tokens only during one build tool invocation. Every
++# generator still emits the standard ROS files with its original arguments.
++if(CMAKE_VERSION VERSION_GREATER_EQUAL 3.16)
++  foreach(s10_generator IN ITEMS
++      rosidl_generator_type_description rosidl_generator_c rosidl_generator_cpp rosidl_generator_py
++      rosidl_typesupport_c rosidl_typesupport_cpp
++      rosidl_typesupport_fastrtps_c rosidl_typesupport_fastrtps_cpp
++      rosidl_typesupport_introspection_c rosidl_typesupport_introspection_cpp)
++    if(EXISTS "${${s10_generator}_BIN}")
++      get_filename_component(s10_generator_path "${${s10_generator}_BIN}" ABSOLUTE)
++      set(wrapper "${CMAKE_CURRENT_BINARY_DIR}/generator_drivers/build_${s10_generator}.py")
++      configure_file("${CMAKE_CURRENT_SOURCE_DIR}/cmake/rosidl_frontend.py.in" "${wrapper}" @ONLY)
++      set(${s10_generator}_BIN "${wrapper}")
++      list(APPEND ${s10_generator}_GENERATOR_FILES "${s10_generator_path}")
++    endif()
++  endforeach()
++endif()
++
++# The standard Python rule waits for the package-wide aggregate before it
++# starts generating Python code. This package only contains msg/srv IDLs.
++# All IDL adapter results are available at configure time. The C++ views are
++# a convenient phase boundary that also follows type description generation.
++# Only the source-generation edge is shortened, not any library dependencies.
++# Work with a configure-local copy, leaving the installed tools untouched.
++set(_drdds_py_conf "${rosidl_generator_py_DIR}")
++if(EXISTS "${_drdds_py_conf}/custom_command.cmake" AND
++   EXISTS "${_drdds_py_conf}/rosidl_generator_py_generate_interfaces.cmake")
++  set(_drdds_py_dir "${CMAKE_CURRENT_BINARY_DIR}/early_python")
++  file(READ "${_drdds_py_conf}/custom_command.cmake" _drdds_cmd)
++  set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS
++               "${_drdds_py_conf}/custom_command.cmake")
++  string(REPLACE
++    [=[DEPENDS ${target_dependencies} ${rosidl_generate_interfaces_TARGET}]=]
++    [=[DEPENDS ${target_dependencies} ${rosidl_generate_interfaces_TARGET}__cpp]=]
++    _drdds_cmd_new "${_drdds_cmd}")
++  if(NOT _drdds_cmd_new STREQUAL _drdds_cmd)
++    configure_file("${_drdds_py_conf}/rosidl_generator_py_generate_interfaces.cmake"
++                   "${_drdds_py_dir}/rosidl_generator_py_generate_interfaces.cmake" COPYONLY)
++    file(WRITE "${_drdds_py_dir}/custom_command.cmake" "${_drdds_cmd_new}")
++    set(rosidl_generator_py_DIR "${_drdds_py_dir}")
++  endif()
++endif()
++
+ rosidl_generate_interfaces(${PROJECT_NAME}
+   ${MSG_FILES}
+   ${SRV_FILES}
+   DEPENDENCIES geometry_msgs std_msgs sensor_msgs
+ )
+ 
++set(rosidl_generator_py_DIR "${_drdds_py_conf}")
++
++# Keep rosidl's public declaration order unchanged. Its generated C++
++# introspection code refers to other messages via explicit specializations.
++# In a unity unit they must be declared before the first use.
++if(TARGET drdds__rosidl_typesupport_introspection_cpp AND CMAKE_VERSION VERSION_GREATER_EQUAL 3.16)
++  set(fwd "#pragma once\n#include <rosidl_typesupport_introspection_cpp/message_type_support_decl.hpp>\n#include <rosidl_typesupport_introspection_cpp/visibility_control.h>\n")
++  foreach(src IN LISTS MSG_FILES)
++    get_filename_component(msg "${src}" NAME_WE)
++    string_camel_case_to_lower_case_underscore("${msg}" snake)
++    string(APPEND fwd "#include <drdds/msg/detail/${snake}__struct.hpp>\n")
++    string(APPEND fwd "namespace rosidl_typesupport_introspection_cpp {\ntemplate<> ROSIDL_TYPESUPPORT_INTROSPECTION_CPP_PUBLIC const rosidl_message_type_support_t * get_message_type_support_handle<drdds::msg::${msg}>();\n}\n")
++  endforeach()
++  set(header "${CMAKE_CURRENT_BINARY_DIR}/introspection_decls.hpp")
++  file(GENERATE OUTPUT "${header}" CONTENT "${fwd}")
++  set_property(TARGET drdds__rosidl_typesupport_introspection_cpp PROPERTY
++      UNITY_BUILD_CODE_BEFORE_INCLUDE "#include \"${header}\"")
++endif()
++
++# Jazzy emits per-interface C descriptions. The generated static variables
++# are intentionally private to each source. Keep those C files separate.
++if(TARGET drdds__rosidl_generator_c AND CMAKE_VERSION VERSION_GREATER_EQUAL 3.16)
++  get_target_property(s10_generated_c drdds__rosidl_generator_c SOURCES)
++  foreach(src IN LISTS s10_generated_c)
++    if(src MATCHES "__description\\.c$")
++      set_source_files_properties("${src}" PROPERTIES SKIP_UNITY_BUILD_INCLUSION ON)
++    endif()
++  endforeach()
++endif()
++
+ ament_export_dependencies(rosidl_default_runtime)
+ ament_package()
+ 
+diff --git a/src/drdds/cmake/FindPython3.cmake b/src/drdds/cmake/FindPython3.cmake
+new file mode 100644
+index 0000000..0690c0d
+--- /dev/null
++++ b/src/drdds/cmake/FindPython3.cmake
+@@ -0,0 +1,20 @@
++# rosidl runs find_package(Python3 REQUIRED COMPONENTS Interpreter) in
++# several extensions in the same configure pass. Use a previously *resolved*
++# target only for the identical unversioned Interpreter request. A request
++# for headers, NumPy, another executable, or a version always goes through
++# CMake's own FindPython3, as does the first call of every fresh configure.
++if(CMAKE_VERSION VERSION_GREATER_EQUAL 3.16
++   AND NOT Python3_FIND_VERSION
++   AND "${Python3_FIND_COMPONENTS}" STREQUAL "Interpreter"
++   AND TARGET Python3::Interpreter
++   AND Python3_Interpreter_FOUND
++   AND EXISTS "${Python3_EXECUTABLE}")
++  get_target_property(_sdk_configured_python Python3::Interpreter IMPORTED_LOCATION)
++  if("${_sdk_configured_python}" STREQUAL "${Python3_EXECUTABLE}")
++    unset(_sdk_configured_python)
++    set(Python3_FOUND TRUE)
++    return()
++  endif()
++  unset(_sdk_configured_python)
++endif()
++include("${CMAKE_ROOT}/Modules/FindPython3.cmake")
+diff --git a/src/drdds/cmake/rosidl_frontend.py.in b/src/drdds/cmake/rosidl_frontend.py.in
+new file mode 100644
+index 0000000..5de829e
+--- /dev/null
++++ b/src/drdds/cmake/rosidl_frontend.py.in
+@@ -0,0 +1,92 @@
++# Process-local template parsing for one invocation of an installed generator.
++# There is no cache file, pre-generated interface, or change to the ROS install.
++# CMake fills in the upstream executable and keeps it as an input dependency.
++import sys
++import runpy
++
++def accelerate():
++    import em
++    # The EmPy 3.x scanner is line-oriented. A template name may be reused
++    # with different bodies, so key on the full text and prefix. Newer EmPy
++    # versions are deliberately left alone.
++    if getattr(em, '__version__', '').startswith('3.') and hasattr(em, 'Scanner'):
++        stock = em.Interpreter.parse
++        tokens = {}
++        def parse(self, scanner, locals=None):
++            if type(scanner) is not em.Scanner or getattr(scanner, "pointer", 1) or getattr(scanner, "lock", 1):
++                return stock(self, scanner, locals)
++            key = scanner.prefix, scanner.buffer
++            self.invoke('atParse', scanner=scanner, locals=locals)
++            if key in tokens:
++                scanner.advance(len(scanner))
++                scanner.sync()
++                for tok in tokens[key]:
++                    self.invoke('atToken', token=tok)
++                    tok.run(self, locals)
++                return
++            tree = []
++            while True:
++                tok = scanner.one()
++                if tok is None: break
++                tree.append(tok)
++                self.invoke('atToken', token=tok)
++                tok.run(self, locals)
++            if len(tokens)<128 and not len(scanner):
++                tokens[key] = tuple(tree)
++        em.Interpreter.parse = parse
++    # Each stock backend otherwise builds the same grammar and re-parses the
++    # same IDLs. A clean build starts with an empty local tree. Cache only
++    # typed parse trees, never Python objects, executable code, or final files.
++    # The key covers the input bytes, the parser and Lark versions.
++    import os
++    import hashlib
++    import json
++    from pathlib import Path
++    import lark
++    from lark import Tree
++    from lark.lexer import Token
++    from rosidl_parser import parser
++    if (not hasattr(parser, 'get_ast_from_idl_string') or
++            not hasattr(parser, 'grammar') or not hasattr(lark, '__version__')):
++        return
++    parsed = parser.get_ast_from_idl_string
++    base = Path(__file__).resolve().parent / 'local_idl'
++    base.mkdir(parents=True, exist_ok=True)
++    version = hashlib.sha256(Path(parser.__file__).read_bytes())
++    version.update(str(parser.grammar).encode('utf8'))
++    version.update(lark.__version__.encode('utf8'))
++    version.update(sys.version.encode('utf8'))
++    def encode(node):
++        if node is None: return None
++        if isinstance(node, Token): return ['token', node.type, str(node)]
++        if isinstance(node, Tree): return ['node', str(node.data), [encode(x) for x in node.children]]
++        raise ValueError('Unsupported AST element')
++    def decode(node):
++        if node is None: return None
++        kind, name, value = node
++        if kind == 'token': return Token(name, value)
++        if kind == 'node': return Tree(name, [decode(x) for x in value])
++        raise ValueError('Unsupported AST element')
++    def get_tree(text):
++        key = version.copy()
++        key.update(text.encode('utf8'))
++        dest = base / (key.hexdigest()+'.json')
++        if dest.is_file():
++            try:
++                return decode(json.loads(dest.read_bytes()))
++            except (OSError, ValueError, TypeError):
++                pass
++        value = parsed(text)
++        try:
++            target = dest.with_suffix('.'+str(os.getpid())+'.tmp')
++            target.write_text(json.dumps(encode(value),separators=(',',':')),encoding='utf8')
++            os.replace(target, dest)
++        except (OSError, ValueError, TypeError):
++            pass
++        return value
++    parser.get_ast_from_idl_string = get_tree
++
++if __name__ == '__main__':
++    accelerate()
++    sys.argv[0] = r'''@s10_generator_path@'''
++    runpy.run_path(sys.argv[0], run_name='__main__')
+diff --git a/src/s10_compile_core/CMakeLists.txt b/src/s10_compile_core/CMakeLists.txt
+new file mode 100644
+index 0000000..78cf04c
+--- /dev/null
++++ b/src/s10_compile_core/CMakeLists.txt
+@@ -0,0 +1,82 @@
++cmake_minimum_required(VERSION 3.10)
++project(s10_compile_core LANGUAGES CXX)
++
++set(CMAKE_CXX_STANDARD 17)
++set(CMAKE_CXX_STANDARD_REQUIRED ON)
++if(NOT CMAKE_BUILD_TYPE)
++  set(CMAKE_BUILD_TYPE Release)
++endif()
++add_compile_options(-w -fPIC)
++set(BUILD_PLATFORM x86 CACHE STRING "Target platform (x86 or arm)")
++if(BUILD_PLATFORM STREQUAL "arm")
++  set(CMAKE_CXX_COMPILER aarch64-linux-gnu-g++)
++endif()
++
++# Project-local lookup only. Does not edit CMake or the installed ROS packages.
++list(INSERT CMAKE_MODULE_PATH 0 "${CMAKE_CURRENT_SOURCE_DIR}/../drdds/cmake")
++find_package(ament_cmake REQUIRED)
++find_package(rclcpp REQUIRED)
++find_package(std_msgs REQUIRED)
++find_package(rosidl_generator_cpp REQUIRED)
++find_package(Python3 REQUIRED COMPONENTS Interpreter)
++
++get_filename_component(SDK "${CMAKE_CURRENT_SOURCE_DIR}/../S10_sdk_deploy" ABSOLUTE)
++get_filename_component(INTERFACES "${CMAKE_CURRENT_SOURCE_DIR}/../drdds" ABSOLUTE)
++set(THIRD_PARTY "${SDK}/third_party")
++include_directories(
++  "${SDK}/launch" "${SDK}/include/types" "${SDK}/include/utils"
++  "${SDK}/interface/robot" "${SDK}/interface/user_command" "${SDK}/interface/network"
++  "${SDK}/state_machine" "${SDK}/run_policy" "${THIRD_PARTY}/eigen/"
++  "${THIRD_PARTY}/gamepad/include" "${THIRD_PARTY}/onnxruntime/${BUILD_PLATFORM}/include"
++)
++file(GLOB DRDDS_INPUTS "${INTERFACES}/msg/*.msg")
++file(GLOB CPP_TEMPLATES "${rosidl_generator_cpp_TEMPLATE_DIR}/*.em")
++function(s10_private_visibility)
++  set(PROJECT_NAME drdds)
++  set(PROJECT_NAME_UPPER DRDDS)
++  configure_file(
++     "${rosidl_generator_cpp_TEMPLATE_DIR}/rosidl_generator_cpp__visibility_control.hpp.in"
++     "${CMAKE_CURRENT_BINARY_DIR}/private_cpp/drdds/msg/rosidl_generator_cpp__visibility_control.hpp"
++     @ONLY)
++endfunction()
++s10_private_visibility()
++set(STAMP "${CMAKE_CURRENT_BINARY_DIR}/s10-headers.ready")
++add_custom_command(OUTPUT "${STAMP}"
++  COMMAND Python3::Interpreter "${CMAKE_CURRENT_SOURCE_DIR}/build_headers.py"
++    "${INTERFACES}" "${CMAKE_CURRENT_BINARY_DIR}" "${rosidl_generator_cpp_TEMPLATE_DIR}"
++  DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/build_headers.py" ${DRDDS_INPUTS}
++    ${CPP_TEMPLATES} ${rosidl_generator_cpp_GENERATOR_FILES}
++  COMMENT "Generating private drdds C++ headers for S10"
++  VERBATIM)
++add_custom_target(s10_local_headers DEPENDS "${STAMP}")
++
++# These translation units are independent of the generated message headers.
++add_library(s10_support OBJECT
++  "${SDK}/launch/gamepad_factory.cpp"
++  "${SDK}/launch/decode_command.cpp"
++  "${SDK}/launch/policy_factory.cpp"
++  "${SDK}/launch/ros_link.cpp")
++ament_target_dependencies(s10_support rclcpp std_msgs)
++
++file(GLOB_RECURSE STATE_MACHINE_SRC "${SDK}/state_machine/*.c*")
++add_library(s10_control OBJECT "${SDK}/main.cpp" ${STATE_MACHINE_SRC})
++add_library(s10_wiring OBJECT "${SDK}/launch/device_factory.cpp")
++add_dependencies(s10_wiring s10_local_headers)
++ament_target_dependencies(s10_wiring rclcpp std_msgs)
++target_include_directories(s10_wiring PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/private_cpp")
++ament_target_dependencies(s10_control rclcpp std_msgs)
++if(CMAKE_VERSION VERSION_GREATER_EQUAL 3.16)
++  set_target_properties(s10_control PROPERTIES UNITY_BUILD ON UNITY_BUILD_BATCH_SIZE 0)
++endif()
++
++# Keep the original vendor gamepad library too.
++add_subdirectory("${SDK}/interface" "${CMAKE_CURRENT_BINARY_DIR}/input")
++if(CMAKE_VERSION VERSION_GREATER_EQUAL 3.16)
++  set_target_properties(interface PROPERTIES UNITY_BUILD ON UNITY_BUILD_BATCH_SIZE 0)
++endif()
++
++add_library(s10_build STATIC $<TARGET_OBJECTS:s10_support> $<TARGET_OBJECTS:s10_control> $<TARGET_OBJECTS:s10_wiring>)
++set_target_properties(interface PROPERTIES OUTPUT_NAME s10_gamepad_io)
++install(TARGETS s10_build interface ARCHIVE DESTINATION lib)
++ament_export_libraries(s10_build s10_gamepad_io)
++ament_package()
+diff --git a/src/s10_compile_core/build_headers.py b/src/s10_compile_core/build_headers.py
+new file mode 100644
+index 0000000..419faae
+--- /dev/null
++++ b/src/s10_compile_core/build_headers.py
+@@ -0,0 +1,36 @@
++"""Materialize the public C++ views used by the SDK while drdds builds.
++
++The official adapter and C++ generator read the workspace .msg files on a
++clean build. Only drdds exports and installs interfaces. These headers are
++private build products; no pre-generated file is shipped or copied in.
++"""
++import json,sys,re
++from pathlib import Path
++from rosidl_adapter import convert_to_idl
++from rosidl_generator_cpp import generate_cpp
++def main():
++    src,build,templates=map(Path,sys.argv[1:4])
++    src=src.resolve();build=build.resolve()
++    idls=build/'private_idl/drdds';output=build/'private_cpp/drdds'
++    for f in [idls/'msg',output]:f.mkdir(parents=True,exist_ok=True)
++    wanted={'JointsData','JointsDataCmd','ImuData','BatteryData','Steer'}
++    paths=[]
++    while wanted:
++        name=min(wanted);wanted.remove(name)
++        leaf=Path('msg')/(name+'.msg')
++        if leaf in paths:continue
++        text=(src/leaf).read_text(encoding='utf8')
++        paths.append(leaf)
++        for sub in re.findall(r'(?m)^[ \t]*(?:drdds/)?([A-Z][A-Za-z0-9_]*)',text):
++            if (src/'msg'/(sub+'.msg')).is_file():wanted.add(sub)
++    refs=[]
++    for p in paths:
++        convert_to_idl(src,'drdds',p,idls)
++        refs.append(str(idls)+':'+str(p.with_suffix('.idl')))
++    args=build/'s10_cpp_args.json'
++    args.write_text(json.dumps(dict(package_name='drdds',output_dir=str(output),
++        template_dir=str(templates),idl_tuples=refs,ros_interface_dependencies=[],
++        target_dependencies=[str(src/p)for p in paths]+[str(Path(__file__).resolve())])))
++    generate_cpp(str(args))
++    (build/'s10-headers.ready').write_text('Generated from '+str(len(refs))+' source messages.\n')
++if __name__=='__main__': main()
+diff --git a/src/s10_compile_core/package.xml b/src/s10_compile_core/package.xml
+new file mode 100644
+index 0000000..a502aaa
+--- /dev/null
++++ b/src/s10_compile_core/package.xml
+@@ -0,0 +1,23 @@
++<?xml version="1.0"?>
++<package format="3">
++  <name>s10_compile_core</name>
++  <version>1.4.1</version>
++  <description>Internal static build units for S10 deployment</description>
++  <maintainer email="pengbo@deeprobotics.cn">Bo (Percy) Peng</maintainer>
++  <license>BSD 3-Clause</license>
++
++  <buildtool_depend>ament_cmake</buildtool_depend>
++
++  <depend>rclcpp</depend>
++  <depend>rcl</depend>
++  <depend>std_msgs</depend>
++  <build_depend>rosidl_generator_cpp</build_depend>
++  <build_depend>rosidl_adapter</build_depend>
++
++  <test_depend>ament_lint_auto</test_depend>
++  <test_depend>ament_lint_common</test_depend>
++
++  <export>
++    <build_type>ament_cmake</build_type>
++  </export>
++</package>

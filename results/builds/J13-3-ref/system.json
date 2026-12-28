@@ -1,0 +1,26 @@
+{
+  "project": "DeepRoboticsLab/sdk_deploy",
+  "command": "colcon build --packages-up-to s10_sdk_deploy --parallel-workers 8 --event-handlers console_direct+ --cmake-args -DBUILD_PLATFORM=x86 -DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+  "environment": {
+    "ROS_DISTRO": "jazzy",
+    "CMAKE_BUILD_PARALLEL_LEVEL": "8",
+    "MAKEFLAGS": "-j8",
+    "CCACHE_DISABLE": "1",
+    "LANG": "C.UTF-8"
+  },
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cores": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "cxx": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+  "cmake": "cmake version 3.28.3",
+  "labels": "untouched clean workspace, then one equivalent source change; external dependencies provided by the same ROS installation"
+}

@@ -1,0 +1,1321 @@
+[0.000000] (-) TimerEvent: {}
+[0.000036] (drdds) JobQueued: {'identifier': 'drdds', 'dependencies': OrderedDict()}
+[0.000063] (s10_sdk_deploy) JobQueued: {'identifier': 's10_sdk_deploy', 'dependencies': OrderedDict({'drdds': '/work/J13-1-ref/case/install/drdds'})}
+[0.000554] (drdds) JobStarted: {'identifier': 'drdds'}
+[0.009144] (drdds) JobProgress: {'identifier': 'drdds', 'progress': 'cmake'}
+[0.009973] (drdds) Command: {'cmd': ['/usr/bin/cmake', '/work/J13-1-ref/case/src/drdds', '-DBUILD_PLATFORM=x86', '-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DCMAKE_INSTALL_PREFIX=/work/J13-1-ref/case/install/drdds'], 'cwd': '/work/J13-1-ref/case/build/drdds', 'env': OrderedDict({'CMAKE_BUILD_PARALLEL_LEVEL': '8', 'PYTHONHASHSEED': '0', 'OPENBLAS_NUM_THREADS': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'CCACHE_DISABLE': '1', 'ROS_PYTHON_VERSION': '3', 'MAKEFLAGS': '-j8', 'ROS_DISTRO': 'jazzy', 'PYTHONDONTWRITEBYTECODE': '1', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/work/J13-1-ref/case/build/drdds', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'OMP_NUM_THREADS': '1', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy'}), 'shell': False}
+[0.092925] (drdds) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.099847] (-) TimerEvent: {}
+[0.132569] (drdds) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.146243] (drdds) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.194955] (drdds) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.199522] (drdds) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.199892] (-) TimerEvent: {}
+[0.200168] (drdds) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.200643] (drdds) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.205620] (drdds) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.253058] (drdds) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.258385] (drdds) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.258476] (drdds) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.258505] (drdds) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.265021] (drdds) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.8 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.299974] (-) TimerEvent: {}
+[0.324376] (drdds) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.388672] (drdds) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.392826] (drdds) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.400046] (-) TimerEvent: {}
+[0.463855] (drdds) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.497274] (drdds) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.11 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.500109] (-) TimerEvent: {}
+[0.500397] (drdds) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[0.540001] (drdds) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[0.600188] (-) TimerEvent: {}
+[0.700307] (-) TimerEvent: {}
+[0.800445] (-) TimerEvent: {}
+[0.900587] (-) TimerEvent: {}
+[0.926069] (drdds) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[1.000705] (-) TimerEvent: {}
+[1.100828] (-) TimerEvent: {}
+[1.183773] (drdds) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.200906] (-) TimerEvent: {}
+[1.301022] (-) TimerEvent: {}
+[1.401131] (-) TimerEvent: {}
+[1.501244] (-) TimerEvent: {}
+[1.513137] (drdds) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.523008] (drdds) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[1.580841] (drdds) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[1.601320] (-) TimerEvent: {}
+[1.701440] (-) TimerEvent: {}
+[1.801550] (-) TimerEvent: {}
+[1.835258] (drdds) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[1.901619] (-) TimerEvent: {}
+[1.910175] (drdds) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.921363] (drdds) StdoutLine: {'line': b'-- Configuring done (1.9s)\n'}
+[1.973085] (drdds) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.974576] (drdds) StderrLine: {'line': b'CMake Warning:\n'}
+[1.974723] (drdds) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[1.974762] (drdds) StderrLine: {'line': b'\n'}
+[1.974790] (drdds) StderrLine: {'line': b'    BUILD_PLATFORM\n'}
+[1.974818] (drdds) StderrLine: {'line': b'\n'}
+[1.974844] (drdds) StderrLine: {'line': b'\n'}
+[1.982213] (drdds) StdoutLine: {'line': b'-- Build files have been written to: /work/J13-1-ref/case/build/drdds\n'}
+[1.987579] (drdds) CommandEnded: {'returncode': 0}
+[1.988039] (drdds) JobProgress: {'identifier': 'drdds', 'progress': 'build'}
+[1.988497] (drdds) Command: {'cmd': ['/usr/bin/cmake', '--build', '/work/J13-1-ref/case/build/drdds'], 'cwd': '/work/J13-1-ref/case/build/drdds', 'env': OrderedDict({'CMAKE_BUILD_PARALLEL_LEVEL': '8', 'PYTHONHASHSEED': '0', 'OPENBLAS_NUM_THREADS': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'CCACHE_DISABLE': '1', 'ROS_PYTHON_VERSION': '3', 'MAKEFLAGS': '-j8', 'ROS_DISTRO': 'jazzy', 'PYTHONDONTWRITEBYTECODE': '1', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/work/J13-1-ref/case/build/drdds', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'OMP_NUM_THREADS': '1', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy'}), 'shell': False}
+[2.001695] (-) TimerEvent: {}
+[2.019518] (drdds) StdoutLine: {'line': b'[  0%] Generating Rust code for ROS interfaces\n'}
+[2.020991] (drdds) StdoutLine: {'line': b'[  1%] Generating type hashes for ROS interfaces\n'}
+[2.022776] (drdds) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_drdds\n'}
+[2.101768] (-) TimerEvent: {}
+[2.111582] (drdds) StdoutLine: {'line': b'running egg_info\n'}
+[2.112022] (drdds) StdoutLine: {'line': b'creating drdds.egg-info\n'}
+[2.117699] (drdds) StdoutLine: {'line': b'writing drdds.egg-info/PKG-INFO\n'}
+[2.117940] (drdds) StdoutLine: {'line': b'writing dependency_links to drdds.egg-info/dependency_links.txt\n'}
+[2.118095] (drdds) StdoutLine: {'line': b'writing top-level names to drdds.egg-info/top_level.txt\n'}
+[2.118132] (drdds) StdoutLine: {'line': b"writing manifest file 'drdds.egg-info/SOURCES.txt'\n"}
+[2.133829] (drdds) StdoutLine: {'line': b"reading manifest file 'drdds.egg-info/SOURCES.txt'\n"}
+[2.134132] (drdds) StdoutLine: {'line': b"writing manifest file 'drdds.egg-info/SOURCES.txt'\n"}
+[2.147818] (drdds) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_build_drdds_egg\n'}
+[2.201854] (-) TimerEvent: {}
+[2.302031] (-) TimerEvent: {}
+[2.312908] (drdds) StdoutLine: {'line': b'[  1%] Built target drdds__rosidl_generator_type_description\n'}
+[2.318752] (drdds) StdoutLine: {'line': b'[  2%] Generating C code for ROS interfaces\n'}
+[2.323809] (drdds) StdoutLine: {'line': b'[  2%] Generating C++ code for ROS interfaces\n'}
+[2.343177] (drdds) StdoutLine: {'line': b'[  2%] Built target drdds__rs\n'}
+[2.402114] (-) TimerEvent: {}
+[2.502205] (-) TimerEvent: {}
+[2.602302] (-) TimerEvent: {}
+[2.702423] (-) TimerEvent: {}
+[2.802497] (-) TimerEvent: {}
+[2.902616] (-) TimerEvent: {}
+[2.925398] (drdds) StdoutLine: {'line': b'[  2%] Built target drdds__cpp\n'}
+[3.005093] (-) TimerEvent: {}
+[3.080886] (drdds) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/battery_data_value__type_support.c.o\n'}
+[3.081080] (drdds) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/battery_data_value__functions.c.o\n'}
+[3.081133] (drdds) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/battery_data__functions.c.o\n'}
+[3.081168] (drdds) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/battery_data__description.c.o\n'}
+[3.081202] (drdds) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/battery_data__type_support.c.o\n'}
+[3.081234] (drdds) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/battery_data_value__description.c.o\n'}
+[3.081266] (drdds) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/gamepad_data__description.c.o\n'}
+[3.081298] (drdds) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/gamepad_data__functions.c.o\n'}
+[3.105227] (-) TimerEvent: {}
+[3.106190] (drdds) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/gamepad_data__type_support.c.o\n'}
+[3.107699] (drdds) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/imu_data__description.c.o\n'}
+[3.113710] (drdds) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/imu_data__type_support.c.o\n'}
+[3.113843] (drdds) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/imu_data_value__description.c.o\n'}
+[3.113884] (drdds) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/imu_data__functions.c.o\n'}
+[3.126279] (drdds) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/imu_data_value__type_support.c.o\n'}
+[3.126484] (drdds) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/imu_data_value__functions.c.o\n'}
+[3.126608] (drdds) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_cmd_value__description.c.o\n'}
+[3.126717] (drdds) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_cmd_value__functions.c.o\n'}
+[3.135585] (drdds) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_data__description.c.o\n'}
+[3.135726] (drdds) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_cmd_value__type_support.c.o\n'}
+[3.136679] (drdds) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_data__functions.c.o\n'}
+[3.148494] (drdds) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_data__type_support.c.o\n'}
+[3.148831] (drdds) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_data_cmd__description.c.o\n'}
+[3.148931] (drdds) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_data_cmd__functions.c.o\n'}
+[3.155965] (drdds) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_data_cmd__type_support.c.o\n'}
+[3.156600] (drdds) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_value__description.c.o\n'}
+[3.157743] (drdds) StdoutLine: {'line': b'[ 13%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_value__functions.c.o\n'}
+[3.160445] (drdds) StdoutLine: {'line': b'[ 13%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joint_value__type_support.c.o\n'}
+[3.176191] (drdds) StdoutLine: {'line': b'[ 14%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data__description.c.o\n'}
+[3.177773] (drdds) StdoutLine: {'line': b'[ 14%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data__functions.c.o\n'}
+[3.177885] (drdds) StdoutLine: {'line': b'[ 14%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data_cmd__description.c.o\n'}
+[3.178693] (drdds) StdoutLine: {'line': b'[ 15%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data__type_support.c.o\n'}
+[3.182279] (drdds) StdoutLine: {'line': b'[ 15%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data_cmd__functions.c.o\n'}
+[3.186424] (drdds) StdoutLine: {'line': b'[ 16%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data_cmd__type_support.c.o\n'}
+[3.189785] (drdds) StdoutLine: {'line': b'[ 16%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data_cmd_value__description.c.o\n'}
+[3.194776] (drdds) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data_cmd_value__functions.c.o\n'}
+[3.198065] (drdds) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data_cmd_value__type_support.c.o\n'}
+[3.205191] (drdds) StdoutLine: {'line': b'[ 18%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data_value__description.c.o\n'}
+[3.205328] (-) TimerEvent: {}
+[3.205958] (drdds) StdoutLine: {'line': b'[ 18%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data_value__type_support.c.o\n'}
+[3.206984] (drdds) StdoutLine: {'line': b'[ 18%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/joints_data_value__functions.c.o\n'}
+[3.211304] (drdds) StdoutLine: {'line': b'[ 19%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/meta_type__description.c.o\n'}
+[3.218528] (drdds) StdoutLine: {'line': b'[ 19%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/meta_type__functions.c.o\n'}
+[3.220849] (drdds) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/meta_type__type_support.c.o\n'}
+[3.221194] (drdds) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/robot_status__description.c.o\n'}
+[3.226592] (drdds) StdoutLine: {'line': b'[ 21%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/robot_status__functions.c.o\n'}
+[3.229166] (drdds) StdoutLine: {'line': b'[ 21%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/robot_status__type_support.c.o\n'}
+[3.232311] (drdds) StdoutLine: {'line': b'[ 21%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/std_msg_float32__description.c.o\n'}
+[3.239594] (drdds) StdoutLine: {'line': b'[ 22%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/std_msg_float32__functions.c.o\n'}
+[3.242614] (drdds) StdoutLine: {'line': b'[ 22%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/std_msg_float32__type_support.c.o\n'}
+[3.243699] (drdds) StdoutLine: {'line': b'[ 23%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/std_msg_int32__description.c.o\n'}
+[3.252443] (drdds) StdoutLine: {'line': b'[ 23%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/std_msg_int32__type_support.c.o\n'}
+[3.252572] (drdds) StdoutLine: {'line': b'[ 23%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/std_msg_int32__functions.c.o\n'}
+[3.257094] (drdds) StdoutLine: {'line': b'[ 24%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/std_status__description.c.o\n'}
+[3.258538] (drdds) StdoutLine: {'line': b'[ 24%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/std_status__functions.c.o\n'}
+[3.265380] (drdds) StdoutLine: {'line': b'[ 25%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/std_status__type_support.c.o\n'}
+[3.271869] (drdds) StdoutLine: {'line': b'[ 25%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/steer__description.c.o\n'}
+[3.272686] (drdds) StdoutLine: {'line': b'[ 26%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/steer__functions.c.o\n'}
+[3.272797] (drdds) StdoutLine: {'line': b'[ 26%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/steer__type_support.c.o\n'}
+[3.277396] (drdds) StdoutLine: {'line': b'[ 26%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/steer_value__description.c.o\n'}
+[3.280275] (drdds) StdoutLine: {'line': b'[ 27%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/steer_value__functions.c.o\n'}
+[3.287213] (drdds) StdoutLine: {'line': b'[ 28%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/srv/detail/std_srv_int32__description.c.o\n'}
+[3.287391] (drdds) StdoutLine: {'line': b'[ 28%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/msg/detail/steer_value__type_support.c.o\n'}
+[3.290439] (drdds) StdoutLine: {'line': b'[ 28%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/srv/detail/std_srv_int32__functions.c.o\n'}
+[3.291800] (drdds) StdoutLine: {'line': b'[ 29%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/rosidl_generator_c/drdds/srv/detail/std_srv_int32__type_support.c.o\n'}
+[3.305447] (-) TimerEvent: {}
+[3.341206] (drdds) StdoutLine: {'line': b'[ 29%] Linking C shared library libdrdds__rosidl_generator_c.so\n'}
+[3.374343] (drdds) StdoutLine: {'line': b'[ 29%] Built target drdds__rosidl_generator_c\n'}
+[3.380498] (drdds) StdoutLine: {'line': b'[ 29%] Generating C type support dispatch for ROS interfaces\n'}
+[3.380826] (drdds) StdoutLine: {'line': b'[ 29%] Generating C++ type support dispatch for ROS interfaces\n'}
+[3.380911] (drdds) StdoutLine: {'line': b'[ 30%] Generating C type support for eProsima Fast-RTPS\n'}
+[3.380990] (drdds) StdoutLine: {'line': b'[ 30%] Generating C++ introspection for ROS interfaces\n'}
+[3.381055] (drdds) StdoutLine: {'line': b'[ 30%] Generating C introspection for ROS interfaces\n'}
+[3.381720] (drdds) StdoutLine: {'line': b'[ 31%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[3.405523] (-) TimerEvent: {}
+[3.505649] (-) TimerEvent: {}
+[3.605784] (-) TimerEvent: {}
+[3.705885] (-) TimerEvent: {}
+[3.805976] (-) TimerEvent: {}
+[3.882705] (drdds) StdoutLine: {'line': b'[ 31%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/battery_data__type_support.cpp.o\n'}
+[3.899108] (drdds) StdoutLine: {'line': b'[ 32%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/battery_data_value__type_support.cpp.o\n'}
+[3.906071] (-) TimerEvent: {}
+[3.912379] (drdds) StdoutLine: {'line': b'[ 32%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/gamepad_data__type_support.cpp.o\n'}
+[3.927643] (drdds) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/battery_data__type_support.cpp.o\n'}
+[3.961049] (drdds) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/battery_data_value__type_support.cpp.o\n'}
+[3.998555] (drdds) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/gamepad_data__type_support.cpp.o\n'}
+[4.006163] (-) TimerEvent: {}
+[4.027489] (drdds) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/imu_data__type_support.cpp.o\n'}
+[4.057074] (drdds) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/imu_data_value__type_support.cpp.o\n'}
+[4.089346] (drdds) StdoutLine: {'line': b'[ 35%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/joint_cmd_value__type_support.cpp.o\n'}
+[4.106271] (-) TimerEvent: {}
+[4.120815] (drdds) StdoutLine: {'line': b'[ 35%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/joint_data__type_support.cpp.o\n'}
+[4.120964] (drdds) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/joint_data_cmd__type_support.cpp.o\n'}
+[4.142535] (drdds) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/imu_data__type_support.cpp.o\n'}
+[4.146263] (drdds) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/joint_value__type_support.cpp.o\n'}
+[4.149574] (drdds) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/joints_data__type_support.cpp.o\n'}
+[4.150469] (drdds) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/imu_data_value__type_support.cpp.o\n'}
+[4.179687] (drdds) StdoutLine: {'line': b'[ 38%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/joints_data_cmd__type_support.cpp.o\n'}
+[4.184325] (drdds) StdoutLine: {'line': b'[ 38%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/joints_data_cmd_value__type_support.cpp.o\n'}
+[4.186955] (drdds) StdoutLine: {'line': b'[ 39%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/battery_data__type_support.c.o\n'}
+[4.206362] (-) TimerEvent: {}
+[4.210971] (drdds) StdoutLine: {'line': b'[ 40%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/joints_data_value__type_support.cpp.o\n'}
+[4.215021] (drdds) StdoutLine: {'line': b'[ 41%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/battery_data__type_support.cpp.o\n'}
+[4.220228] (drdds) StdoutLine: {'line': b'[ 41%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/battery_data_value__type_support.c.o\n'}
+[4.225669] (drdds) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/joint_cmd_value__type_support.cpp.o\n'}
+[4.251930] (drdds) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/meta_type__type_support.cpp.o\n'}
+[4.253567] (drdds) StdoutLine: {'line': b'[ 43%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/gamepad_data__type_support.c.o\n'}
+[4.278176] (drdds) StdoutLine: {'line': b'[ 43%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/imu_data__type_support.c.o\n'}
+[4.280909] (drdds) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/robot_status__type_support.cpp.o\n'}
+[4.305983] (drdds) StdoutLine: {'line': b'[ 45%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/imu_data_value__type_support.c.o\n'}
+[4.306422] (-) TimerEvent: {}
+[4.310305] (drdds) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/std_msg_float32__type_support.cpp.o\n'}
+[4.333804] (drdds) StdoutLine: {'line': b'[ 45%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/joint_cmd_value__type_support.c.o\n'}
+[4.343202] (drdds) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/std_msg_int32__type_support.cpp.o\n'}
+[4.363580] (drdds) StdoutLine: {'line': b'[ 45%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/joint_data__type_support.c.o\n'}
+[4.367474] (drdds) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/joint_data__type_support.cpp.o\n'}
+[4.373453] (drdds) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/std_status__type_support.cpp.o\n'}
+[4.379396] (drdds) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/joint_data_cmd__type_support.cpp.o\n'}
+[4.397186] (drdds) StdoutLine: {'line': b'[ 47%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/joint_data_cmd__type_support.c.o\n'}
+[4.400357] (drdds) StdoutLine: {'line': b'[ 47%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/steer__type_support.cpp.o\n'}
+[4.406718] (-) TimerEvent: {}
+[4.421065] (drdds) StdoutLine: {'line': b'[ 47%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/joint_value__type_support.c.o\n'}
+[4.429401] (drdds) StdoutLine: {'line': b'[ 48%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/msg/steer_value__type_support.cpp.o\n'}
+[4.434370] (drdds) StdoutLine: {'line': b'[ 48%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/rosidl_typesupport_c/drdds/srv/std_srv_int32__type_support.cpp.o\n'}
+[4.443373] (drdds) StdoutLine: {'line': b'[ 49%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/joints_data__type_support.c.o\n'}
+[4.456636] (drdds) StdoutLine: {'line': b'[ 49%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/battery_data_value__type_support.cpp.o\n'}
+[4.465780] (drdds) StdoutLine: {'line': b'[ 50%] Linking CXX shared library libdrdds__rosidl_typesupport_c.so\n'}
+[4.466110] (drdds) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/battery_data__type_support_c.cpp.o\n'}
+[4.467953] (drdds) StdoutLine: {'line': b'[ 50%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/joints_data_cmd__type_support.c.o\n'}
+[4.472120] (drdds) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data__type_support.cpp.o\n'}
+[4.495084] (drdds) StdoutLine: {'line': b'[ 50%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/joints_data_cmd_value__type_support.c.o\n'}
+[4.500958] (drdds) StdoutLine: {'line': b'[ 50%] Built target drdds__rosidl_typesupport_c\n'}
+[4.506780] (-) TimerEvent: {}
+[4.507025] (drdds) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/battery_data_value__type_support.cpp.o\n'}
+[4.508064] (drdds) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/joint_value__type_support.cpp.o\n'}
+[4.521120] (drdds) StdoutLine: {'line': b'[ 52%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/joints_data_value__type_support.c.o\n'}
+[4.556612] (drdds) StdoutLine: {'line': b'[ 52%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/meta_type__type_support.c.o\n'}
+[4.568409] (drdds) StdoutLine: {'line': b'[ 52%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/gamepad_data__type_support.cpp.o\n'}
+[4.582859] (drdds) StdoutLine: {'line': b'[ 53%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/robot_status__type_support.c.o\n'}
+[4.588958] (drdds) StdoutLine: {'line': b'[ 54%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/gamepad_data__type_support.cpp.o\n'}
+[4.606841] (-) TimerEvent: {}
+[4.613171] (drdds) StdoutLine: {'line': b'[ 54%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/std_msg_float32__type_support.c.o\n'}
+[4.639993] (drdds) StdoutLine: {'line': b'[ 55%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/std_msg_int32__type_support.c.o\n'}
+[4.673771] (drdds) StdoutLine: {'line': b'[ 55%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/std_status__type_support.c.o\n'}
+[4.705793] (drdds) StdoutLine: {'line': b'[ 55%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/steer__type_support.c.o\n'}
+[4.706904] (-) TimerEvent: {}
+[4.716888] (drdds) StdoutLine: {'line': b'[ 55%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/joints_data__type_support.cpp.o\n'}
+[4.729074] (drdds) StdoutLine: {'line': b'[ 56%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/joints_data_cmd__type_support.cpp.o\n'}
+[4.734007] (drdds) StdoutLine: {'line': b'[ 57%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/msg/detail/steer_value__type_support.c.o\n'}
+[4.768000] (drdds) StdoutLine: {'line': b'[ 57%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drdds/srv/detail/std_srv_int32__type_support.c.o\n'}
+[4.797840] (drdds) StdoutLine: {'line': b'[ 58%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/imu_data__type_support.cpp.o\n'}
+[4.807018] (-) TimerEvent: {}
+[4.812644] (drdds) StdoutLine: {'line': b'[ 59%] Linking C shared library libdrdds__rosidl_typesupport_introspection_c.so\n'}
+[4.822068] (drdds) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/battery_data_value__type_support_c.cpp.o\n'}
+[4.845990] (drdds) StdoutLine: {'line': b'[ 60%] Built target drdds__rosidl_typesupport_introspection_c\n'}
+[4.854940] (drdds) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data__type_support.cpp.o\n'}
+[4.857373] (drdds) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/joints_data_cmd_value__type_support.cpp.o\n'}
+[4.893635] (drdds) StdoutLine: {'line': b'[ 61%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/joints_data_value__type_support.cpp.o\n'}
+[4.907116] (-) TimerEvent: {}
+[4.959023] (drdds) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/imu_data_value__type_support.cpp.o\n'}
+[4.960825] (drdds) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/imu_data_value__type_support.cpp.o\n'}
+[4.962015] (drdds) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/gamepad_data__type_support_c.cpp.o\n'}
+[5.007227] (-) TimerEvent: {}
+[5.015780] (drdds) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_cmd_value__type_support.cpp.o\n'}
+[5.066551] (drdds) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data__type_support.cpp.o\n'}
+[5.084350] (drdds) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/meta_type__type_support.cpp.o\n'}
+[5.107323] (-) TimerEvent: {}
+[5.138567] (drdds) StdoutLine: {'line': b'[ 64%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/joint_cmd_value__type_support.cpp.o\n'}
+[5.178284] (drdds) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/imu_data__type_support_c.cpp.o\n'}
+[5.186535] (drdds) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_data_cmd__type_support.cpp.o\n'}
+[5.207426] (-) TimerEvent: {}
+[5.274703] (drdds) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/imu_data_value__type_support_c.cpp.o\n'}
+[5.284347] (drdds) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/robot_status__type_support.cpp.o\n'}
+[5.303280] (drdds) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joint_value__type_support.cpp.o\n'}
+[5.307575] (-) TimerEvent: {}
+[5.379346] (drdds) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/joint_data__type_support.cpp.o\n'}
+[5.395920] (drdds) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/joint_cmd_value__type_support_c.cpp.o\n'}
+[5.399637] (drdds) StdoutLine: {'line': b'[ 66%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/std_msg_float32__type_support.cpp.o\n'}
+[5.407664] (-) TimerEvent: {}
+[5.491716] (drdds) StdoutLine: {'line': b'[ 67%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data__type_support.cpp.o\n'}
+[5.507795] (-) TimerEvent: {}
+[5.515870] (drdds) StdoutLine: {'line': b'[ 68%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/joint_data_cmd__type_support.cpp.o\n'}
+[5.522331] (drdds) StdoutLine: {'line': b'[ 68%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd__type_support.cpp.o\n'}
+[5.602979] (drdds) StdoutLine: {'line': b'[ 68%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/std_msg_int32__type_support.cpp.o\n'}
+[5.607883] (-) TimerEvent: {}
+[5.609318] (drdds) StdoutLine: {'line': b'[ 69%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_cmd_value__type_support.cpp.o\n'}
+[5.612340] (drdds) StdoutLine: {'line': b'[ 69%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/joints_data_value__type_support.cpp.o\n'}
+[5.670298] (drdds) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/meta_type__type_support.cpp.o\n'}
+[5.707993] (-) TimerEvent: {}
+[5.725025] (drdds) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/joint_value__type_support.cpp.o\n'}
+[5.742302] (drdds) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/joint_data__type_support_c.cpp.o\n'}
+[5.808090] (-) TimerEvent: {}
+[5.825784] (drdds) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/joint_data_cmd__type_support_c.cpp.o\n'}
+[5.860360] (drdds) StdoutLine: {'line': b'[ 72%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/std_status__type_support.cpp.o\n'}
+[5.862222] (drdds) StdoutLine: {'line': b'[ 72%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/joints_data__type_support.cpp.o\n'}
+[5.908184] (-) TimerEvent: {}
+[5.939817] (drdds) StdoutLine: {'line': b'[ 72%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/steer__type_support.cpp.o\n'}
+[5.957762] (drdds) StdoutLine: {'line': b'[ 72%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/joints_data__type_support_c.cpp.o\n'}
+[5.959178] (drdds) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/joint_value__type_support_c.cpp.o\n'}
+[6.008284] (-) TimerEvent: {}
+[6.025324] (drdds) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/robot_status__type_support.cpp.o\n'}
+[6.057842] (drdds) StdoutLine: {'line': b'[ 74%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/joints_data_cmd__type_support.cpp.o\n'}
+[6.074142] (drdds) StdoutLine: {'line': b'[ 74%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/joints_data_cmd_value__type_support.cpp.o\n'}
+[6.079285] (drdds) StdoutLine: {'line': b'[ 74%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/std_msg_float32__type_support.cpp.o\n'}
+[6.108392] (-) TimerEvent: {}
+[6.150743] (drdds) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/joints_data_value__type_support.cpp.o\n'}
+[6.156453] (drdds) StdoutLine: {'line': b'[ 76%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/msg/steer_value__type_support.cpp.o\n'}
+[6.208489] (-) TimerEvent: {}
+[6.282308] (drdds) StdoutLine: {'line': b'[ 76%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/meta_type__type_support.cpp.o\n'}
+[6.283693] (drdds) StdoutLine: {'line': b'[ 77%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/std_msg_int32__type_support.cpp.o\n'}
+[6.292217] (drdds) StdoutLine: {'line': b'[ 77%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/joints_data_cmd__type_support_c.cpp.o\n'}
+[6.308581] (-) TimerEvent: {}
+[6.338459] (drdds) StdoutLine: {'line': b'[ 78%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/joints_data_cmd_value__type_support_c.cpp.o\n'}
+[6.351527] (drdds) StdoutLine: {'line': b'[ 78%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drdds/srv/std_srv_int32__type_support.cpp.o\n'}
+[6.377121] (drdds) StdoutLine: {'line': b'[ 79%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/robot_status__type_support.cpp.o\n'}
+[6.384844] (drdds) StdoutLine: {'line': b'[ 79%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/joints_data_value__type_support_c.cpp.o\n'}
+[6.385659] (drdds) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/meta_type__type_support_c.cpp.o\n'}
+[6.408684] (-) TimerEvent: {}
+[6.508880] (-) TimerEvent: {}
+[6.533397] (drdds) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/robot_status__type_support_c.cpp.o\n'}
+[6.608986] (-) TimerEvent: {}
+[6.615556] (drdds) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/std_msg_float32__type_support.cpp.o\n'}
+[6.620716] (drdds) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/std_status__type_support.cpp.o\n'}
+[6.622407] (drdds) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer__type_support.cpp.o\n'}
+[6.633053] (drdds) StdoutLine: {'line': b'[ 81%] Linking CXX shared library libdrdds__rosidl_typesupport_cpp.so\n'}
+[6.658344] (drdds) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/std_msg_int32__type_support.cpp.o\n'}
+[6.692730] (drdds) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/msg/detail/dds_fastrtps/steer_value__type_support.cpp.o\n'}
+[6.700611] (drdds) StdoutLine: {'line': b'[ 81%] Built target drdds__rosidl_typesupport_cpp\n'}
+[6.708889] (drdds) StdoutLine: {'line': b'[ 82%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/std_status__type_support.cpp.o\n'}
+[6.709075] (-) TimerEvent: {}
+[6.722038] (drdds) StdoutLine: {'line': b'[ 82%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/steer__type_support.cpp.o\n'}
+[6.809177] (-) TimerEvent: {}
+[6.868277] (drdds) StdoutLine: {'line': b'[ 83%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/std_msg_float32__type_support_c.cpp.o\n'}
+[6.871452] (drdds) StdoutLine: {'line': b'[ 84%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/msg/detail/steer_value__type_support.cpp.o\n'}
+[6.879983] (drdds) StdoutLine: {'line': b'[ 84%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drdds/srv/detail/std_srv_int32__type_support.cpp.o\n'}
+[6.909272] (-) TimerEvent: {}
+[6.910655] (drdds) StdoutLine: {'line': b'[ 85%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drdds/srv/detail/dds_fastrtps/std_srv_int32__type_support.cpp.o\n'}
+[6.916582] (drdds) StdoutLine: {'line': b'[ 85%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/std_msg_int32__type_support_c.cpp.o\n'}
+[6.940856] (drdds) StdoutLine: {'line': b'[ 85%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/std_status__type_support_c.cpp.o\n'}
+[6.946816] (drdds) StdoutLine: {'line': b'[ 86%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/steer__type_support_c.cpp.o\n'}
+[6.993213] (drdds) StdoutLine: {'line': b'[ 86%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/msg/detail/steer_value__type_support_c.cpp.o\n'}
+[7.009380] (-) TimerEvent: {}
+[7.102292] (drdds) StdoutLine: {'line': b'[ 87%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drdds/srv/detail/std_srv_int32__type_support_c.cpp.o\n'}
+[7.109478] (-) TimerEvent: {}
+[7.209630] (-) TimerEvent: {}
+[7.214084] (drdds) StdoutLine: {'line': b'[ 88%] Linking CXX shared library libdrdds__rosidl_typesupport_introspection_cpp.so\n'}
+[7.288658] (drdds) StdoutLine: {'line': b'[ 88%] Built target drdds__rosidl_typesupport_introspection_cpp\n'}
+[7.309723] (-) TimerEvent: {}
+[7.342346] (drdds) StdoutLine: {'line': b'[ 88%] Linking CXX shared library libdrdds__rosidl_typesupport_fastrtps_cpp.so\n'}
+[7.403788] (drdds) StdoutLine: {'line': b'[ 88%] Built target drdds__rosidl_typesupport_fastrtps_cpp\n'}
+[7.409810] (-) TimerEvent: {}
+[7.436510] (drdds) StdoutLine: {'line': b'[ 88%] Linking CXX shared library libdrdds__rosidl_typesupport_fastrtps_c.so\n'}
+[7.488175] (drdds) StdoutLine: {'line': b'[ 88%] Built target drdds__rosidl_typesupport_fastrtps_c\n'}
+[7.498824] (drdds) StdoutLine: {'line': b'[ 88%] Built target drdds\n'}
+[7.509907] (-) TimerEvent: {}
+[7.510415] (drdds) StdoutLine: {'line': b'[ 88%] Generating Python code for ROS interfaces\n'}
+[7.609938] (-) TimerEvent: {}
+[7.710062] (-) TimerEvent: {}
+[7.810149] (-) TimerEvent: {}
+[7.910255] (-) TimerEvent: {}
+[8.010473] (-) TimerEvent: {}
+[8.110599] (-) TimerEvent: {}
+[8.210694] (-) TimerEvent: {}
+[8.310781] (-) TimerEvent: {}
+[8.410925] (-) TimerEvent: {}
+[8.476383] (drdds) StdoutLine: {'line': b'[ 88%] Built target drdds__py\n'}
+[8.488188] (drdds) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_battery_data_value_s.c.o\n'}
+[8.488549] (drdds) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_gamepad_data_s.c.o\n'}
+[8.488601] (drdds) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_battery_data_s.c.o\n'}
+[8.488635] (drdds) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_imu_data_s.c.o\n'}
+[8.488664] (drdds) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_imu_data_value_s.c.o\n'}
+[8.488690] (drdds) StdoutLine: {'line': b'[ 91%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_joint_cmd_value_s.c.o\n'}
+[8.488718] (drdds) StdoutLine: {'line': b'[ 91%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_joint_data_s.c.o\n'}
+[8.492690] (drdds) StdoutLine: {'line': b'[ 91%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_joint_data_cmd_s.c.o\n'}
+[8.511093] (-) TimerEvent: {}
+[8.607597] (drdds) StdoutLine: {'line': b'[ 92%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_joints_data_s.c.o\n'}
+[8.607721] (drdds) StdoutLine: {'line': b'[ 93%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_joint_value_s.c.o\n'}
+[8.607762] (drdds) StdoutLine: {'line': b'[ 93%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_joints_data_cmd_s.c.o\n'}
+[8.610360] (drdds) StdoutLine: {'line': b'[ 93%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_joints_data_cmd_value_s.c.o\n'}
+[8.611863] (drdds) StdoutLine: {'line': b'[ 94%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_joints_data_value_s.c.o\n'}
+[8.611965] (-) TimerEvent: {}
+[8.611975] (drdds) StdoutLine: {'line': b'[ 94%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_meta_type_s.c.o\n'}
+[8.615004] (drdds) StdoutLine: {'line': b'[ 94%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_robot_status_s.c.o\n'}
+[8.628639] (drdds) StdoutLine: {'line': b'[ 95%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_std_msg_float32_s.c.o\n'}
+[8.690546] (drdds) StdoutLine: {'line': b'[ 95%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_std_msg_int32_s.c.o\n'}
+[8.693158] (drdds) StdoutLine: {'line': b'[ 96%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_std_status_s.c.o\n'}
+[8.694383] (drdds) StdoutLine: {'line': b'[ 96%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_steer_s.c.o\n'}
+[8.698356] (drdds) StdoutLine: {'line': b'[ 97%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/msg/_steer_value_s.c.o\n'}
+[8.699801] (drdds) StdoutLine: {'line': b'[ 97%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/rosidl_generator_py/drdds/srv/_std_srv_int32_s.c.o\n'}
+[8.712129] (-) TimerEvent: {}
+[8.789316] (drdds) StdoutLine: {'line': b'[ 97%] Linking C shared library libdrdds__rosidl_generator_py.so\n'}
+[8.812217] (-) TimerEvent: {}
+[8.823232] (drdds) StdoutLine: {'line': b'[ 97%] Built target drdds__rosidl_generator_py\n'}
+[8.833155] (drdds) StdoutLine: {'line': b'[ 97%] Building C object CMakeFiles/drdds_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/drdds/_drdds_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[8.833302] (drdds) StdoutLine: {'line': b'[ 97%] Building C object CMakeFiles/drdds_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/drdds/_drdds_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[8.833495] (drdds) StdoutLine: {'line': b'[ 97%] Building C object CMakeFiles/drdds_s__rosidl_typesupport_c.dir/rosidl_generator_py/drdds/_drdds_s.ep.rosidl_typesupport_c.c.o\n'}
+[8.912333] (-) TimerEvent: {}
+[8.921613] (drdds) StdoutLine: {'line': b'[ 99%] Linking C shared module rosidl_generator_py/drdds/drdds_s__rosidl_typesupport_c.so\n'}
+[8.921734] (drdds) StdoutLine: {'line': b'[ 99%] Linking C shared module rosidl_generator_py/drdds/drdds_s__rosidl_typesupport_introspection_c.so\n'}
+[8.922712] (drdds) StdoutLine: {'line': b'[100%] Linking C shared module rosidl_generator_py/drdds/drdds_s__rosidl_typesupport_fastrtps_c.so\n'}
+[8.939550] (drdds) StdoutLine: {'line': b'[100%] Built target drdds_s__rosidl_typesupport_introspection_c\n'}
+[8.939669] (drdds) StdoutLine: {'line': b'[100%] Built target drdds_s__rosidl_typesupport_c\n'}
+[8.940714] (drdds) StdoutLine: {'line': b'[100%] Built target drdds_s__rosidl_typesupport_fastrtps_c\n'}
+[8.947310] (drdds) CommandEnded: {'returncode': 0}
+[8.947825] (drdds) JobProgress: {'identifier': 'drdds', 'progress': 'install'}
+[8.952683] (drdds) Command: {'cmd': ['/usr/bin/cmake', '--install', '/work/J13-1-ref/case/build/drdds'], 'cwd': '/work/J13-1-ref/case/build/drdds', 'env': OrderedDict({'CMAKE_BUILD_PARALLEL_LEVEL': '8', 'PYTHONHASHSEED': '0', 'OPENBLAS_NUM_THREADS': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'CCACHE_DISABLE': '1', 'ROS_PYTHON_VERSION': '3', 'MAKEFLAGS': '-j8', 'ROS_DISTRO': 'jazzy', 'PYTHONDONTWRITEBYTECODE': '1', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/work/J13-1-ref/case/build/drdds', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'OMP_NUM_THREADS': '1', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy'}), 'shell': False}
+[8.957193] (drdds) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.957624] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/ament_index/resource_index/rosidl_interfaces/drdds\n'}
+[8.957956] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/BatteryData.json\n'}
+[8.958356] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/BatteryDataValue.json\n'}
+[8.958439] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/GamepadData.json\n'}
+[8.958702] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/ImuData.json\n'}
+[8.958788] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/ImuDataValue.json\n'}
+[8.958871] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointCmdValue.json\n'}
+[8.958952] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointData.json\n'}
+[8.959033] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointDataCmd.json\n'}
+[8.959114] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointValue.json\n'}
+[8.959328] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsData.json\n'}
+[8.959408] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsDataCmd.json\n'}
+[8.959497] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsDataCmdValue.json\n'}
+[8.959579] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsDataValue.json\n'}
+[8.959666] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/MetaType.json\n'}
+[8.959749] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/RobotStatus.json\n'}
+[8.959833] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/StdMsgFloat32.json\n'}
+[8.959907] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/StdMsgInt32.json\n'}
+[8.960084] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/StdStatus.json\n'}
+[8.960167] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/Steer.json\n'}
+[8.960249] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/SteerValue.json\n'}
+[8.960331] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/srv/StdSrvInt32.json\n'}
+[8.960413] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds\n'}
+[8.960496] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv\n'}
+[8.960578] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/std_srv_int32.h\n'}
+[8.960814] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail\n'}
+[8.961003] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__struct.h\n'}
+[8.961059] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.c\n'}
+[8.961142] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__functions.c\n'}
+[8.961225] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__functions.h\n'}
+[8.961310] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.h\n'}
+[8.961392] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__description.c\n'}
+[8.961473] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg\n'}
+[8.961555] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/meta_type.h\n'}
+[8.961636] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/std_status.h\n'}
+[8.961828] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/battery_data.h\n'}
+[8.961879] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/robot_status.h\n'}
+[8.961977] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/steer.h\n'}
+[8.962059] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/imu_data.h\n'}
+[8.962141] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/rosidl_generator_c__visibility_control.h\n'}
+[8.962247] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joints_data_cmd.h\n'}
+[8.962341] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joints_data_cmd_value.h\n'}
+[8.962423] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joints_data.h\n'}
+[8.962504] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joint_cmd_value.h\n'}
+[8.962662] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/battery_data_value.h\n'}
+[8.962811] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/std_msg_int32.h\n'}
+[8.962898] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/steer_value.h\n'}
+[8.962979] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/gamepad_data.h\n'}
+[8.963060] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/imu_data_value.h\n'}
+[8.963141] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joints_data_value.h\n'}
+[8.963221] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joint_data.h\n'}
+[8.963302] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail\n'}
+[8.963383] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__functions.c\n'}
+[8.963463] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.c\n'}
+[8.963543] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__functions.c\n'}
+[8.963810] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__description.c\n'}
+[8.963888] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.c\n'}
+[8.963970] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.h\n'}
+[8.964053] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__functions.h\n'}
+[8.964135] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__struct.h\n'}
+[8.964216] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.h\n'}
+[8.964297] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__struct.h\n'}
+[8.964379] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.c\n'}
+[8.964461] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.c\n'}
+[8.964542] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__functions.h\n'}
+[8.964624] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.c\n'}
+[8.964705] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.c\n'}
+[8.964787] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.h\n'}
+[8.964962] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__functions.h\n'}
+[8.965045] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__functions.h\n'}
+[8.965126] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__struct.h\n'}
+[8.965207] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__description.c\n'}
+[8.965288] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.c\n'}
+[8.965368] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__functions.h\n'}
+[8.965449] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__functions.c\n'}
+[8.965530] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__functions.h\n'}
+[8.965611] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.h\n'}
+[8.965693] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__struct.h\n'}
+[8.965773] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__functions.c\n'}
+[8.965854] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__struct.h\n'}
+[8.965942] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__functions.h\n'}
+[8.966013] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__functions.h\n'}
+[8.966094] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__description.c\n'}
+[8.966175] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__struct.h\n'}
+[8.966459] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__struct.h\n'}
+[8.966556] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__functions.c\n'}
+[8.966637] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__struct.h\n'}
+[8.966717] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.h\n'}
+[8.966798] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__functions.h\n'}
+[8.966889] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__functions.c\n'}
+[8.966970] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__struct.h\n'}
+[8.967052] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.c\n'}
+[8.967132] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__functions.c\n'}
+[8.967343] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__description.c\n'}
+[8.967389] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.c\n'}
+[8.967472] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__functions.c\n'}
+[8.967553] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.h\n'}
+[8.967634] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.c\n'}
+[8.967715] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__functions.c\n'}
+[8.967796] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__functions.c\n'}
+[8.967877] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__functions.h\n'}
+[8.967958] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__description.c\n'}
+[8.968039] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__functions.c\n'}
+[8.968120] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.c\n'}
+[8.968201] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__struct.h\n'}
+[8.968282] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__functions.h\n'}
+[8.968363] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__struct.h\n'}
+[8.968443] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.h\n'}
+[8.968524] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__functions.h\n'}
+[8.968605] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.h\n'}
+[8.968687] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.h\n'}
+[8.968768] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__description.c\n'}
+[8.968848] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__functions.h\n'}
+[8.968937] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__description.c\n'}
+[8.969019] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__struct.h\n'}
+[8.969100] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__struct.h\n'}
+[8.969181] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.c\n'}
+[8.969262] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__description.c\n'}
+[8.969344] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.h\n'}
+[8.969425] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__struct.h\n'}
+[8.969506] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.c\n'}
+[8.969589] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__description.c\n'}
+[8.969671] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__functions.h\n'}
+[8.969752] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__functions.c\n'}
+[8.969835] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__functions.c\n'}
+[8.969925] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__struct.h\n'}
+[8.970007] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__description.c\n'}
+[8.970088] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.c\n'}
+[8.970168] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__functions.h\n'}
+[8.970283] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__description.c\n'}
+[8.970388] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__struct.h\n'}
+[8.970715] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.c\n'}
+[8.970784] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__functions.c\n'}
+[8.970817] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.c\n'}
+[8.970844] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.h\n'}
+[8.970887] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.c\n'}
+[8.970970] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.h\n'}
+[8.971052] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__description.c\n'}
+[8.971135] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.c\n'}
+[8.971217] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__struct.h\n'}
+[8.971298] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__struct.h\n'}
+[8.971380] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.c\n'}
+[8.971461] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__functions.h\n'}
+[8.971543] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__functions.c\n'}
+[8.971624] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.h\n'}
+[8.971705] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.h\n'}
+[8.971786] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__description.c\n'}
+[8.971867] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__struct.h\n'}
+[8.971949] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__functions.h\n'}
+[8.972034] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.h\n'}
+[8.972115] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__description.c\n'}
+[8.972197] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.h\n'}
+[8.972278] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__functions.c\n'}
+[8.972367] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.c\n'}
+[8.972448] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__description.c\n'}
+[8.972529] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__functions.c\n'}
+[8.972610] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__description.c\n'}
+[8.972690] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.h\n'}
+[8.972772] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__functions.h\n'}
+[8.972863] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.h\n'}
+[8.972945] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__description.c\n'}
+[8.973026] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__functions.c\n'}
+[8.973107] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__functions.h\n'}
+[8.973189] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__functions.c\n'}
+[8.973251] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.h\n'}
+[8.973323] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__description.c\n'}
+[8.973404] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__struct.h\n'}
+[8.973485] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__description.c\n'}
+[8.973595] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__functions.c\n'}
+[8.973833] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__functions.h\n'}
+[8.973946] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.h\n'}
+[8.974029] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__description.c\n'}
+[8.974109] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joint_value.h\n'}
+[8.974189] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/std_msg_float32.h\n'}
+[8.974357] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joint_data_cmd.h\n'}
+[8.974638] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/environment/library_path.sh\n'}
+[8.974676] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/environment/library_path.dsv\n'}
+[8.974744] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_generator_c.so\n'}
+[8.974823] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_generator_c.so" to ""\n'}
+[8.974904] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds\n'}
+[8.974984] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv\n'}
+[8.975065] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail\n'}
+[8.975137] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_fastrtps_c.h\n'}
+[8.975218] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg\n'}
+[8.975299] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[8.975380] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail\n'}
+[8.975460] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_fastrtps_c.h\n'}
+[8.975540] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_fastrtps_c.h\n'}
+[8.975621] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_c.h\n'}
+[8.975702] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_c.h\n'}
+[8.975784] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_c.h\n'}
+[8.975864] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_fastrtps_c.h\n'}
+[8.975945] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976029] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976110] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976374] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976410] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976471] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976643] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976741] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976823] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976908] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_c.h\n'}
+[8.976992] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_c.h\n'}
+[8.977152] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_fastrtps_c.h\n'}
+[8.977234] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_fastrtps_c.h\n'}
+[8.977318] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_fastrtps_c.h\n'}
+[8.977400] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_c.so\n'}
+[8.977480] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[8.977560] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds\n'}
+[8.977639] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv\n'}
+[8.977720] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail\n'}
+[8.977800] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.c\n'}
+[8.977881] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_introspection_c.h\n'}
+[8.977972] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg\n'}
+[8.978052] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[8.978134] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail\n'}
+[8.978218] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.c\n'}
+[8.978311] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.c\n'}
+[8.978391] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_introspection_c.h\n'}
+[8.978471] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_introspection_c.h\n'}
+[8.979004] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.c\n'}
+[8.979085] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.c\n'}
+[8.979411] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.c\n'}
+[8.979492] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.c\n'}
+[8.979573] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_introspection_c.h\n'}
+[8.979653] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.c\n'}
+[8.979733] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_introspection_c.h\n'}
+[8.979863] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_introspection_c.h\n'}
+[8.979968] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_introspection_c.h\n'}
+[8.980049] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.c\n'}
+[8.980128] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.c\n'}
+[8.980207] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.c\n'}
+[8.980286] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_introspection_c.h\n'}
+[8.980364] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_introspection_c.h\n'}
+[8.980442] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_introspection_c.h\n'}
+[8.980521] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.c\n'}
+[8.980599] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_introspection_c.h\n'}
+[8.980678] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_introspection_c.h\n'}
+[8.980756] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_introspection_c.h\n'}
+[8.980835] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_introspection_c.h\n'}
+[8.981149] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_introspection_c.h\n'}
+[8.981231] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.c\n'}
+[8.981313] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.c\n'}
+[8.981391] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_introspection_c.h\n'}
+[8.981471] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.c\n'}
+[8.981549] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.c\n'}
+[8.981627] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.c\n'}
+[8.981705] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.c\n'}
+[8.981783] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.c\n'}
+[8.981861] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.c\n'}
+[8.981957] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_introspection_c.h\n'}
+[8.982037] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.c\n'}
+[8.982116] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_introspection_c.h\n'}
+[8.982194] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_introspection_c.h\n'}
+[8.982268] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_introspection_c.h\n'}
+[8.982349] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_introspection_c.h\n'}
+[8.982429] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_c.so\n'}
+[8.982508] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_c.so" to ""\n'}
+[8.982591] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_c.so\n'}
+[8.982670] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_c.so" to ""\n'}
+[8.982757] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds\n'}
+[8.982836] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv\n'}
+[8.982907] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/std_srv_int32.hpp\n'}
+[8.982986] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail\n'}
+[8.983064] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__builder.hpp\n'}
+[8.983142] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__struct.hpp\n'}
+[8.983221] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.hpp\n'}
+[8.983300] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__traits.hpp\n'}
+[8.983379] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg\n'}
+[8.983457] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joints_data_value.hpp\n'}
+[8.983536] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joint_data.hpp\n'}
+[8.983615] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joint_cmd_value.hpp\n'}
+[8.983693] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/steer_value.hpp\n'}
+[8.983772] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/std_msg_float32.hpp\n'}
+[8.983851] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/steer.hpp\n'}
+[8.983929] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joints_data.hpp\n'}
+[8.984008] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/robot_status.hpp\n'}
+[8.984086] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/gamepad_data.hpp\n'}
+[8.984164] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/battery_data_value.hpp\n'}
+[8.984400] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joints_data_cmd.hpp\n'}
+[8.984610] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/meta_type.hpp\n'}
+[8.984693] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/std_status.hpp\n'}
+[8.984774] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/std_msg_int32.hpp\n'}
+[8.984853] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/battery_data.hpp\n'}
+[8.984931] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joint_data_cmd.hpp\n'}
+[8.985010] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joint_value.hpp\n'}
+[8.985089] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail\n'}
+[8.985168] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__builder.hpp\n'}
+[8.985247] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.hpp\n'}
+[8.985325] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__struct.hpp\n'}
+[8.985403] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__struct.hpp\n'}
+[8.985482] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.hpp\n'}
+[8.985561] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__traits.hpp\n'}
+[8.985642] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__traits.hpp\n'}
+[8.985720] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__struct.hpp\n'}
+[8.985799] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__traits.hpp\n'}
+[8.985878] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.hpp\n'}
+[8.985972] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__struct.hpp\n'}
+[8.986219] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.hpp\n'}
+[8.986275] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.hpp\n'}
+[8.986305] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__struct.hpp\n'}
+[8.986373] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__builder.hpp\n'}
+[8.986454] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__traits.hpp\n'}
+[8.986535] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__builder.hpp\n'}
+[8.986614] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__struct.hpp\n'}
+[8.986694] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__builder.hpp\n'}
+[8.986774] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__traits.hpp\n'}
+[8.986877] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.hpp\n'}
+[8.986957] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__struct.hpp\n'}
+[8.987045] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__builder.hpp\n'}
+[8.987124] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__builder.hpp\n'}
+[8.987204] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__struct.hpp\n'}
+[8.987284] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__traits.hpp\n'}
+[8.987362] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__builder.hpp\n'}
+[8.987441] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__builder.hpp\n'}
+[8.987520] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__traits.hpp\n'}
+[8.987599] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__builder.hpp\n'}
+[8.987678] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__traits.hpp\n'}
+[8.987801] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__struct.hpp\n'}
+[8.987973] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.hpp\n'}
+[8.988034] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.hpp\n'}
+[8.988094] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__struct.hpp\n'}
+[8.988178] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.hpp\n'}
+[8.988258] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__builder.hpp\n'}
+[8.988338] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__builder.hpp\n'}
+[8.988419] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__builder.hpp\n'}
+[8.988499] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__struct.hpp\n'}
+[8.988578] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__builder.hpp\n'}
+[8.988658] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__traits.hpp\n'}
+[8.988738] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__traits.hpp\n'}
+[8.988820] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__builder.hpp\n'}
+[8.988900] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__struct.hpp\n'}
+[8.989086] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__traits.hpp\n'}
+[8.989255] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__struct.hpp\n'}
+[8.989336] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.hpp\n'}
+[8.989416] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.hpp\n'}
+[8.989495] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__struct.hpp\n'}
+[8.989574] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.hpp\n'}
+[8.989652] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__builder.hpp\n'}
+[8.989733] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.hpp\n'}
+[8.989811] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__struct.hpp\n'}
+[8.989890] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.hpp\n'}
+[8.989974] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__traits.hpp\n'}
+[8.990054] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__traits.hpp\n'}
+[8.990133] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__builder.hpp\n'}
+[8.990214] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__builder.hpp\n'}
+[8.990305] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.hpp\n'}
+[8.990385] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.hpp\n'}
+[8.990464] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.hpp\n'}
+[8.990542] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__traits.hpp\n'}
+[8.990622] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__builder.hpp\n'}
+[8.990816] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__traits.hpp\n'}
+[8.990901] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__struct.hpp\n'}
+[8.990981] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__traits.hpp\n'}
+[8.991061] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__builder.hpp\n'}
+[8.991142] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.hpp\n'}
+[8.991287] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__struct.hpp\n'}
+[8.991321] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__struct.hpp\n'}
+[8.991348] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__traits.hpp\n'}
+[8.991374] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.hpp\n'}
+[8.991403] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__builder.hpp\n'}
+[8.991428] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__traits.hpp\n'}
+[8.991453] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__struct.hpp\n'}
+[8.991479] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.hpp\n'}
+[8.991504] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__struct.hpp\n'}
+[8.991531] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__traits.hpp\n'}
+[8.991560] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__traits.hpp\n'}
+[8.991587] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[8.991612] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/imu_data.hpp\n'}
+[8.991636] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/joints_data_cmd_value.hpp\n'}
+[8.991661] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/imu_data_value.hpp\n'}
+[8.991686] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds\n'}
+[8.991710] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv\n'}
+[8.991753] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail\n'}
+[8.991780] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/dds_fastrtps\n'}
+[8.991807] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.991833] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg\n'}
+[8.991859] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[8.991884] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail\n'}
+[8.991909] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.991934] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.991960] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/dds_fastrtps\n'}
+[8.991986] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992012] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992037] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992062] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992090] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992115] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992139] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992163] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992187] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992212] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992236] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992264] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992288] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992312] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992336] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992360] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992384] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992409] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.992435] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_cpp.so\n'}
+[8.992466] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[8.992490] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds\n'}
+[8.992514] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv\n'}
+[8.992539] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail\n'}
+[8.992563] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.992587] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.cpp\n'}
+[8.992612] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg\n'}
+[8.992636] (drdds) StdoutLine: {'line': b'-- Up-to-date: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail\n'}
+[8.992660] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.992684] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.cpp\n'}
+[8.992710] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.992734] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.992757] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.992781] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.cpp\n'}
+[8.992806] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.992830] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.992854] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.cpp\n'}
+[8.992897] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.992926] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.cpp\n'}
+[8.992951] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.cpp\n'}
+[8.992977] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993002] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.cpp\n'}
+[8.993027] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993053] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.cpp\n'}
+[8.993077] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.cpp\n'}
+[8.993102] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.cpp\n'}
+[8.993129] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993155] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.cpp\n'}
+[8.993178] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.cpp\n'}
+[8.993203] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.cpp\n'}
+[8.993226] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993252] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993276] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993301] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993363] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.cpp\n'}
+[8.993392] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993417] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993443] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.cpp\n'}
+[8.993467] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.cpp\n'}
+[8.993492] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.cpp\n'}
+[8.993515] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993539] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.cpp\n'}
+[8.993563] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.cpp\n'}
+[8.993608] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.cpp\n'}
+[8.993633] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993659] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993685] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.993710] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.cpp\n'}
+[8.993735] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_cpp.so\n'}
+[8.993760] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[8.993785] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_cpp.so\n'}
+[8.993810] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_typesupport_cpp.so" to ""\n'}
+[8.993835] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/environment/pythonpath.sh\n'}
+[8.993860] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/environment/pythonpath.dsv\n'}
+[8.993884] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds-1.2.0-py3.12.egg-info\n'}
+[8.993968] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds-1.2.0-py3.12.egg-info/top_level.txt\n'}
+[8.994008] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds-1.2.0-py3.12.egg-info/dependency_links.txt\n'}
+[8.994036] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds-1.2.0-py3.12.egg-info/SOURCES.txt\n'}
+[8.994062] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds-1.2.0-py3.12.egg-info/PKG-INFO\n'}
+[8.994091] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds\n'}
+[8.994119] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/_drdds_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[8.994147] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/srv\n'}
+[8.994172] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/srv/_std_srv_int32_s.c\n'}
+[8.994198] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/srv/_std_srv_int32.py\n'}
+[8.994315] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/srv/__init__.py\n'}
+[8.994349] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/_drdds_s.ep.rosidl_typesupport_c.c\n'}
+[8.994377] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/drdds_s__rosidl_typesupport_c.so\n'}
+[8.994403] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/_drdds_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[8.994429] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/drdds_s__rosidl_typesupport_introspection_c.so\n'}
+[8.994454] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg\n'}
+[8.994479] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_battery_data.py\n'}
+[8.994503] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_std_msg_int32_s.c\n'}
+[8.994528] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_data.py\n'}
+[8.994552] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_meta_type.py\n'}
+[8.994577] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_robot_status_s.c\n'}
+[8.994601] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_imu_data_value.py\n'}
+[8.994626] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_std_msg_float32.py\n'}
+[8.994650] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_gamepad_data.py\n'}
+[8.994674] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_value.py\n'}
+[8.994698] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_cmd_value_s.c\n'}
+[8.994723] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_steer_value.py\n'}
+[8.994748] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_cmd_value.py\n'}
+[8.994773] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_std_status_s.c\n'}
+[8.994797] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_steer_s.c\n'}
+[8.994821] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_cmd_s.c\n'}
+[8.994845] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_imu_data_s.c\n'}
+[8.994874] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_gamepad_data_s.c\n'}
+[8.994899] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_value_s.c\n'}
+[8.994923] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_data_cmd.py\n'}
+[8.994947] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_meta_type_s.c\n'}
+[8.994970] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_battery_data_s.c\n'}
+[8.994995] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_battery_data_value_s.c\n'}
+[8.995018] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_cmd_value.py\n'}
+[8.995042] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_robot_status.py\n'}
+[8.995066] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_steer.py\n'}
+[8.995090] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_battery_data_value.py\n'}
+[8.995113] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_s.c\n'}
+[8.995136] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_imu_data.py\n'}
+[8.995164] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_steer_value_s.c\n'}
+[8.995189] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_cmd.py\n'}
+[8.995213] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_std_msg_float32_s.c\n'}
+[8.995237] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_imu_data_value_s.c\n'}
+[8.995260] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data.py\n'}
+[8.995284] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_data_cmd_s.c\n'}
+[8.995307] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/__init__.py\n'}
+[8.995331] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_std_status.py\n'}
+[8.995355] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_std_msg_int32.py\n'}
+[8.995379] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_cmd_value_s.c\n'}
+[8.995404] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_value.py\n'}
+[8.995427] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_data_s.c\n'}
+[8.995450] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_value_s.c\n'}
+[8.995474] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/__init__.py\n'}
+[8.995499] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/drdds_s__rosidl_typesupport_fastrtps_c.so\n'}
+[9.012380] (-) TimerEvent: {}
+[9.032538] (drdds) StdoutLine: {'line': b"Listing '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds'...\n"}
+[9.032648] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/__init__.py'...\n"}
+[9.032681] (drdds) StdoutLine: {'line': b"Listing '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg'...\n"}
+[9.032715] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/__init__.py'...\n"}
+[9.032749] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_battery_data.py'...\n"}
+[9.032775] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_battery_data_value.py'...\n"}
+[9.032808] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_gamepad_data.py'...\n"}
+[9.032841] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_imu_data.py'...\n"}
+[9.032866] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_imu_data_value.py'...\n"}
+[9.032890] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_cmd_value.py'...\n"}
+[9.032921] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_data.py'...\n"}
+[9.032946] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_data_cmd.py'...\n"}
+[9.032970] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joint_value.py'...\n"}
+[9.033002] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data.py'...\n"}
+[9.033026] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_cmd.py'...\n"}
+[9.033055] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_cmd_value.py'...\n"}
+[9.033089] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_joints_data_value.py'...\n"}
+[9.033115] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_meta_type.py'...\n"}
+[9.033144] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_robot_status.py'...\n"}
+[9.033177] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_std_msg_float32.py'...\n"}
+[9.033204] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_std_msg_int32.py'...\n"}
+[9.033236] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_std_status.py'...\n"}
+[9.033267] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_steer.py'...\n"}
+[9.033292] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/msg/_steer_value.py'...\n"}
+[9.033323] (drdds) StdoutLine: {'line': b"Listing '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/srv'...\n"}
+[9.033360] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/srv/__init__.py'...\n"}
+[9.033394] (drdds) StdoutLine: {'line': b"Compiling '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/srv/_std_srv_int32.py'...\n"}
+[9.035885] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/drdds_s__rosidl_typesupport_fastrtps_c.so\n'}
+[9.036069] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/drdds_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[9.036158] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/drdds_s__rosidl_typesupport_introspection_c.so\n'}
+[9.036327] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/drdds_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[9.036428] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/drdds_s__rosidl_typesupport_c.so\n'}
+[9.036592] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages/drdds/drdds_s__rosidl_typesupport_c.so" to ""\n'}
+[9.036719] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_generator_py.so\n'}
+[9.036933] (drdds) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/work/J13-1-ref/case/install/drdds/lib/libdrdds__rosidl_generator_py.so" to ""\n'}
+[9.037065] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust\n'}
+[9.037173] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/build.rs\n'}
+[9.037346] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/Cargo.toml\n'}
+[9.037450] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/src\n'}
+[9.037615] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/src/srv.rs\n'}
+[9.037651] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/src/srv\n'}
+[9.037726] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/src/srv/rmw.rs\n'}
+[9.037759] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/src/lib.rs\n'}
+[9.037785] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/src/msg\n'}
+[9.037861] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/src/msg/rmw.rs\n'}
+[9.037925] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/rust/src/msg.rs\n'}
+[9.038036] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/BatteryData.idl\n'}
+[9.038105] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/BatteryDataValue.idl\n'}
+[9.038180] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/GamepadData.idl\n'}
+[9.038344] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/ImuData.idl\n'}
+[9.038411] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/ImuDataValue.idl\n'}
+[9.038487] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointCmdValue.idl\n'}
+[9.038633] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointData.idl\n'}
+[9.038709] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointDataCmd.idl\n'}
+[9.038785] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointValue.idl\n'}
+[9.038864] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsData.idl\n'}
+[9.038972] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsDataCmd.idl\n'}
+[9.039108] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsDataCmdValue.idl\n'}
+[9.039142] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsDataValue.idl\n'}
+[9.039219] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/MetaType.idl\n'}
+[9.039295] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/RobotStatus.idl\n'}
+[9.039436] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/StdMsgFloat32.idl\n'}
+[9.039513] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/StdMsgInt32.idl\n'}
+[9.039589] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/StdStatus.idl\n'}
+[9.039665] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/Steer.idl\n'}
+[9.039741] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/SteerValue.idl\n'}
+[9.039816] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/srv/StdSrvInt32.idl\n'}
+[9.039892] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/BatteryData.msg\n'}
+[9.040005] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/BatteryDataValue.msg\n'}
+[9.040176] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/GamepadData.msg\n'}
+[9.040222] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/ImuData.msg\n'}
+[9.040300] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/ImuDataValue.msg\n'}
+[9.040376] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointCmdValue.msg\n'}
+[9.040453] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointData.msg\n'}
+[9.040529] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointDataCmd.msg\n'}
+[9.040604] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointValue.msg\n'}
+[9.040722] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsData.msg\n'}
+[9.040810] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsDataCmd.msg\n'}
+[9.040947] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsDataCmdValue.msg\n'}
+[9.041022] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/JointsDataValue.msg\n'}
+[9.041099] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/MetaType.msg\n'}
+[9.041175] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/RobotStatus.msg\n'}
+[9.041252] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/StdMsgFloat32.msg\n'}
+[9.041327] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/StdMsgInt32.msg\n'}
+[9.041404] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/StdStatus.msg\n'}
+[9.041480] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/Steer.msg\n'}
+[9.041555] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/msg/SteerValue.msg\n'}
+[9.041732] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/srv/StdSrvInt32.srv\n'}
+[9.041767] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/ament_index/resource_index/package_run_dependencies/drdds\n'}
+[9.041805] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/ament_index/resource_index/parent_prefix_path/drdds\n'}
+[9.041881] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/environment/ament_prefix_path.sh\n'}
+[9.041957] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/environment/ament_prefix_path.dsv\n'}
+[9.042033] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/environment/path.sh\n'}
+[9.042115] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/environment/path.dsv\n'}
+[9.042194] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/local_setup.bash\n'}
+[9.042343] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/local_setup.sh\n'}
+[9.042407] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/local_setup.zsh\n'}
+[9.042436] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/local_setup.dsv\n'}
+[9.042462] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/package.dsv\n'}
+[9.042487] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/ament_index/resource_index/packages/drdds\n'}
+[9.042606] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cExport.cmake\n'}
+[9.042644] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cExport-noconfig.cmake\n'}
+[9.042725] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[9.042814] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[9.042894] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cExport.cmake\n'}
+[9.042995] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[9.043076] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cExport.cmake\n'}
+[9.043161] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[9.043262] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cppExport.cmake\n'}
+[9.043344] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[9.043424] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[9.043526] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[9.043600] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[9.043669] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cppExport.cmake\n'}
+[9.043764] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[9.043861] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_pyExport.cmake\n'}
+[9.043984] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_pyExport-noconfig.cmake\n'}
+[9.044065] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/rosidl_cmake-extras.cmake\n'}
+[9.044131] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[9.044257] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[9.044326] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[9.044470] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[9.044582] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[9.044666] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[9.044732] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[9.044856] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drddsConfig.cmake\n'}
+[9.044903] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/cmake/drddsConfig-version.cmake\n'}
+[9.045002] (drdds) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/drdds/share/drdds/package.xml\n'}
+[9.046324] (drdds) CommandEnded: {'returncode': 0}
+[9.060023] (drdds) JobEnded: {'identifier': 'drdds', 'rc': 0}
+[9.060356] (s10_sdk_deploy) JobStarted: {'identifier': 's10_sdk_deploy'}
+[9.064020] (s10_sdk_deploy) JobProgress: {'identifier': 's10_sdk_deploy', 'progress': 'cmake'}
+[9.064695] (s10_sdk_deploy) Command: {'cmd': ['/usr/bin/cmake', '/work/J13-1-ref/case/src/S10_sdk_deploy', '-DBUILD_PLATFORM=x86', '-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DCMAKE_INSTALL_PREFIX=/work/J13-1-ref/case/install/s10_sdk_deploy'], 'cwd': '/work/J13-1-ref/case/build/s10_sdk_deploy', 'env': OrderedDict({'CMAKE_BUILD_PARALLEL_LEVEL': '8', 'PYTHONHASHSEED': '0', 'OPENBLAS_NUM_THREADS': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/work/J13-1-ref/case/install/drdds/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'CCACHE_DISABLE': '1', 'ROS_PYTHON_VERSION': '3', 'MAKEFLAGS': '-j8', 'ROS_DISTRO': 'jazzy', 'PYTHONDONTWRITEBYTECODE': '1', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/work/J13-1-ref/case/install/drdds:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/work/J13-1-ref/case/build/s10_sdk_deploy', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'OMP_NUM_THREADS': '1', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/work/J13-1-ref/case/install/drdds:/opt/ros/jazzy'}), 'shell': False}
+[9.092048] (s10_sdk_deploy) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[9.112480] (-) TimerEvent: {}
+[9.118658] (s10_sdk_deploy) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[9.126136] (s10_sdk_deploy) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[9.169397] (s10_sdk_deploy) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[9.173736] (s10_sdk_deploy) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[9.173869] (s10_sdk_deploy) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[9.174069] (s10_sdk_deploy) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[9.178748] (s10_sdk_deploy) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[9.212561] (-) TimerEvent: {}
+[9.226142] (s10_sdk_deploy) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[9.230803] (s10_sdk_deploy) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[9.230923] (s10_sdk_deploy) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[9.231234] (s10_sdk_deploy) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[9.232189] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.8 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[9.290981] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[9.312641] (-) TimerEvent: {}
+[9.341634] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found rclcpp: 28.1.24 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[9.357342] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.11 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[9.363255] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.11 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[9.370607] (s10_sdk_deploy) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[9.379256] (s10_sdk_deploy) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.412729] (-) TimerEvent: {}
+[9.431836] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[9.434028] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.6 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[9.483205] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[9.492666] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[9.504616] (s10_sdk_deploy) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[9.512787] (-) TimerEvent: {}
+[9.564380] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[9.571717] (s10_sdk_deploy) StdoutLine: {'line': b'-- Found drdds: 1.2.0 (/work/J13-1-ref/case/install/drdds/share/drdds/cmake)\n'}
+[9.612871] (-) TimerEvent: {}
+[9.657973] (s10_sdk_deploy) StdoutLine: {'line': b'-- Configuring done (0.6s)\n'}
+[9.669818] (s10_sdk_deploy) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[9.672350] (s10_sdk_deploy) StdoutLine: {'line': b'-- Build files have been written to: /work/J13-1-ref/case/build/s10_sdk_deploy\n'}
+[9.677475] (s10_sdk_deploy) CommandEnded: {'returncode': 0}
+[9.677847] (s10_sdk_deploy) JobProgress: {'identifier': 's10_sdk_deploy', 'progress': 'build'}
+[9.677866] (s10_sdk_deploy) Command: {'cmd': ['/usr/bin/cmake', '--build', '/work/J13-1-ref/case/build/s10_sdk_deploy'], 'cwd': '/work/J13-1-ref/case/build/s10_sdk_deploy', 'env': OrderedDict({'CMAKE_BUILD_PARALLEL_LEVEL': '8', 'PYTHONHASHSEED': '0', 'OPENBLAS_NUM_THREADS': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/work/J13-1-ref/case/install/drdds/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'CCACHE_DISABLE': '1', 'ROS_PYTHON_VERSION': '3', 'MAKEFLAGS': '-j8', 'ROS_DISTRO': 'jazzy', 'PYTHONDONTWRITEBYTECODE': '1', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/work/J13-1-ref/case/install/drdds:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/work/J13-1-ref/case/build/s10_sdk_deploy', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'OMP_NUM_THREADS': '1', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/work/J13-1-ref/case/install/drdds:/opt/ros/jazzy'}), 'shell': False}
+[9.702735] (s10_sdk_deploy) StdoutLine: {'line': b'[ 25%] Building CXX object interface/CMakeFiles/interface.dir/__/third_party/gamepad/src/gamepad.cpp.o\n'}
+[9.702898] (s10_sdk_deploy) StdoutLine: {'line': b'[ 25%] Building CXX object interface/CMakeFiles/interface.dir/__/third_party/gamepad/src/retroid_gamepad.cpp.o\n'}
+[9.703016] (s10_sdk_deploy) StdoutLine: {'line': b'[ 37%] Building CXX object interface/CMakeFiles/interface.dir/__/third_party/gamepad/src/skydroid_gamepad.cpp.o\n'}
+[9.703058] (s10_sdk_deploy) StdoutLine: {'line': b'[ 50%] Building CXX object interface/CMakeFiles/interface.dir/__/third_party/gamepad/src/udp_receiver.cpp.o\n'}
+[9.712963] (-) TimerEvent: {}
+[9.813159] (-) TimerEvent: {}
+[9.913295] (-) TimerEvent: {}
+[10.013410] (-) TimerEvent: {}
+[10.094690] (s10_sdk_deploy) StdoutLine: {'line': b'[ 62%] Linking CXX static library libinterface.a\n'}
+[10.113503] (-) TimerEvent: {}
+[10.113929] (s10_sdk_deploy) StdoutLine: {'line': b'[ 62%] Built target interface\n'}
+[10.124899] (s10_sdk_deploy) StdoutLine: {'line': b'[ 87%] Building CXX object CMakeFiles/rl_deploy.dir/main.cpp.o\n'}
+[10.125020] (s10_sdk_deploy) StdoutLine: {'line': b'[ 87%] Building CXX object CMakeFiles/rl_deploy.dir/state_machine/parameters/s10_control_parameters.cpp.o\n'}
+[10.213601] (-) TimerEvent: {}
+[10.313698] (-) TimerEvent: {}
+[10.413804] (-) TimerEvent: {}
+[10.513928] (-) TimerEvent: {}
+[10.614042] (-) TimerEvent: {}
+[10.714152] (-) TimerEvent: {}
+[10.814276] (-) TimerEvent: {}
+[10.914379] (-) TimerEvent: {}
+[11.014609] (-) TimerEvent: {}
+[11.114736] (-) TimerEvent: {}
+[11.214880] (-) TimerEvent: {}
+[11.314989] (-) TimerEvent: {}
+[11.415151] (-) TimerEvent: {}
+[11.515276] (-) TimerEvent: {}
+[11.615403] (-) TimerEvent: {}
+[11.715520] (-) TimerEvent: {}
+[11.815633] (-) TimerEvent: {}
+[11.915745] (-) TimerEvent: {}
+[12.015862] (-) TimerEvent: {}
+[12.116018] (-) TimerEvent: {}
+[12.216129] (-) TimerEvent: {}
+[12.316253] (-) TimerEvent: {}
+[12.416373] (-) TimerEvent: {}
+[12.516501] (-) TimerEvent: {}
+[12.616625] (-) TimerEvent: {}
+[12.716737] (-) TimerEvent: {}
+[12.816841] (-) TimerEvent: {}
+[12.916949] (-) TimerEvent: {}
+[13.017059] (-) TimerEvent: {}
+[13.117185] (-) TimerEvent: {}
+[13.217306] (-) TimerEvent: {}
+[13.317485] (-) TimerEvent: {}
+[13.417592] (-) TimerEvent: {}
+[13.517721] (-) TimerEvent: {}
+[13.617831] (-) TimerEvent: {}
+[13.717940] (-) TimerEvent: {}
+[13.818046] (-) TimerEvent: {}
+[13.918173] (-) TimerEvent: {}
+[14.018335] (-) TimerEvent: {}
+[14.118461] (-) TimerEvent: {}
+[14.218574] (-) TimerEvent: {}
+[14.318674] (-) TimerEvent: {}
+[14.418788] (-) TimerEvent: {}
+[14.518903] (-) TimerEvent: {}
+[14.619007] (-) TimerEvent: {}
+[14.719145] (-) TimerEvent: {}
+[14.819302] (-) TimerEvent: {}
+[14.919420] (-) TimerEvent: {}
+[15.019608] (-) TimerEvent: {}
+[15.119720] (-) TimerEvent: {}
+[15.219833] (-) TimerEvent: {}
+[15.319965] (-) TimerEvent: {}
+[15.420188] (-) TimerEvent: {}
+[15.520294] (-) TimerEvent: {}
+[15.620402] (-) TimerEvent: {}
+[15.720506] (-) TimerEvent: {}
+[15.820622] (-) TimerEvent: {}
+[15.920730] (-) TimerEvent: {}
+[16.020839] (-) TimerEvent: {}
+[16.120953] (-) TimerEvent: {}
+[16.221056] (-) TimerEvent: {}
+[16.321209] (-) TimerEvent: {}
+[16.421318] (-) TimerEvent: {}
+[16.521430] (-) TimerEvent: {}
+[16.621551] (-) TimerEvent: {}
+[16.721661] (-) TimerEvent: {}
+[16.821825] (-) TimerEvent: {}
+[16.921959] (-) TimerEvent: {}
+[17.022083] (-) TimerEvent: {}
+[17.122195] (-) TimerEvent: {}
+[17.222344] (-) TimerEvent: {}
+[17.322461] (-) TimerEvent: {}
+[17.422567] (-) TimerEvent: {}
+[17.522682] (-) TimerEvent: {}
+[17.622802] (-) TimerEvent: {}
+[17.722913] (-) TimerEvent: {}
+[17.823037] (-) TimerEvent: {}
+[17.923148] (-) TimerEvent: {}
+[18.023254] (-) TimerEvent: {}
+[18.123372] (-) TimerEvent: {}
+[18.223522] (-) TimerEvent: {}
+[18.323678] (-) TimerEvent: {}
+[18.423791] (-) TimerEvent: {}
+[18.523908] (-) TimerEvent: {}
+[18.624039] (-) TimerEvent: {}
+[18.724146] (-) TimerEvent: {}
+[18.824253] (-) TimerEvent: {}
+[18.924376] (-) TimerEvent: {}
+[19.024499] (-) TimerEvent: {}
+[19.124617] (-) TimerEvent: {}
+[19.224727] (-) TimerEvent: {}
+[19.324837] (-) TimerEvent: {}
+[19.424958] (-) TimerEvent: {}
+[19.525079] (-) TimerEvent: {}
+[19.625192] (-) TimerEvent: {}
+[19.725302] (-) TimerEvent: {}
+[19.825427] (-) TimerEvent: {}
+[19.926068] (-) TimerEvent: {}
+[20.026183] (-) TimerEvent: {}
+[20.126326] (-) TimerEvent: {}
+[20.226479] (-) TimerEvent: {}
+[20.326597] (-) TimerEvent: {}
+[20.426708] (-) TimerEvent: {}
+[20.526838] (-) TimerEvent: {}
+[20.627002] (-) TimerEvent: {}
+[20.727099] (-) TimerEvent: {}
+[20.827195] (-) TimerEvent: {}
+[20.927306] (-) TimerEvent: {}
+[21.027426] (-) TimerEvent: {}
+[21.127529] (-) TimerEvent: {}
+[21.227625] (-) TimerEvent: {}
+[21.327731] (-) TimerEvent: {}
+[21.427838] (-) TimerEvent: {}
+[21.527933] (-) TimerEvent: {}
+[21.628037] (-) TimerEvent: {}
+[21.728153] (-) TimerEvent: {}
+[21.828270] (-) TimerEvent: {}
+[21.928375] (-) TimerEvent: {}
+[22.028468] (-) TimerEvent: {}
+[22.128581] (-) TimerEvent: {}
+[22.228688] (-) TimerEvent: {}
+[22.328796] (-) TimerEvent: {}
+[22.428911] (-) TimerEvent: {}
+[22.529070] (-) TimerEvent: {}
+[22.629174] (-) TimerEvent: {}
+[22.729314] (-) TimerEvent: {}
+[22.829416] (-) TimerEvent: {}
+[22.929536] (-) TimerEvent: {}
+[23.029709] (-) TimerEvent: {}
+[23.129833] (-) TimerEvent: {}
+[23.229931] (-) TimerEvent: {}
+[23.330026] (-) TimerEvent: {}
+[23.430124] (-) TimerEvent: {}
+[23.530253] (-) TimerEvent: {}
+[23.630352] (-) TimerEvent: {}
+[23.730492] (-) TimerEvent: {}
+[23.830611] (-) TimerEvent: {}
+[23.930766] (-) TimerEvent: {}
+[24.030872] (-) TimerEvent: {}
+[24.131021] (-) TimerEvent: {}
+[24.231119] (-) TimerEvent: {}
+[24.331225] (-) TimerEvent: {}
+[24.431327] (-) TimerEvent: {}
+[24.531424] (-) TimerEvent: {}
+[24.631536] (-) TimerEvent: {}
+[24.731652] (-) TimerEvent: {}
+[24.831761] (-) TimerEvent: {}
+[24.931872] (-) TimerEvent: {}
+[25.031976] (-) TimerEvent: {}
+[25.132081] (-) TimerEvent: {}
+[25.232209] (-) TimerEvent: {}
+[25.332324] (-) TimerEvent: {}
+[25.432446] (-) TimerEvent: {}
+[25.532567] (-) TimerEvent: {}
+[25.632688] (-) TimerEvent: {}
+[25.732797] (-) TimerEvent: {}
+[25.832898] (-) TimerEvent: {}
+[25.933019] (-) TimerEvent: {}
+[26.033140] (-) TimerEvent: {}
+[26.133266] (-) TimerEvent: {}
+[26.233374] (-) TimerEvent: {}
+[26.333499] (-) TimerEvent: {}
+[26.433657] (-) TimerEvent: {}
+[26.533762] (-) TimerEvent: {}
+[26.633863] (-) TimerEvent: {}
+[26.734004] (-) TimerEvent: {}
+[26.834143] (-) TimerEvent: {}
+[26.934271] (-) TimerEvent: {}
+[27.034382] (-) TimerEvent: {}
+[27.134531] (-) TimerEvent: {}
+[27.234629] (-) TimerEvent: {}
+[27.334879] (-) TimerEvent: {}
+[27.434999] (-) TimerEvent: {}
+[27.535157] (-) TimerEvent: {}
+[27.635272] (-) TimerEvent: {}
+[27.735393] (-) TimerEvent: {}
+[27.835498] (-) TimerEvent: {}
+[27.935622] (-) TimerEvent: {}
+[28.036367] (-) TimerEvent: {}
+[28.136466] (-) TimerEvent: {}
+[28.236561] (-) TimerEvent: {}
+[28.336670] (-) TimerEvent: {}
+[28.436767] (-) TimerEvent: {}
+[28.536921] (-) TimerEvent: {}
+[28.637075] (-) TimerEvent: {}
+[28.737225] (-) TimerEvent: {}
+[28.837356] (-) TimerEvent: {}
+[28.937513] (-) TimerEvent: {}
+[29.037675] (-) TimerEvent: {}
+[29.137820] (-) TimerEvent: {}
+[29.237966] (-) TimerEvent: {}
+[29.338133] (-) TimerEvent: {}
+[29.438404] (-) TimerEvent: {}
+[29.538507] (-) TimerEvent: {}
+[29.638642] (-) TimerEvent: {}
+[29.711149] (s10_sdk_deploy) StdoutLine: {'line': b'[100%] Linking CXX executable rl_deploy\n'}
+[29.738738] (-) TimerEvent: {}
+[29.838852] (-) TimerEvent: {}
+[29.921368] (s10_sdk_deploy) StdoutLine: {'line': b'[100%] Built target rl_deploy\n'}
+[29.926430] (s10_sdk_deploy) CommandEnded: {'returncode': 0}
+[29.926802] (s10_sdk_deploy) JobProgress: {'identifier': 's10_sdk_deploy', 'progress': 'install'}
+[29.926992] (s10_sdk_deploy) Command: {'cmd': ['/usr/bin/cmake', '--install', '/work/J13-1-ref/case/build/s10_sdk_deploy'], 'cwd': '/work/J13-1-ref/case/build/s10_sdk_deploy', 'env': OrderedDict({'CMAKE_BUILD_PARALLEL_LEVEL': '8', 'PYTHONHASHSEED': '0', 'OPENBLAS_NUM_THREADS': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/work/J13-1-ref/case/install/drdds/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'CCACHE_DISABLE': '1', 'ROS_PYTHON_VERSION': '3', 'MAKEFLAGS': '-j8', 'ROS_DISTRO': 'jazzy', 'PYTHONDONTWRITEBYTECODE': '1', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/work/J13-1-ref/case/install/drdds:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/work/J13-1-ref/case/build/s10_sdk_deploy', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/work/J13-1-ref/case/install/drdds/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'OMP_NUM_THREADS': '1', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/work/J13-1-ref/case/install/drdds:/opt/ros/jazzy'}), 'shell': False}
+[29.930703] (s10_sdk_deploy) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[29.931067] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/lib/s10_sdk_deploy/rl_deploy\n'}
+[29.932962] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/ament_index/resource_index/package_run_dependencies/s10_sdk_deploy\n'}
+[29.933093] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/ament_index/resource_index/parent_prefix_path/s10_sdk_deploy\n'}
+[29.933289] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/ament_prefix_path.sh\n'}
+[29.933419] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/ament_prefix_path.dsv\n'}
+[29.933495] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/path.sh\n'}
+[29.933635] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/path.dsv\n'}
+[29.933722] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.bash\n'}
+[29.933914] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.sh\n'}
+[29.933954] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.zsh\n'}
+[29.933982] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.dsv\n'}
+[29.934009] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/package.dsv\n'}
+[29.934115] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/ament_index/resource_index/packages/s10_sdk_deploy\n'}
+[29.934264] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/cmake/s10_sdk_deployConfig.cmake\n'}
+[29.934415] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/cmake/s10_sdk_deployConfig-version.cmake\n'}
+[29.934526] (s10_sdk_deploy) StdoutLine: {'line': b'-- Installing: /work/J13-1-ref/case/install/s10_sdk_deploy/share/s10_sdk_deploy/package.xml\n'}
+[29.935241] (s10_sdk_deploy) CommandEnded: {'returncode': 0}
+[29.939164] (-) TimerEvent: {}
+[29.940882] (s10_sdk_deploy) JobEnded: {'identifier': 's10_sdk_deploy', 'rc': 0}
+[29.941277] (-) EventReactorShutdown: {}

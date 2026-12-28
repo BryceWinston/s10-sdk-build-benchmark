@@ -1,0 +1,31 @@
+{
+  "exit": 0,
+  "wall_sec": 5.04309911,
+  "user_sec": 25.637156,
+  "sys_sec": 4.375072,
+  "process_rss_highwater_kib": 365180,
+  "new_or_updated_objects": [
+    "build/drdds/CMakeFiles/drdds__rosidl_generator_c.dir/Unity/unity_0_c.c.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_generator_py.dir/Unity/unity_0_c.c.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_typesupport_c.dir/Unity/unity_0_cxx.cxx.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_typesupport_c__pyext.dir/Unity/unity_0_c.c.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_typesupport_cpp.dir/Unity/unity_0_cxx.cxx.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/Unity/unity_0_cxx.cxx.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_c__pyext.dir/Unity/unity_0_c.c.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/Unity/unity_0_c.c.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_typesupport_introspection_c__pyext.dir/Unity/unity_0_c.c.o",
+    "build/drdds/CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/Unity/unity_0_cxx.cxx.o",
+    "build/s10_compile_core/CMakeFiles/s10_control.dir/Unity/unity_0_cxx.cxx.o",
+    "build/s10_compile_core/CMakeFiles/s10_support.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/decode_command.cpp.o",
+    "build/s10_compile_core/CMakeFiles/s10_support.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/gamepad_factory.cpp.o",
+    "build/s10_compile_core/CMakeFiles/s10_support.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/policy_factory.cpp.o",
+    "build/s10_compile_core/CMakeFiles/s10_support.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/ros_link.cpp.o",
+    "build/s10_compile_core/CMakeFiles/s10_wiring.dir/work/H13-3-opt/case/src/S10_sdk_deploy/launch/device_factory.cpp.o",
+    "build/s10_compile_core/input/CMakeFiles/interface.dir/Unity/unity_0_cxx.cxx.o",
+    "build/s10_sdk_deploy/CMakeFiles/rl_deploy.dir/run_policy/policy_gains.cpp.o"
+  ],
+  "total_objects": 19,
+  "deployed_binary": "e938a60242896e9c7a504e8dbbcd9fe40ab835d3c620fef26ded6a5838fb90d1",
+  "deployed_libraries": {}
+}

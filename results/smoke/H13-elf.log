@@ -1,0 +1,9 @@
+Runtime libraries of stock executable ['libc.so.6', 'libdrdds__rosidl_typesupport_cpp.so', 'libgcc_s.so.1', 'liblibstatistics_collector.so', 'libm.so.6', 'libonnxruntime.so.1', 'librcl.so', 'librclcpp.so', 'librcutils.so', 'librmw.so', 'libstatistics_msgs__rosidl_typesupport_cpp.so', 'libstd_msgs__rosidl_typesupport_cpp.so', 'libstdc++.so.6', 'libtracetools.so']
+Runtime libraries of optimized executable ['libc.so.6', 'libdrdds__rosidl_typesupport_cpp.so', 'libgcc_s.so.1', 'libm.so.6', 'libonnxruntime.so.1', 'librcl.so', 'librclcpp.so', 'librcutils.so', 'libstd_msgs__rosidl_typesupport_cpp.so', 'libstdc++.so.6']
+Generated C entrypoints 539 539
+Removed 0 added 0
+Direct references only in stock ['liblibstatistics_collector.so', 'librmw.so', 'libstatistics_msgs__rosidl_typesupport_cpp.so', 'libtracetools.so']
+Direct references only in candidate []
+Resolved shared libraries 36 36
+Missing [] added []
+PASS resolved dependency names and generated drdds C entrypoints

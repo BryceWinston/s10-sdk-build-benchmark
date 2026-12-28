@@ -1,0 +1,29 @@
+  Machine:                           AArch64
+step=0 kp[0]=16 kd[0]=3
+step=149 kp[0]=79.5733 kd[0]=3
+step=150 kp[0]=80 kd[0]=2
+step=164 kp[0]=80 kd[0]=2
+PASS 165 inference steps x 16 joints x 5 returned fields
+06c1bf82bfc0b38f69dc4d43f1b45b492a67f3d53bdc6e97d56e72c7882d2ca7  /work/aarch64-13/reference.bin
+  Machine:                           AArch64
+step=0 kp[0]=16.025 kd[0]=3.09375
+step=149 kp[0]=79.6977 kd[0]=3.09375
+step=150 kp[0]=80.125 kd[0]=2.0625
+step=164 kp[0]=80.125 kd[0]=2.0625
+PASS 165 inference steps x 16 joints x 5 returned fields
+0e34a424bdacd730d39da48eb3d1ddeb968fa8ed856a4747226a4f4ec750a74d  /work/aarch64-13/reference-edit.bin
+  Machine:                           AArch64
+step=0 kp[0]=16 kd[0]=3
+step=149 kp[0]=79.5733 kd[0]=3
+step=150 kp[0]=80 kd[0]=2
+step=164 kp[0]=80 kd[0]=2
+PASS 165 inference steps x 16 joints x 5 returned fields
+06c1bf82bfc0b38f69dc4d43f1b45b492a67f3d53bdc6e97d56e72c7882d2ca7  /work/aarch64-13/candidate.bin
+  Machine:                           AArch64
+step=0 kp[0]=16.025 kd[0]=3.09375
+step=149 kp[0]=79.6977 kd[0]=3.09375
+step=150 kp[0]=80.125 kd[0]=2.0625
+step=164 kp[0]=80.125 kd[0]=2.0625
+PASS 165 inference steps x 16 joints x 5 returned fields
+0e34a424bdacd730d39da48eb3d1ddeb968fa8ed856a4747226a4f4ec750a74d  /work/aarch64-13/candidate-edit.bin
+PASS identical AArch64 stock/candidate policy traces under QEMU user-mode

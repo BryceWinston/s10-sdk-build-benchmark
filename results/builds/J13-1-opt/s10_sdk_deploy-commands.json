@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/work/J13-1-opt/case/build/s10_sdk_deploy",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17   -w -fPIC -o CMakeFiles/rl_deploy.dir/run_policy/policy_gains.cpp.o -c /work/J13-1-opt/case/src/S10_sdk_deploy/run_policy/policy_gains.cpp",
+  "file": "/work/J13-1-opt/case/src/S10_sdk_deploy/run_policy/policy_gains.cpp",
+  "output": "CMakeFiles/rl_deploy.dir/run_policy/policy_gains.cpp.o"
+}
+]

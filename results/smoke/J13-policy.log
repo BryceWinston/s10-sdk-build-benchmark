@@ -1,0 +1,45 @@
+
+real	0m1.817s
+user	0m1.822s
+sys	0m0.112s
+step=0 kp[0]=16 kd[0]=3
+step=149 kp[0]=79.5733 kd[0]=3
+step=150 kp[0]=80 kd[0]=2
+step=164 kp[0]=80 kd[0]=2
+PASS 165 inference steps x 16 joints x 5 returned fields
+e8a34f3a0699861cd10c7186f2f46f77352010b587a2d64bd23bd93f1fcf5416  /work/test-J13-v13/default-a.bin
+92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d  /work/base/src/S10_sdk_deploy/policy/policy.onnx
+
+real	0m1.766s
+user	0m1.755s
+sys	0m0.125s
+step=0 kp[0]=16.025 kd[0]=3.09375
+step=149 kp[0]=79.6977 kd[0]=3.09375
+step=150 kp[0]=80.125 kd[0]=2.0625
+step=164 kp[0]=80.125 kd[0]=2.0625
+PASS 165 inference steps x 16 joints x 5 returned fields
+9f22026ff58409f6716b57280c67abb087ba6a8eb12c11f00ed5bf8c0dfb2ada  /work/test-J13-v13/edit-a.bin
+92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d  /work/J13-1-ref/case/src/S10_sdk_deploy/policy/policy.onnx
+
+real	0m1.837s
+user	0m1.838s
+sys	0m0.101s
+step=0 kp[0]=16 kd[0]=3
+step=149 kp[0]=79.5733 kd[0]=3
+step=150 kp[0]=80 kd[0]=2
+step=164 kp[0]=80 kd[0]=2
+PASS 165 inference steps x 16 joints x 5 returned fields
+e8a34f3a0699861cd10c7186f2f46f77352010b587a2d64bd23bd93f1fcf5416  /work/test-J13-v13/default-b.bin
+92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d  /work/input-J13-1-opt/src/S10_sdk_deploy/policy/policy.onnx
+
+real	0m4.108s
+user	0m1.799s
+sys	0m0.130s
+step=0 kp[0]=16.025 kd[0]=3.09375
+step=149 kp[0]=79.6977 kd[0]=3.09375
+step=150 kp[0]=80.125 kd[0]=2.0625
+step=164 kp[0]=80.125 kd[0]=2.0625
+PASS 165 inference steps x 16 joints x 5 returned fields
+9f22026ff58409f6716b57280c67abb087ba6a8eb12c11f00ed5bf8c0dfb2ada  /work/test-J13-v13/edit-b.bin
+92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d  /work/J13-1-opt/case/src/S10_sdk_deploy/policy/policy.onnx
+PASS same outputs, default and edited, 165 steps per trace

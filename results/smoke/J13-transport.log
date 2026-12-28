@@ -1,0 +1,9 @@
+[WARN] [1798413698.490439012] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1798413698.490500006] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+PASS typed input /sdk_build_check/fake_joints depth=10 count=1
+PASS typed input /sdk_build_check/fake_imu depth=5 count=1
+PASS typed input /sdk_build_check/fake_battery depth=10 count=1
+PASS typed input /sdk_build_check/fake_steer depth=10 count=1
+PASS typed input /sdk_build_check/fake_text depth=10 count=1
+PASS typed output count=1 timestamp=43.5
+PASS ROS 2 round trip in an isolated namespace

@@ -1,0 +1,23 @@
+{
+  "image-jazzy": {
+    "repository": "library/ros",
+    "tag": "jazzy-ros-base-noble",
+    "platform": "linux/amd64",
+    "index": "sha256:87607f86c5b50042f4f0c966554e0e0b8ebf31b95834b7fd37855a81995be363",
+    "digest": "sha256:5d9ea0b0c69ebbedb74ca51a841bbbfdcbae373bf3f6721480c56004606499aa"
+  },
+  "image-jazzy-arm64": {
+    "repository": "library/ros",
+    "tag": "jazzy-ros-base-noble",
+    "platform": "linux/arm64",
+    "index": "sha256:87607f86c5b50042f4f0c966554e0e0b8ebf31b95834b7fd37855a81995be363",
+    "digest": "sha256:bee8749db010911a3c605b68cefbb9468163b196ea36dede752506f56272b535"
+  },
+  "image-cache": {
+    "repository": "library/ros",
+    "tag": "humble-ros-base-jammy",
+    "platform": "linux/amd64",
+    "index": "sha256:8e702b87749590be2c77dff5445624015f3a6637b6757da1b9984ec8cd3fc9b3",
+    "digest": "sha256:d36111ed657a123a8fc14cdb8affe2c57c54bca584402ffc2d7b9bd7aa7d09c8"
+  }
+}

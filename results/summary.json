@@ -1,0 +1,38 @@
+{
+  "J13": {
+    "full_A_s": 30.598194,
+    "full_variant_s": 5.517087,
+    "full_ratio": 0.179803,
+    "gain_B_s": 20.607741,
+    "gain_variant_s": 0.524074,
+    "gain_ratio": 0.025535,
+    "full_range_pct": [
+      17.366,
+      18.356
+    ],
+    "gain_range_pct": [
+      2.447,
+      2.568
+    ],
+    "pass_count": 5,
+    "pairs": 5
+  },
+  "H13": {
+    "full_A_s": 28.323722,
+    "full_variant_s": 5.043099,
+    "full_ratio": 0.181747,
+    "gain_B_s": 19.361769,
+    "gain_variant_s": 0.502792,
+    "gain_ratio": 0.025926,
+    "full_range_pct": [
+      17.56,
+      19.135
+    ],
+    "gain_range_pct": [
+      2.566,
+      2.597
+    ],
+    "pass_count": 3,
+    "pairs": 3
+  }
+}

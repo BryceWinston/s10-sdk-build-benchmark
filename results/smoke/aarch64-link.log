@@ -1,0 +1,16 @@
+Compiled AArch64 translation units 40
+Linked drdds drdds__rosidl_generator_c.dir
+Linked drdds drdds__rosidl_typesupport_c.dir
+Linked drdds drdds__rosidl_typesupport_cpp.dir
+Linked drdds drdds__rosidl_typesupport_fastrtps_c.dir
+Linked drdds drdds__rosidl_typesupport_fastrtps_cpp.dir
+Linked drdds drdds__rosidl_typesupport_introspection_c.dir
+Linked drdds drdds__rosidl_typesupport_introspection_cpp.dir
+Linked drdds drdds__rosidl_generator_py.dir
+Linked drdds drdds_s__rosidl_typesupport_c.dir
+Linked drdds drdds_s__rosidl_typesupport_fastrtps_c.dir
+Linked drdds drdds_s__rosidl_typesupport_introspection_c.dir
+Linked s10_compile_core s10_build.dir
+Linked s10_compile_core interface.dir
+Linked s10_sdk_deploy rl_deploy.dir
+PASS AArch64 ELF for rl_deploy and 11 shared objects
